@@ -2,7 +2,7 @@ import { useId, useMemo, useState, type KeyboardEvent, type ReactNode } from "re
 import { CaretDown, CaretUp, MagnifyingGlass } from "@phosphor-icons/react";
 import type { LakeProps } from "../lib/data";
 import { CLASSES, CLASS_LABEL, CLASS_SHORT, SCORE_BREAKS, classColor } from "../lib/theme";
-import { num } from "../lib/format";
+import { num, titleCase } from "../lib/format";
 import { sv, useStats } from "../lib/stats";
 import { Segmented, Switch } from "../components/ui";
 import type { ColorBy, Overlay } from "../map/lakeMap";
@@ -13,7 +13,7 @@ const dot = (bg: string) => <span className="inline-block size-2.5 shrink-0 roun
 function Group({ title, children, note }: { title: string; children: ReactNode; note?: ReactNode }) {
   return (
     <section className="py-5 hair-b last:border-b-0">
-      <h3 className="mb-3 text-label font-semibold text-ink">{title}</h3>
+      <h3 className="mb-3 text-label font-semibold text-ink">{titleCase(title)}</h3>
       {children}
       {note && <p className="mt-3 text-caption text-ink-2">{note}</p>}
     </section>

@@ -3,12 +3,13 @@ import { motion, useReducedMotion } from "motion/react";
 import { ArrowRight, CheckCircle, XCircle } from "@phosphor-icons/react";
 import { DataError, load, type Events, type FC, type LakeFeature, type LakeProps, type Series, type Stats } from "../lib/data";
 import { CLASSES, CLASS_LABEL, classColor } from "../lib/theme";
-import { int, km, month, num, signed } from "../lib/format";
+import { int, km, month, num, signed, titleCase } from "../lib/format";
 import { StatsContext, sv } from "../lib/stats";
 import { Chart } from "../components/Chart";
 import { Key, NavPill, swatch } from "../components/ui";
 import { waterRainChart, SHARE_KEYS, SHARE_LABEL, SHARE_TOKEN } from "../lib/charts";
-import { CITY_VIEW, LakeMap, centroid, type Camera, type ColorBy, type Overlay } from "../map/lakeMap";
+import { CITY_VIEW, LakeMap, centroid, prefersLite, type Camera, type ColorBy, type Overlay } from "../map/lakeMap";
+import { scrollToY, useSmoothScroll } from "../lib/smoothScroll";
 import { SearchBox } from "../explore/Controls";
 import { h1Dots, miniLine, rainBars, slopeStrip } from "./storyCharts";
 
@@ -18,16 +19,16 @@ interface H1 { results: Record<string, any>[]; units: { lake_id: string; group: 
 interface StepState { cam: Camera | ((c: (id: string) => [number, number]) => Camera); terrain: number | null; by: ColorBy; emphasis: string[] | "weed" | null; overlays: Overlay[]; dim?: number }
 
 const STEPS: Record<string, StepState> = {
-  hero: { cam: { center: [77.62, 12.985], zoom: 9.95, pitch: 56, bearing: -22 }, terrain: 2.2, by: "class", emphasis: null, overlays: [] },
+  hero: { cam: { center: [77.6, 12.975], zoom: 10.75, pitch: 52, bearing: -18 }, terrain: 2.2, by: "class", emphasis: null, overlays: [] },
   jakkur: { cam: (c) => ({ center: c("L006"), zoom: 13.5, pitch: 58, bearing: 28 }), terrain: 2.2, by: "class", emphasis: ["L006"], overlays: [] },
   sensors: { cam: (c) => ({ center: c("L001"), zoom: 12.6, pitch: 48, bearing: -12 }), terrain: 2, by: "class", emphasis: ["L001"], overlays: [] },
-  classes: { cam: { ...CITY_VIEW, zoom: 10.6 }, terrain: null, by: "class", emphasis: null, overlays: [] },
-  rain: { cam: { center: [77.61, 12.97], zoom: 10.6, pitch: 34, bearing: 8 }, terrain: 1.6, by: "score", emphasis: null, overlays: [] },
+  classes: { cam: { ...CITY_VIEW, zoom: 11.05 }, terrain: null, by: "class", emphasis: null, overlays: [] },
+  rain: { cam: { center: [77.6, 12.975], zoom: 11.1, pitch: 38, bearing: 8 }, terrain: 1.6, by: "score", emphasis: null, overlays: [] },
   changes: { cam: { center: [77.575, 13.0], zoom: 11.05, pitch: 40, bearing: -6 }, terrain: 1.6, by: "current", emphasis: ["L114", "L014", "L010", "L007", "L037", "L045"], overlays: [] },
-  quality: { cam: { ...CITY_VIEW, zoom: 10.7 }, terrain: null, by: "class", emphasis: null, overlays: ["stations"], dim: 0.35 },
+  quality: { cam: { ...CITY_VIEW, zoom: 11.05 }, terrain: null, by: "class", emphasis: null, overlays: ["stations"], dim: 0.35 },
   source: { cam: { center: [77.655, 12.94], zoom: 11.55, pitch: 62, bearing: -32 }, terrain: 3, by: "class", emphasis: "weed", overlays: ["chains", "plants"] },
-  limits: { cam: { center: [77.6, 12.975], zoom: 10.4, pitch: 20, bearing: 0 }, terrain: 1.4, by: "class", emphasis: null, overlays: [], dim: 0.4 },
-  explore: { cam: { center: [77.62, 12.985], zoom: 9.9, pitch: 50, bearing: 24 }, terrain: 2, by: "class", emphasis: null, overlays: [], dim: 0.2 },
+  limits: { cam: { center: [77.6, 12.975], zoom: 10.95, pitch: 30, bearing: 0 }, terrain: 1.4, by: "class", emphasis: null, overlays: [], dim: 0.4 },
+  explore: { cam: { center: [77.6, 12.975], zoom: 10.6, pitch: 50, bearing: 20 }, terrain: 2, by: "class", emphasis: null, overlays: [], dim: 0.2 },
 };
 const CHAPTERS: [string, string][] = [
   ["hero", "Opening"], ["jakkur", "A lake built for rain"], ["sensors", "What satellites see"], ["classes", "Three behaviours"],
@@ -38,15 +39,30 @@ const OVERLAY_FILE: Record<Overlay, string> = { catchments: "catchments.geojson"
 
 // ---------------------------------------------------------------- one card system for every chapter
 /** A tall scroll section whose card stays pinned in view; only the active chapter's card is shown. */
+function useNarrow() {
+  const q = "(max-width: 767px)";
+  const [n, setN] = useState(() => window.matchMedia(q).matches);
+  useEffect(() => { const mq = window.matchMedia(q); const on = () => setN(mq.matches); mq.addEventListener("change", on); return () => mq.removeEventListener("change", on); }, []);
+  return n;
+}
 function Chapter({ id, active, children }: { id: string; active: string; children: ReactNode }) {
   const reduce = useReducedMotion();
+  const narrow = useNarrow();
   const on = active === id;
+  if (narrow) {
+    // phones: ordinary page flow, one card per screen, nothing that captures the swipe
+    return (
+      <section data-step={id} id={id} className="relative flex min-h-[100svh] items-center px-3 py-20">
+        <article className="panel flex w-full flex-col rounded-[24px]">{children}</article>
+      </section>
+    );
+  }
   return (
     <section data-step={id} id={id} className="relative h-[170svh]">
-      <div className="sticky top-0 flex h-svh items-end px-3 pb-4 sm:px-6 md:items-center md:px-[5vw] md:pt-16 md:pb-0">
+      <div className="sticky top-0 flex h-svh items-center px-6 pt-16 md:px-[5vw]">
         <motion.article initial={false} animate={{ opacity: on ? 1 : 0, y: on ? 0 : 12 }} transition={{ duration: reduce ? 0 : 0.35, ease: [0.2, 0, 0, 1] }}
           style={{ pointerEvents: on ? "auto" : "none" }}
-          className="panel no-scrollbar flex max-h-[64svh] w-full max-w-[34rem] flex-col overflow-y-auto rounded-[24px] md:max-h-[calc(100svh-7.5rem)]">
+          className="panel no-scrollbar flex max-h-[calc(100svh-7.5rem)] w-full max-w-[34rem] flex-col overflow-y-auto rounded-[24px] will-change-[opacity,transform]">
           {children}
         </motion.article>
       </div>
@@ -56,7 +72,7 @@ function Chapter({ id, active, children }: { id: string; active: string; childre
 function Head({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div className="px-6 pt-6 sm:px-8 sm:pt-8">
-      <h2 className="text-[clamp(1.5rem,2.2vw,1.875rem)] leading-[1.12] tracking-[-0.02em] text-balance">{title}</h2>
+      <h2 className="text-[clamp(1.5rem,2.2vw,1.875rem)] leading-[1.12] tracking-[-0.02em] text-balance">{titleCase(title)}</h2>
       <p className="mt-3 text-ui leading-relaxed text-ink-2">{children}</p>
     </div>
   );
@@ -100,10 +116,14 @@ export function Story() {
   const [h1, setH1] = useState<H1 | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [active, setActive] = useState("hero");
+  const [frameTick, setFrameTick] = useState(0);
+  const resized = useRef(false);
   const mapEl = useRef<HTMLDivElement>(null);
   const lm = useRef<LakeMap | null>(null);
   const [mapReady, setMapReady] = useState(false);
   const reduce = useReducedMotion();
+  const lite = useMemo(() => prefersLite(), []);
+  useSmoothScroll();
 
   useEffect(() => {
     let dead = false;
@@ -111,7 +131,7 @@ export function Story() {
       if (dead) return;
       const feats = l.features as unknown as LakeFeature[];
       setLakes(feats);
-      lm.current = new LakeMap(mapEl.current!, feats, city, { interactive: false, initial: { center: [77.6, 12.975], zoom: 9.9, pitch: 30, bearing: -30 } });
+      lm.current = new LakeMap(mapEl.current!, feats, city, { interactive: false, lite, context: false, initial: { center: [77.6, 12.975], zoom: 9.9, pitch: 30, bearing: -30 } });
       lm.current.ready.then(() => { if (!dead) setMapReady(true); });
     }).catch((e) => !dead && setError(e instanceof DataError ? `${e.file} (${e.detail})` : String(e)));
     load<Stats>("stats.json").then((v) => !dead && setStats(v)).catch(() => {});
@@ -156,17 +176,38 @@ export function Story() {
       if (!st.overlays.includes(o)) { m.setOverlay(o, false); return; }
       load<FC>(OVERLAY_FILE[o]).then((d) => m.setOverlay(o, true, d)).catch(() => {});
     });
+    // Frame the same share of the city on every display: the zooms above are tuned for a 1440 x 900 screen,
+    // and are scaled by how much map area this screen leaves visible beside the card (and by its height).
+    const W = window.innerWidth, H = window.innerHeight;
+    // clear area = right of the text column (hero, 40rem) or of the card (34rem), whatever the type size
+    const rem = active === "explore" ? 16 : parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    const padFor = (w: number, r = rem) => (active === "explore" ? 0
+      : active === "hero" ? Math.min(w * 0.55, w * 0.05 + 40 * r + 24)
+      : Math.min(w * 0.6, w * 0.05 + 34 * r + 32));
+    const padLeft = wide ? padFor(W) : 0;
+    const ratio = Math.min((W - padLeft) / (1440 - padFor(1440, 16)), H / 900);
+    const dz = Math.max(-1.3, Math.min(0.4, Math.log2(ratio)));
     const tall = !wide && active === "hero";
-    m.fly(tall ? { ...cam, zoom: cam.zoom - 0.5 } : cam, { terrain: st.terrain, duration: active === "hero" ? 1800 : 1300,
-      padLeft: wide ? (active === "explore" ? 0 : active === "hero" ? window.innerWidth * 0.46 : Math.min(640, window.innerWidth * 0.42)) : 0,
-      padTop: tall ? window.innerHeight * 0.5 : 0 });
-  }, [active, mapReady, centers, weedIds, reduce]);
+    m.fly({ ...cam, zoom: cam.zoom + (tall ? Math.max(dz, -0.85) : dz) }, {
+      terrain: lite ? null : st.terrain, duration: resized.current ? 0 : lite ? 900 : active === "hero" ? 1800 : 1300,
+      padLeft, padTop: tall ? H * 0.5 : 0 });
+    resized.current = false;
+  }, [active, mapReady, centers, weedIds, reduce, lite, frameTick]);
+
+  // re-frame without animation when the window is resized or a phone rotates
+  useEffect(() => {
+    let t = 0;
+    const on = () => { clearTimeout(t); t = window.setTimeout(() => { resized.current = true; setFrameTick((n) => n + 1); }, 200); };
+    window.addEventListener("resize", on);
+    return () => { window.removeEventListener("resize", on); clearTimeout(t); };
+  }, []);
+
 
   const goTo = (id: string) => {
     const el = document.getElementById(id);
     if (!el) return;
     const y = id === "hero" ? 0 : el.offsetTop + (id === "explore" ? 0 : el.offsetHeight * 0.3);
-    window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
+    scrollToY(y, !reduce);
   };
 
   const S = stats;
@@ -182,7 +223,7 @@ export function Story() {
   if (error) return (
     <div className="grid min-h-svh place-items-center p-6">
       <div className="panel max-w-lg rounded-[24px] p-8">
-        <h1 className="text-h3">The story data did not load</h1>
+        <h1 className="text-h3">{titleCase("The story data did not load")}</h1>
         <p className="mt-2 text-ui text-ink-2">Could not read <code className="text-ink">{error}</code>. Reload the page, or rebuild the data with <code className="text-ink">scripts/12_build_web_data.py</code>.</p>
         <button type="button" onClick={() => location.reload()} className="mt-5 cursor-pointer rounded-[12px] bg-[#f6f4ef] px-4 py-2.5 text-label font-medium text-[#11100e]">Reload</button>
       </div>
@@ -193,7 +234,7 @@ export function Story() {
     <StatsContext.Provider value={stats}>
       <NavPill page="story" />
       <div aria-hidden="true" className="fixed inset-0"><div ref={mapEl} className="h-full w-full" /></div>
-      <div aria-hidden="true" className="pointer-events-none fixed inset-0 max-md:hidden bg-[linear-gradient(90deg,rgb(17_16_14/0.6)_0%,rgb(17_16_14/0.2)_42%,rgb(17_16_14/0)_66%)]" />
+      <div aria-hidden="true" className="pointer-events-none fixed inset-0 max-md:hidden bg-[linear-gradient(90deg,rgb(17_16_14/0.6)_0%,rgb(17_16_14/0.2)_42%,rgb(17_16_14/0)_66%)] max-xl:bg-[linear-gradient(90deg,rgb(17_16_14/0.78)_0%,rgb(17_16_14/0.5)_45%,rgb(17_16_14/0)_72%)]" />
       <div aria-hidden="true" className={`pointer-events-none fixed inset-0 transition-opacity duration-300 md:hidden bg-[linear-gradient(180deg,rgb(17_16_14/0.9)_0%,rgb(17_16_14/0.55)_45%,rgb(17_16_14/0)_70%)] ${active === "hero" ? "opacity-100" : "opacity-0"}`} />
       {!mapReady && <div className="fixed inset-0 grid place-items-center bg-[#11100e]" role="status"><p className="text-ui text-ink-2">Loading the satellite map</p></div>}
 
@@ -202,7 +243,7 @@ export function Story() {
         {CHAPTERS.map(([id, label]) => (
           <button key={id} type="button" onClick={() => goTo(id)} aria-label={label} aria-current={active === id ? "step" : undefined}
             className="group flex h-6 cursor-pointer items-center gap-3">
-            <span className="rounded-[6px] bg-[rgb(17_16_14/0.85)] px-2 py-0.5 text-caption text-ink opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100">{label}</span>
+            <span className="rounded-[6px] bg-[rgb(17_16_14/0.85)] px-2 py-0.5 text-caption text-ink opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100">{titleCase(label)}</span>
             <span className={`h-0.5 rounded-full transition-[width,background-color] duration-200 ${active === id ? "w-6 bg-ink" : "w-3 bg-ink-3 group-hover:bg-ink-2"}`} />
           </button>
         ))}
@@ -214,7 +255,7 @@ export function Story() {
           <div className="max-w-[40rem]">
             <motion.h1 initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.2, 0, 0, 1] }}
               className="text-[clamp(2.3rem,4.3vw,4.1rem)] leading-[1.03] tracking-[-0.035em] text-balance [text-shadow:0_2px_24px_rgb(0_0_0/0.45)]">
-              Most of Bengaluru’s lakes stay wet through the dry season, whatever the monsoon brings.
+              {titleCase("Most of Bengaluru’s lakes stay wet through the dry season, whatever the monsoon brings")}
             </motion.h1>
             <motion.p initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.2, ease: [0.2, 0, 0, 1] }}
               className="mt-6 max-w-[36rem] text-lede text-ink-2 [text-shadow:0_1px_12px_rgb(0_0_0/0.5)]">
@@ -435,7 +476,7 @@ export function Story() {
         {/* 10 explore */}
         <section data-step="explore" id="explore" className="relative flex min-h-svh items-center justify-center px-3 py-24 sm:px-6">
           <div className="panel w-full max-w-[34rem] rounded-[24px] p-6 sm:p-8">
-            <h2 className="text-[clamp(1.5rem,2.2vw,1.875rem)] leading-[1.12] tracking-[-0.02em]">Look up any of the {sv(S, "n_lakes")} lakes</h2>
+            <h2 className="text-[clamp(1.5rem,2.2vw,1.875rem)] leading-[1.12] tracking-[-0.02em]">{titleCase(`Look up any of the ${sv(S, "n_lakes")} lakes`)}</h2>
             <p className="mt-3 text-ui text-ink-2">Class, every switch, the monthly radar series, dry-season shares and, where sampled, the pollution board’s measurements.</p>
             <div className="mt-6"><SearchBox lakes={props} onPick={(id) => { location.href = `/explore#lake=${id}`; }} /></div>
             <a href="/explore" className="mt-4 inline-flex h-12 w-full items-center justify-center gap-2 rounded-[12px] bg-[#f6f4ef] px-6 text-ui font-semibold text-[#11100e] no-underline transition-transform duration-150 active:scale-[0.98]">Open the explorer <ArrowRight size={16} weight="bold" /></a>
@@ -444,7 +485,7 @@ export function Story() {
 
         <footer className="relative border-t border-[rgb(255_255_255/0.08)] bg-[#11100e] px-4 py-10 text-caption text-ink-2 sm:px-6 md:px-[5vw]">
           <div className="flex flex-wrap justify-between gap-6">
-            <p>Sewage Fingerprint, a DAS703 project by Shrey Modi and Dev Kumar Taggar.<br />Data: Copernicus Sentinel-1 and -2, Landsat 8/9 (USGS), CHIRPS, Copernicus GLO-30, OpenStreetMap, KSPCB via OpenCity.</p>
+            <p>Sewage Fingerprint, a DAS703 Geographic Information System project by Shrey Modi (BT2024125) and Dev Kumar Taggar (BT2024158).<br />Data: Copernicus Sentinel-1 and -2, Landsat 8/9 (USGS), CHIRPS, Copernicus GLO-30, OpenStreetMap, KSPCB via OpenCity.</p>
             <p><a href="/methods" className="text-ink">Methods and data</a></p>
           </div>
         </footer>

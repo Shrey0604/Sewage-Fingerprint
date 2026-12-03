@@ -3,9 +3,10 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowsInSimple, Cube, Minus, Plus } from "@phosphor-icons/react";
 import { DataError, load, type Embedding, type Events, type FC, type Kspcb, type LakeFeature, type Landsat, type Periods, type Series, type Stats } from "../lib/data";
 import { CLASSES, subscribeMode } from "../lib/theme";
+import { titleCase } from "../lib/format";
 import { StatsContext } from "../lib/stats";
 import { IconButton, NavPill, Segmented, spring } from "../components/ui";
-import { LakeMap, type Overlay } from "../map/lakeMap";
+import { LakeMap, prefersLite, type Overlay } from "../map/lakeMap";
 import { useHashState } from "./state";
 import { LayerControls, RankingTable, SearchBox } from "./Controls";
 import { LakePanel, type PanelData } from "./LakePanel";
@@ -59,7 +60,7 @@ export function Explorer() {
       const feats = l.features as unknown as LakeFeature[];
       setLakes(feats);
       lm.current?.destroy();
-      lm.current = new LakeMap(mapEl.current!, feats, city, { onSelect: (id) => update({ lake: id }) });
+      lm.current = new LakeMap(mapEl.current!, feats, city, { onSelect: (id) => update({ lake: id }), lite: prefersLite(), cooperative: layoutFor(window.innerWidth) === "stack" });
       lm.current.ready.then(() => { if (!dead) { setMapReady(true); setStatus({ kind: "ready" }); } });
     }).catch((e: unknown) => {
       if (!dead) setStatus(e instanceof DataError ? { kind: "error", file: e.file, detail: e.detail } : { kind: "error", file: "the map", detail: String(e) });
@@ -157,7 +158,7 @@ export function Explorer() {
                 </div>
               ) : (
                 <div className="panel max-w-lg rounded-panel p-8 text-left">
-                  <h2 className="text-h3">The lake data did not load</h2>
+                  <h2 className="text-h3">{titleCase("The lake data did not load")}</h2>
                   <p className="mt-2 text-ui text-ink-2">Could not read <code className="text-ink">{status.file}</code> ({status.detail}). Running locally? Rebuild it with <code className="text-ink">scripts/12_build_web_data.py</code>, then try again.</p>
                   <button type="button" onClick={() => setRetry((r) => r + 1)} className="mt-5 cursor-pointer rounded-full bg-[#f6f4ef] px-4 py-2 text-label font-medium text-[#11100e] active:scale-[0.98]">Try again</button>
                 </div>

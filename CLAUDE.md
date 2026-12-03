@@ -50,7 +50,15 @@ the live map made scrolling heavy). Explorer layouts: wide >= 1280, compact 768-
 replaces the sidebar), stacked below 768.
 - Imagery: `scripts/12d_web_hires_imagery.py` -> 10 m Sentinel-2 WebP tiles z9-z14
   (`web/public/basemap/s2tiles/`, mosaic cached in `data/ee_cache/`) and 10 m lake scenes for the story
-  (`web/public/data/scenes_s2/`). Display only.
+  (`web/public/data/scenes_s2/`). Display only. City tiles fade to transparent over the outer ~3 km.
+- Regional context (2026-12-04, trial the user may revert): `scripts/12e_web_regional_context.py` -> dimmed
+  ~60 m Sentinel-2 tiles around the city (`basemap/s2wide/`, key `satellite_regional` in `basemap.json`) and
+  terrain z7-12 over the wider area (regional GLO-30 120 m + city 30 m). To revert: delete the
+  `satellite_regional` key and restore `data/ee_cache/terrain_before_regional` +
+  `basemap_before_regional.json` terrain block.
+  The story does NOT use it (user disliked it there): `LakeMap` option `context: false` skips the regional
+  imagery and the hillshade, so the feathered city floats on the page background. The explorer keeps it.
+- Team roll numbers: Shrey Modi BT2024125, Dev Kumar Taggar BT2024158.
 - Data: `scripts/12_build_web_data.py` -> `web/public/data/` (strict JSON, no NaN, `manifest.json`,
   `stats.json` holds every on-screen number with its source). Basemap: `scripts/12c_web_basemap.py`
   -> `web/public/basemap/` (Sentinel-2 Jan-Apr 2026 median, 4 JPEG quadrants in EPSG:3857; GLO-30

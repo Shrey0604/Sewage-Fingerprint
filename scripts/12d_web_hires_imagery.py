@@ -84,7 +84,17 @@ def basemap(ee):
         cache.parent.mkdir(parents=True, exist_ok=True)
         mosaic.save(cache)
     mosaic = mosaic.filter(ImageFilter.UnsharpMask(radius=1.1, percent=55, threshold=2))
+    # feather the outer ~3 km to transparent so the sharp city blends into the dimmed regional layer (12e)
+    import numpy as np
+    feather = 300
+    ex = np.minimum(np.arange(W, dtype="int32"), W - 1 - np.arange(W, dtype="int32"))[None, :]
+    ey = np.minimum(np.arange(H, dtype="int32"), H - 1 - np.arange(H, dtype="int32"))[:, None]
+    alpha = (np.clip(np.minimum(ex, ey).astype("float32") / feather, 0, 1) ** 1.5 * 255).astype("uint8")
+    mosaic = mosaic.convert("RGBA")
+    mosaic.putalpha(Image.fromarray(alpha))
     count, size = 0, 0
+    import shutil
+    shutil.rmtree(TILES, ignore_errors=True)
     for z in ZOOMS:
         span = 2 * R / 2 ** z
         upp = span / 256  # target EPSG:3857 units per tile pixel
@@ -96,11 +106,13 @@ def basemap(ee):
             for ty in range(ty0, ty1 + 1):
                 ox = round((-R + tx * span - x0) / upp)
                 oy = round((y1 - (R - ty * span)) / upp)
-                tile = Image.new("RGB", (256, 256), BG)
+                tile = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
                 tile.paste(level.crop((max(0, ox), max(0, oy), min(level.width, ox + 256), min(level.height, oy + 256))), (max(0, -ox), max(0, -oy)))
                 p = TILES / str(z) / str(tx)
                 p.mkdir(parents=True, exist_ok=True)
                 f = p / f"{ty}.webp"
+                if tile.getbbox() is None:
+                    continue
                 tile.save(f, "WEBP", quality=82, method=5)
                 count += 1
                 size += f.stat().st_size

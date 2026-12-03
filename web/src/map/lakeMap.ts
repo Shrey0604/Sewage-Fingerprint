@@ -12,7 +12,7 @@ export type ColorBy = "class" | "current" | "score";
 export type Overlay = "catchments" | "chains" | "plants" | "stations";
 export interface Camera { center: [number, number]; zoom: number; pitch?: number; bearing?: number }
 interface SatTiles { tiles: { url: string; minzoom: number; maxzoom: number; tileSize: number; bounds: [number, number, number, number]; count: number } }
-interface BasemapInfo { satellite_tiles?: SatTiles; satellite?: { quadrants: { file: string; coordinates: [number, number][] }[] }; terrain?: { zooms: [number, number]; tiles: number; bounds?: [number, number, number, number] } }
+interface BasemapInfo { satellite_regional?: SatTiles; satellite_tiles?: SatTiles; satellite?: { quadrants: { file: string; coordinates: [number, number][] }[] }; terrain?: { zooms: [number, number]; tiles: number; bounds?: [number, number, number, number] } }
 
 const TOK: Record<string, string> = { "persistent open water": "open-water", "weed-covered water": "weed-covered", "low water / dry vegetated bed": "low-water" };
 export const CITY_VIEW: Camera = { center: [77.615, 12.975], zoom: 10.55, pitch: 0, bearing: 0 };
@@ -61,7 +61,12 @@ function colorExpr(by: ColorBy): ExpressionSpecification {
   return m as ExpressionSpecification;
 }
 
-export interface LakeMapOptions { interactive?: boolean; onSelect?: (id: string | null) => void; initial?: Camera }
+/** lite: phones and touch screens. Caps pixel density and skips the always-on hillshade so scrolling stays smooth.
+ *  cooperative: one finger scrolls the page, two fingers move the map (for maps inside a scrolling page). */
+/** context: draw the dimmed regional imagery around the city (explorer). The story leaves it off so the city
+ *  floats on the page background. */
+export interface LakeMapOptions { interactive?: boolean; onSelect?: (id: string | null) => void; initial?: Camera; lite?: boolean; cooperative?: boolean; context?: boolean }
+export const prefersLite = () => window.matchMedia("(max-width: 767px), (pointer: coarse)").matches;
 
 export class LakeMap {
   map: maplibregl.Map;
@@ -81,9 +86,11 @@ export class LakeMap {
     const cam = o.initial ?? CITY_VIEW;
     this.map = new maplibregl.Map({
       container, center: cam.center, zoom: cam.zoom, pitch: cam.pitch ?? 0, bearing: cam.bearing ?? 0,
-      attributionControl: false, maxPitch: 70, maxZoom: 16.5, minZoom: 9, interactive: o.interactive !== false,
-      fadeDuration: 150, canvasContextAttributes: { antialias: true },
-      maxBounds: [[77.2, 12.6], [78.05, 13.38]],
+      attributionControl: false, maxPitch: 70, maxZoom: 16.5, minZoom: 8.3, interactive: o.interactive !== false,
+      fadeDuration: o.lite ? 0 : 150, canvasContextAttributes: { antialias: !o.lite },
+      pixelRatio: Math.min(window.devicePixelRatio || 1, o.lite ? 1.5 : 2),
+      cooperativeGestures: o.cooperative || undefined,
+      maxBounds: [[76.9, 12.3], [78.35, 13.67]],
       style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#11100e" } }] },
     } as maplibregl.MapOptions);
     if (o.interactive !== false) {
@@ -134,6 +141,12 @@ export class LakeMap {
       m.addSource("dem-hs", dem);
       this.hasTerrain = true;
     }
+    // regional context: lower resolution, dimmed and desaturated so Bengaluru stays the focus
+    const rt = info?.satellite_regional?.tiles;
+    if (rt && rt.count > 0 && this.o.context !== false) {
+      m.addSource("s2wide", { type: "raster", tiles: [rt.url], tileSize: rt.tileSize, minzoom: rt.minzoom, maxzoom: rt.maxzoom, bounds: rt.bounds });
+      m.addLayer({ id: "s2wide", type: "raster", source: "s2wide", paint: { "raster-brightness-max": 0.5, "raster-saturation": -0.45, "raster-contrast": -0.05, "raster-fade-duration": 0, "raster-resampling": "linear" } });
+    }
     const st = info?.satellite_tiles?.tiles;
     if (st && st.count > 0) {
       m.addSource("s2", { type: "raster", tiles: [st.url], tileSize: st.tileSize, minzoom: st.minzoom, maxzoom: st.maxzoom, bounds: st.bounds });
@@ -144,7 +157,7 @@ export class LakeMap {
       m.addSource(id, { type: "image", url: `/basemap/${q.file}`, coordinates: q.coordinates as any });
       m.addLayer({ id, type: "raster", source: id, paint: { "raster-brightness-max": 0.78, "raster-saturation": -0.12, "raster-contrast": 0.06, "raster-fade-duration": 0, "raster-resampling": "linear" } });
     }
-    if (this.hasTerrain) {
+    if (this.hasTerrain && !this.o.lite && this.o.context !== false) {
       m.addLayer({ id: "hillshade", type: "hillshade", source: "dem-hs", paint: { "hillshade-exaggeration": 0.28, "hillshade-shadow-color": "#000000", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#000000" } });
     }
     // vignette-free dim layer so lakes stay the brightest thing

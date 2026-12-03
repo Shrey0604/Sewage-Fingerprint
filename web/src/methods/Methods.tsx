@@ -3,10 +3,11 @@ import { motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight, DownloadSimple } from "@phosphor-icons/react";
 import { load, type FC, type LakeFeature, type Series, type Stats } from "../lib/data";
 import { CLASSES, CLASS_LABEL, classColor } from "../lib/theme";
-import { int, month, num, signed } from "../lib/format";
+import { int, month, num, signed, titleCase } from "../lib/format";
 import { StatsContext, sv } from "../lib/stats";
 import { Chart } from "../components/Chart";
 import { NavPill } from "../components/ui";
+import { useSmoothScroll } from "../lib/smoothScroll";
 import { SHARE_KEYS, SHARE_LABEL, SHARE_TOKEN, waterRainChart } from "../lib/charts";
 import { miniLine, slopeStrip } from "../story/storyCharts";
 
@@ -111,7 +112,7 @@ function LayerStack({ basemap, lakes, chains, city }: { basemap: Basemap; lakes:
 function Sec({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
   return (
     <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-24 border-t border-[rgb(255_255_255/0.08)] py-14 first:border-t-0 first:pt-0 md:py-20">
-      <h2 id={`${id}-h`} className="text-[clamp(1.6rem,2.4vw,2.1rem)] leading-tight tracking-[-0.02em]">{title}</h2>
+      <h2 id={`${id}-h`} className="text-[clamp(1.6rem,2.4vw,2.1rem)] leading-tight tracking-[-0.02em]">{titleCase(title)}</h2>
       {intro && <p className="mt-3 max-w-[40rem] text-body text-ink-2">{intro}</p>}
       <div className="mt-8">{children}</div>
     </section>
@@ -140,6 +141,7 @@ export function Methods() {
   const [scenes, setScenes] = useState<Scene[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [here, setHere] = useState("pipeline");
+  useSmoothScroll();
   useEffect(() => {
     const fail = () => setFailed(true);
     load<Stats>("stats.json").then(setStats).catch(fail);
@@ -209,7 +211,7 @@ export function Methods() {
       vis: series && ser("L114") ? <><p className="mb-1 text-caption text-ink-2">Nayandahalli, treated water arrives Feb 2023</p><Chart deps={[series]} draw={(el) => miniLine(el, { months: series.months, s1: ser("L114")!.s1, event: "2023-02", label: "Nayandahalli", from: "2020-01", height: 120 })} /></> : null },
     { t: "Score and test",
       body: <>The wetness score reads how wet each lake stays after a poor monsoon ({sv(S, "rain_p10_mm")} mm). Pollution board samples then tested hypotheses written down in advance.</>,
-      vis: props.length && S ? <><p className="mb-1 text-caption text-ink-2">How much rain changes each lake</p><Chart deps={[props.length, S]} draw={(el) => slopeStrip(el, { lakes: props.filter((p) => p.rain_slope_per_100mm !== null).map((p) => ({ name: p.name, slope: p.rain_slope_per_100mm! })), band: 0.05, med: sv(S, "slope_median"), height: 130 })} /></> : null },
+      vis: props.length && S ? <><p className="mb-1 text-caption text-ink-2">How much rain changes each lake</p><Chart deps={[props.length, S]} draw={(el) => slopeStrip(el, { lakes: props.filter((p) => p.rain_slope_per_100mm !== null).map((p) => ({ name: p.name, slope: p.rain_slope_per_100mm! })), band: 0.05, med: sv(S, "slope_median"), height: 176 })} /></> : null },
   ];
 
   const before: [ReactNode, string, ReactNode][] = [
@@ -243,7 +245,7 @@ export function Methods() {
       {/* hero: title beside the stack of real data layers */}
       <header className="mx-auto grid max-w-[76rem] items-center gap-6 px-4 pt-28 pb-6 sm:px-6 md:px-8 lg:grid-cols-[1fr_1.05fr] lg:gap-10 lg:pt-32">
         <div>
-          <h1 className="max-w-[14ch] text-[clamp(2.4rem,5vw,4.25rem)] leading-[1.03] tracking-[-0.035em]">How we read the lakes from space</h1>
+          <h1 className="max-w-[14ch] text-[clamp(2.4rem,5vw,4.25rem)] leading-[1.03] tracking-[-0.035em]">{titleCase("How we read the lakes from space")}</h1>
           <p className="mt-6 max-w-[34rem] text-lede text-ink-2">Ten years of satellite images, stacked lake by lake and month by month, then checked against news reports and the pollution board’s samples.</p>
           <dl className="mt-10 grid max-w-[30rem] grid-cols-3 gap-6 border-t border-[rgb(255_255_255/0.12)] pt-5">
             {[[sv(S, "n_lakes"), "lakes"], [int(nv("n_lake_years")), "lake-years"], ["3", "satellites"]].map(([v, l]) => (
@@ -263,7 +265,7 @@ export function Methods() {
             {TOC.map(([id, label]) => (
               <li key={id}>
                 <a href={`#${id}`} aria-current={here === id ? "true" : undefined}
-                  className={`block rounded-[8px] px-3 py-1.5 no-underline transition-colors duration-150 ${here === id ? "bg-[rgb(255_255_255/0.07)] text-ink" : "text-ink-2 hover:text-ink"}`}>{label}</a>
+                  className={`block rounded-[8px] px-3 py-1.5 no-underline transition-colors duration-150 ${here === id ? "bg-[rgb(255_255_255/0.07)] text-ink" : "text-ink-2 hover:text-ink"}`}>{titleCase(label)}</a>
               </li>
             ))}
           </ul>
@@ -277,7 +279,7 @@ export function Methods() {
                   {i < steps.length - 1 && <span aria-hidden="true" className="absolute top-12 bottom-0 left-[1.375rem] w-px bg-[rgb(255_255_255/0.1)] max-md:hidden" />}
                   <span className="grid size-11 place-items-center rounded-full bg-[#1b1a17] text-ui font-semibold tabular-nums ring-1 ring-[rgb(255_255_255/0.14)]">{i + 1}</span>
                   <div className="md:pt-2.5">
-                    <h3 className="text-[1.1875rem] font-semibold tracking-[-0.01em]">{s.t}</h3>
+                    <h3 className="text-[1.1875rem] font-semibold tracking-[-0.01em]">{titleCase(s.t)}</h3>
                     <p className="mt-2 text-ui text-ink-2">{s.body}</p>
                   </div>
                   <div className="md:pt-1">{s.vis ? <Frame>{s.vis}</Frame> : <div className="h-40 rounded-[16px] bg-[rgb(255_255_255/0.03)]" />}</div>
@@ -288,8 +290,8 @@ export function Methods() {
 
           <Sec id="results" title="Results" intro="What we committed to before looking is kept apart from what we checked afterwards. The second group points to leads, not findings.">
             <div className="grid gap-10 xl:grid-cols-2 xl:gap-12">
-              <div><h3 className="mb-3 text-label font-semibold text-ink">Decided before the analysis</h3><ResultRows rows={before} /></div>
-              <div><h3 className="mb-3 text-label font-semibold text-ink-2">Added after the main results</h3><ResultRows rows={after} dim /></div>
+              <div><h3 className="mb-3 text-label font-semibold text-ink">{titleCase("Decided before the analysis")}</h3><ResultRows rows={before} /></div>
+              <div><h3 className="mb-3 text-label font-semibold text-ink-2">{titleCase("Added after the main results")}</h3><ResultRows rows={after} dim /></div>
             </div>
           </Sec>
 
@@ -297,7 +299,7 @@ export function Methods() {
             <div className="grid gap-8 md:grid-cols-3">
               {SOURCE_GROUPS.map(([g, items]) => (
                 <div key={g}>
-                  <h3 className="mb-3 text-label font-semibold">{g}</h3>
+                  <h3 className="mb-3 text-label font-semibold">{titleCase(g)}</h3>
                   <ul className="m-0 flex list-none flex-col gap-2 p-0">
                     {items.map(([name, use, url]) => (
                       <li key={name}>
@@ -323,7 +325,7 @@ export function Methods() {
                 ["No accuracy figure", "No lake is labelled rain-fed, so a supervised classifier could not be trained and no accuracy is claimed."],
                 ["Dates from news reports", "The 2019 drain start dates are approximate, and October 2026 rain is missing."],
               ].map(([t, b]) => (
-                <div key={String(t)} className="border-l-2 border-[rgb(255_255_255/0.12)] pl-4"><dt className="text-ui font-semibold">{t}</dt><dd className="m-0 mt-1.5 text-ui text-ink-2">{b}</dd></div>
+                <div key={String(t)} className="border-l-2 border-[rgb(255_255_255/0.12)] pl-4"><dt className="text-ui font-semibold">{typeof t === "string" ? titleCase(t) : t}</dt><dd className="m-0 mt-1.5 text-ui text-ink-2">{b}</dd></div>
               ))}
             </dl>
           </Sec>
@@ -334,7 +336,7 @@ export function Methods() {
                 ["Ground truth", "Field visits, or lakes labelled rain-fed, would allow a supervised classifier and an honest accuracy."],
                 ["A bare-earth terrain model", "A DTM instead of a surface model would make catchments and chains trustworthy."]].map(([t, b]) => (
                 <li key={t} className="rounded-[16px] bg-[rgb(255_255_255/0.035)] p-5 ring-1 ring-[rgb(255_255_255/0.06)] ring-inset">
-                  <h3 className="text-ui font-semibold">{t}</h3><p className="mt-1.5 text-label text-ink-2">{b}</p>
+                  <h3 className="text-ui font-semibold">{titleCase(t)}</h3><p className="mt-1.5 text-label text-ink-2">{b}</p>
                 </li>
               ))}
             </ol>
@@ -365,13 +367,13 @@ export function Methods() {
                 <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgb(17_16_14/0)_0%,#161512_100%)]" />
               </div>
               <div className="bg-[#161512] px-6 pb-7 sm:px-8">
-                <p className="text-caption text-ink-2">DAS703 course project</p>
+                <p className="text-caption text-ink-2">DAS703, Geographic Information System</p>
                 <p className="mt-1 max-w-[36rem] text-[1.1875rem] font-semibold leading-snug tracking-[-0.01em]">Sewage Fingerprint: identifying sewage-fed lakes in Bengaluru from satellite time series</p>
                 <ul className="mt-6 grid list-none gap-3 p-0 sm:grid-cols-2">
-                  {[["Shrey Modi", "SM"], ["Dev Kumar Taggar", "DT"]].map(([name, ini]) => (
+                  {[["Shrey Modi", "SM", "BT2024125"], ["Dev Kumar Taggar", "DT", "BT2024158"]].map(([name, ini, roll]) => (
                     <li key={name} className="flex items-center gap-3">
                       <span aria-hidden="true" className="grid size-11 shrink-0 place-items-center rounded-full bg-[rgb(255_255_255/0.08)] text-label font-semibold ring-1 ring-[rgb(255_255_255/0.12)]">{ini}</span>
-                      <span className="text-[1.0625rem] font-medium">{name}</span>
+                      <span><span className="block text-[1.0625rem] font-medium">{name}</span><span className="block text-label text-ink-2 tabular-nums">Roll no. {roll}</span></span>
                     </li>
                   ))}
                 </ul>

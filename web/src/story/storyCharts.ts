@@ -10,32 +10,40 @@ const font = (size = 12, fill = cssVar("ink-secondary")) => ({ "font-family": cs
 
 /** Each lake's rain slope as a dot; stacked into a simple beeswarm. */
 export function slopeStrip(container: HTMLElement, o: { lakes: { name: string; slope: number }[]; band: number; med: number; height?: number }) {
-  const W = container.clientWidth || 420, H = o.height ?? 168, m = { l: 12, r: 12, b: 30 };
+  const W = container.clientWidth || 420, H = o.height ?? 168, m = { l: 12, r: 12, b: W >= 360 ? 34 : 22 };
   const s = svg(container, W, H, `Rain dependence of ${o.lakes.length} lakes; median ${signed(o.med)} per 100 mm`);
   const ext = Math.max(0.1, ...o.lakes.map((d) => Math.abs(d.slope))) * 1.06;
   const x = scaleLinear().domain([-ext, ext]).range([m.l, W - m.r]);
   const base = H - m.b;
   const g = el(s, "g");
-  el(g, "rect", { x: x(-o.band), y: 8, width: x(o.band) - x(-o.band), height: base - 8, fill: "rgb(255 255 255 / 0.06)", rx: 6 });
+  el(g, "rect", { x: x(-o.band), y: 22, width: x(o.band) - x(-o.band), height: base - 22, fill: "rgb(255 255 255 / 0.06)", rx: 6 });
   el(g, "line", { x1: m.l, x2: W - m.r, y1: base, y2: base, stroke: cssVar("rule") });
   for (const v of [-0.1, -0.05, 0, 0.05, 0.1]) {
     if (Math.abs(v) > ext) continue;
-    el(g, "text", { ...font(11), x: x(v), y: base + 16, "text-anchor": "middle" }, v === 0 ? "0" : signed(v, 2));
+    el(g, "text", { ...font(11), x: x(v), y: base + 14, "text-anchor": "middle" }, v === 0 ? "0" : signed(v, 2));
   }
-  const r = 3.6, bins = new Map<number, number>();
+  // pick the largest dot size whose tallest stack still fits under the labels
   const sorted = [...o.lakes].sort((a, b) => Math.abs(a.slope) - Math.abs(b.slope));
+  const room = base - 28;
+  let r = 3.6;
+  for (; r > 1.4; r -= 0.2) {
+    const cnt = new Map<number, number>();
+    for (const d of sorted) { const k = Math.round(x(d.slope) / (r * 2.1)); cnt.set(k, (cnt.get(k) ?? 0) + 1); }
+    if (Math.max(...cnt.values()) * r * 2.05 <= room) break;
+  }
+  const bins = new Map<number, number>();
   for (const d of sorted) {
     const k = Math.round(x(d.slope) / (r * 2.1));
     const n = bins.get(k) ?? 0; bins.set(k, n + 1);
     const out = Math.abs(d.slope) > o.band;
-    const c = el(g, "circle", { cx: k * r * 2.1, cy: base - r - 1 - n * r * 2.05, r, fill: out ? cssVar("low-water") : cssVar("open-water"), stroke: "#11100e", "stroke-width": 0.8 });
+    const c = el(g, "circle", { cx: k * r * 2.1, cy: base - r - 1 - n * r * 2.05, r, fill: out ? cssVar("low-water") : cssVar("open-water"), stroke: "#11100e", "stroke-width": r > 2.4 ? 0.8 : 0.5 });
     c.addEventListener("pointermove", (e) => tip(`<b>${esc(d.name)}</b><br>${signed(d.slope)} per 100 mm of monsoon rain`, e.clientX, e.clientY));
     c.addEventListener("pointerleave", () => tip(null));
   }
   el(g, "line", { x1: x(o.med), x2: x(o.med), y1: 4, y2: base, stroke: "#ffffff", "stroke-width": 1.5 });
-  el(g, "text", { ...font(12, cssVar("ink")), x: x(o.med) + 6, y: 16, "font-weight": 600 }, `median ${signed(o.med)}`);
-  el(g, "text", { ...font(11), x: x(o.band) + 4, y: base - 6 }, `beyond ±${o.band}`);
-  el(g, "text", { ...font(11), x: W - m.r, y: H - 2, "text-anchor": "end" }, "change in Jan–Apr wetness per 100 mm of monsoon rain");
+  el(g, "text", { ...font(11.5, cssVar("ink")), x: x(o.med) - 6, y: 15, "text-anchor": "end", "font-weight": 600 }, `median ${signed(o.med)}`);
+  el(g, "text", { ...font(11), x: x(o.band) + 6, y: 15 }, `outside ±${o.band}`);
+  if (W >= 360) el(g, "text", { ...font(11), x: W - m.r, y: H - 1, "text-anchor": "end" }, "change per 100 mm of rain");
 }
 
 /** City monsoon rain by water year: small bars. */

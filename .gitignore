@@ -1,22 +1,51 @@
 # Environments and installed packages
 .venv/
+venv/
 web/node_modules/
 web/dist/
+web/.vercel/
+.vercel/
 
 # Caches
 __pycache__/
+*.py[cod]
 .pytest_cache/
+.ipynb_checkpoints/
+web/.vite/
+*.log
 
 # Large intermediate files (rebuilt by the scripts)
 data/catchments/work/
 data/ee_cache/web_s2_mosaic_2026.png
+data/ee_cache/web_s2_regional_2026.png
+data/ee_cache/web_dem_regional_120m.tif
 design/screenshots/
+
+# Local backups for reverting the regional-context trial (see CLAUDE.md)
+data/ee_cache/terrain_before_regional/
+data/ee_cache/basemap_before_regional.json
+
+# Report build intermediates
+report/_build/
+report/*.aux
+report/*.tex
 
 # Local tool files
 .claude/
 skills-lock.json
 
-# OS junk and secrets
+# Credentials and secrets (Earth Engine stores its credential in the user profile, not here)
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+service-account*.json
+.config/
+
+# OS and editor junk
 Thumbs.db
 desktop.ini
-.env
+.DS_Store
+.vscode/
+.idea/

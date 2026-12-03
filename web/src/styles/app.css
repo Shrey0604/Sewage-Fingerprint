@@ -65,7 +65,11 @@
   :root { font-size: 100%; color-scheme: dark; --hair: 1px; }
   :root[data-mode="projector"] { font-size: 115%; --hair: 1.5px; }
   html, body { background: #11100e; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html.lenis, html.lenis body { height: auto; }
+  html.lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+  .lenis.lenis-stopped { overflow: clip; }
   body {
     color: var(--ink); font-family: var(--ff-text); font-size: 1.0625rem; line-height: 1.6;
     font-variant-numeric: tabular-nums lining-nums; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
@@ -100,6 +104,10 @@
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass { background: rgb(26 25 22 / 0.95); }
+}
+/* phones and touch screens: blurring a live map on every scroll frame is what makes scrolling stutter */
+@media (max-width: 767px), (pointer: coarse) {
+  .glass { background: rgb(26 25 22 / 0.94); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 @media (prefers-reduced-transparency: reduce) {
   .glass { background: rgb(26 25 22 / 0.97); backdrop-filter: none; -webkit-backdrop-filter: none; }

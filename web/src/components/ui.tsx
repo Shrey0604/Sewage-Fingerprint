@@ -2,6 +2,7 @@
 import { useId, useRef, useSyncExternalStore, type ButtonHTMLAttributes, type KeyboardEvent, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { isProjector, setProjector, subscribeMode } from "../lib/theme";
+import { titleCase } from "../lib/format";
 
 export const spring = { type: "spring", stiffness: 380, damping: 34, mass: 0.8 } as const;
 
@@ -13,7 +14,7 @@ export function useProjector() {
 export function Section({ title, sub, children }: { title: string; sub?: string; children: ReactNode }) {
   return (
     <section className="px-6 py-6 hair-b last:border-b-0 last:pb-10">
-      <h3 className="text-[1rem] leading-snug font-semibold">{title}</h3>
+      <h3 className="text-[1rem] leading-snug font-semibold">{titleCase(title)}</h3>
       {sub && <p className="mt-1 text-caption text-ink-2">{sub}</p>}
       <div className="mt-4">{children}</div>
     </section>

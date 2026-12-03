@@ -125,20 +125,19 @@
   ]
  },
  "terrain": {
-  "source": "data/catchments/dem_glo30_utm30.tif (Copernicus GLO-30, a surface model incl. buildings/trees)",
-  "encoding": "mapbox terrain-RGB: height = -10000 + (R*65536 + G*256 + B) * 0.1",
+  "source": "Copernicus GLO-30 regional mosaic at 120 m (Earth Engine COPERNICUS/DEM/GLO30), with data/catchments/dem_glo30_utm30.tif (30 m) on top inside the study area",
+  "encoding": "mapbox terrain-RGB",
   "zooms": [
-   8,
+   7,
    12
   ],
   "tile_size": 256,
-  "tiles": 60,
-  "resampling": "bilinear to EPSG:3857; cells outside the DEM padded with the tile median (outside the study area)",
+  "tiles": 376,
   "bounds": [
-   77.3663,
-   12.7401,
-   77.8794,
-   13.2352
+   76.95,
+   12.35,
+   78.3,
+   13.62
   ]
  },
  "attribution": "Contains modified Copernicus Sentinel data 2026; Copernicus GLO-30 DEM",
@@ -180,9 +179,46 @@
     13.21
    ],
    "count": 700,
-   "bytes": 15162428
+   "bytes": 15363302
   }
  },
  "satellite_tiles_script": "scripts/12d_web_hires_imagery.py",
- "satellite_tiles_run_utc": "2026-12-03T19:28:20+00:00"
+ "satellite_tiles_run_utc": "2026-12-03T22:03:10+00:00",
+ "satellite_regional": {
+  "collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "cloud_mask": "Cloud Score+ cs_cdf >= 0.6",
+  "date_range": [
+   "2026-01-01",
+   "2026-05-01"
+  ],
+  "n_scenes": 352,
+  "reducer": "median",
+  "visualisation": {
+   "bands": [
+    "B4",
+    "B3",
+    "B2"
+   ],
+   "min": 0,
+   "max": 2600,
+   "gamma": 1.15
+  },
+  "units_per_px": 60.0,
+  "tiles": {
+   "url": "/basemap/s2wide/{z}/{x}/{y}.webp",
+   "minzoom": 7,
+   "maxzoom": 11,
+   "tileSize": 256,
+   "bounds": [
+    76.95,
+    12.35,
+    78.3,
+    13.62
+   ],
+   "count": 120,
+   "bytes": 1548016
+  }
+ },
+ "regional_script": "scripts/12e_web_regional_context.py",
+ "regional_run_utc": "2026-12-03T21:28:05+00:00"
 }
