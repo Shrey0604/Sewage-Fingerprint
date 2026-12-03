@@ -1,0 +1,3 @@
+lake_id,flag,reason,evidence
+L116,not_a_lake,"Sentinel-2 March 2025 shows a green field with an oval running track inside the outline (sports ground); flagged by the user 2026-12-03",outputs/classification/visual_check_descriptions.csv
+L019,not_a_lake,"Sentinel-2 Oct 2024 and Mar 2025 show bare sandy ground with vehicle tracks inside the outline; S1 water max 0.135 over 2017-2026; flagged by the user 2026-12-03",outputs/classification/visual_check_low_s1_descriptions.csv

@@ -1,0 +1,27 @@
+{
+  "n_pairs": 3670,
+  "n_lakes": 117,
+  "water_or_green_frac": {
+    "pearson_r": 0.9014407883354584,
+    "mean_diff_s2_minus_landsat": -0.05963889134583868,
+    "mae": 0.07235548790012686,
+    "landsat_mean": 0.8713382978805164,
+    "s2_mean": 0.8116994065346778
+  },
+  "bare_frac": {
+    "pearson_r": 0.9014407883354584,
+    "mean_diff_s2_minus_landsat": 0.05963889134583873,
+    "mae": 0.07235548790012689,
+    "landsat_mean": 0.1286617021194835,
+    "s2_mean": 0.1883005934653222
+  },
+  "thin_lakes": [],
+  "landsat_ok_month_share": 0.9807692307692307,
+  "s2_ok_month_share": 1.0,
+  "landsat_ok_by_calendar_month": {
+    "01": 0.984,
+    "02": 0.979,
+    "03": 0.967,
+    "04": 0.994
+  }
+}

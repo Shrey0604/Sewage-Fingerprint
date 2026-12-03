@@ -1,0 +1,16 @@
+{
+  "script": "scripts/09_exploratory_quality.py",
+  "label": "EXPLORATORY, POST-HOC (after seeing H1)",
+  "run_utc": "2026-12-03T15:14:12+00:00",
+  "config": {
+    "seed": 42,
+    "n_boot": 2000,
+    "n_perm": 9999,
+    "n_blocks": 10
+  },
+  "pairing": "identical to step 08 (H3): same water years, no intervention years, high/medium matches",
+  "censoring": "BDL medians ranked below all observed values",
+  "corrections": "Holm across the 4 outcomes, separately per predictor and per p-value type",
+  "n_lakes": 79,
+  "lakes_without_wetness_years": 0
+}

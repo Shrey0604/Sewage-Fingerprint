@@ -1,0 +1,5 @@
+lake_name,label,valid_from_wy,valid_to_wy,source,source_url,note
+Bellandur Lake,sewage-fed,,2019,"Bareuther, Klinge and Buerkert (2020), Remote Sensing 12(22), 3843",https://doi.org/10.3390/rs12223843,valid only for water years before 2020 (user decision 2026-12-03); see interventions.csv
+Varthur Lake,sewage-fed,,2019,"Bareuther, Klinge and Buerkert (2020), Remote Sensing 12(22), 3843",https://doi.org/10.3390/rs12223843,valid only for water years before 2020 (user decision 2026-12-03); see interventions.csv
+Jakkur Lake,treated-wastewater-fed,,,"Jamwal, Carvalho, Bhattacharyya and Muttepawar (2023), Environmental Monitoring and Assessment 195(11), 1294",,valid for all years; DOI/URL not recorded in the proposal
+Nayandahalli Lake,treated-wastewater-fed,2022,,Deccan Herald: BWSSB releases treated water into the newly rejuvenated lake (Feb 2023),https://www.deccanherald.com/india/karnataka/bengaluru/bwssb-releases-treated-water-into-lake-1187349.html,second treated-wastewater reference lake (user decision 2026-12-03); WY2022 = Jun 2022 - May 2023

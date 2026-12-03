@@ -1,0 +1,5 @@
+lake_id,lake,label,label_years_used,years,mean_wetness_in_label_years,note,whole_series_score,whole_series_rank,whole_series_years,whole_series_slope,score,score_lo,score_hi,slope_per_100mm,n_boot_used
+L001,Bellandur Lake,sewage-fed,1,2017,0.882,fewer than 5 label years: no score for the label period,,,1,,,,,,
+L002,Varthur Lake,sewage-fed,2,"2017,2018",0.934,fewer than 5 label years: no score for the label period,,,2,,,,,,
+L006,Jakkur Lake,treated-wastewater-fed,9,"2017,2018,2019,2020,2021,2022,2023,2024,2025",0.932,,0.954284329007792,3.0,9,-0.008791170620601807,0.954284329007792,0.9374737240609663,0.9741439808371627,-0.008791170620601807,1000.0
+L114,Nayandahalli Lake,treated-wastewater-fed,4,"2022,2023,2024,2025",0.756,fewer than 5 label years: no score for the label period,0.4999855820185973,81.0,9,-0.05089697423026851,,,,,

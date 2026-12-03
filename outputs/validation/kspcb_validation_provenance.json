@@ -1,0 +1,43 @@
+{
+  "script": "scripts/08_kspcb_validation.py",
+  "run_utc": "2026-12-03T15:12:17+00:00",
+  "config": {
+    "seed": 42,
+    "n_boot": 2000,
+    "n_perm": 9999,
+    "n_blocks": 10,
+    "knn": 5,
+    "moran_perm": 999
+  },
+  "frozen_hypotheses": "CLAUDE.md, section 'Pre-declared KSPCB validation hypotheses'",
+  "pairing_accounting": [
+    {
+      "step": "all KSPCB station-months",
+      "rows": 4704
+    },
+    {
+      "step": "station matched high/medium",
+      "rows": 2859
+    },
+    {
+      "step": "lake not flagged 'not a lake'",
+      "rows": 2859
+    },
+    {
+      "step": "dropped: water year without a satellite class (H3)",
+      "rows": 384
+    },
+    {
+      "step": "dropped: intervention water year",
+      "rows": 100
+    },
+    {
+      "step": "paired samples used",
+      "rows": 2375
+    }
+  ],
+  "lakes_in_h1": 79,
+  "lakes_contributing_to_both_groups": 16,
+  "unit": "lake x class group (persistent / low water) within paired water years",
+  "censoring": "BDL medians ranked below all observed values"
+}

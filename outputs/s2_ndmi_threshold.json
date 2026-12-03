@@ -1,0 +1,36 @@
+{
+  "ndmi_threshold": 0.22000000000000108,
+  "wet_rule": "median MNDWI > 0.0 OR median NDMI > threshold",
+  "method": "minimise P(land >= t) + P(weed < t) over bin edges",
+  "fit_classes": {
+    "high (wet vegetation)": "Bellandur non-water surface (2023-03)",
+    "low (dry land)": "Land ring (01-04/2023)"
+  },
+  "reference_only": "Jakkur open water (01-04/2023)",
+  "bellandur_nonwater_below_frac": 0.8951180941692598,
+  "land_commission_frac": 0.0898272017837235,
+  "wet_rule_shares": {
+    "bellandur_march_wet_share": 0.2550763100867957,
+    "bellandur_march_open_water_share": 0.1679268065098097,
+    "jakkur_dry_wet_share": 1.0,
+    "land_ring_dry_wet_share": 0.09905335170958868
+  },
+  "pixels": {
+    "Jakkur open water (01-04/2023)": 9472,
+    "Bellandur non-water surface (2023-03)": 19603,
+    "Land ring (01-04/2023)": 143520
+  },
+  "histogram_bins": [
+    -1.0,
+    1.0,
+    0.02
+  ],
+  "regions": {
+    "lake": "lake polygon inset by 50 m (EPSG:32643)",
+    "land": "ring 100-300 m outside shoreline, minus all lakes >= 3 ha"
+  },
+  "image": "monthly median of per-scene NDMI/MNDWI, GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED cs_cdf >= 0.6",
+  "scale_m": 10,
+  "crs": "EPSG:32643",
+  "run_utc": "2026-12-03T11:11:13+00:00"
+}

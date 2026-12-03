@@ -1,0 +1,83 @@
+{
+  "script": "scripts/02d_landsat_check.py",
+  "run_utc": "2026-12-03T11:57:16+00:00",
+  "earthengine_api_version": "1.7.55",
+  "collection": "LANDSAT/LC08/C02/T1_L2",
+  "months": [
+    "2017-01",
+    "2019-12"
+  ],
+  "scale_factors": "SR = DN * 2.75e-05 + (-0.2)",
+  "cloud_mask": "QA_PIXEL bits [0, 1, 2, 3, 4, 5] all 0 and QA_RADSAT == 0",
+  "indices": {
+    "ndvi": "normalizedDifference(SR_B5, SR_B4)",
+    "mndwi": "normalizedDifference(SR_B3, SR_B6)"
+  },
+  "composite": "monthly median of per-scene indices",
+  "rules": {
+    "water": "MNDWI > 0.0",
+    "green": "NDVI > 0.3",
+    "neither": "1 - share(water OR green)"
+  },
+  "quality_rule": "l8_ok = valid_frac >= 0.6; values missing otherwise",
+  "reduction": {
+    "reducer": "mean (pixel-area weighted)",
+    "scale_m": 30,
+    "crs": "EPSG:32643",
+    "geometry": "10 m inward lake footprint (lakes.gpkg layer lakes_inner10m)"
+  },
+  "thumbnails": [
+    {
+      "lake": "Bellandur",
+      "month": "2017-04",
+      "scene_date": "2017-04-08",
+      "scene_id": "LC08_144051_20170408",
+      "clear_share": 1,
+      "file": "outputs\\thumbnails\\landsat\\Bellandur_2017-04_2017-04-08.png"
+    },
+    {
+      "lake": "Bellandur",
+      "month": "2018-04",
+      "scene_date": "2018-04-11",
+      "scene_id": "LC08_144051_20180411",
+      "clear_share": 1,
+      "file": "outputs\\thumbnails\\landsat\\Bellandur_2018-04_2018-04-11.png"
+    },
+    {
+      "lake": "Varthur",
+      "month": "2017-04",
+      "scene_date": "2017-04-24",
+      "scene_id": "LC08_144051_20170424",
+      "clear_share": 1,
+      "file": "outputs\\thumbnails\\landsat\\Varthur_2017-04_2017-04-24.png"
+    },
+    {
+      "lake": "Varthur",
+      "month": "2018-04",
+      "scene_date": "2018-04-27",
+      "scene_id": "LC08_144051_20180427",
+      "clear_share": 1,
+      "file": "outputs\\thumbnails\\landsat\\Varthur_2018-04_2018-04-27.png"
+    },
+    {
+      "lake": "Jakkur",
+      "month": "2017-04",
+      "scene_date": "2017-04-08",
+      "scene_id": "LC08_144051_20170408",
+      "clear_share": 1,
+      "file": "outputs\\thumbnails\\landsat\\Jakkur_2017-04_2017-04-08.png"
+    },
+    {
+      "lake": "Jakkur",
+      "month": "2018-04",
+      "scene_date": "2018-04-11",
+      "scene_id": "LC08_144051_20180411",
+      "clear_share": 1,
+      "file": "outputs\\thumbnails\\landsat\\Jakkur_2018-04_2018-04-11.png"
+    }
+  ],
+  "outputs": [
+    "outputs/landsat_check_2017_2019.csv",
+    "outputs/landsat_check_seasonal.csv"
+  ]
+}

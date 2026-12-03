@@ -1,0 +1,82 @@
+{
+ "script": "scripts/12d_web_hires_imagery.py",
+ "run_utc": "2026-12-03T19:21:56+00:00",
+ "collection": "COPERNICUS/S2_SR_HARMONIZED + Cloud Score+ cs_cdf >= 0.6, median Jan-Apr",
+ "visualisation": {
+  "bands": [
+   "B4",
+   "B3",
+   "B2"
+  ],
+  "min": 0,
+  "max": 2600,
+  "gamma": 1.15
+ },
+ "note": "Display only. Lake outlines and the water / green / bare shares shown beside them come from Landsat (outputs/landsat_dry_season_yearly.csv).",
+ "ee_version": "1.7.55",
+ "scenes": [
+  {
+   "lake_id": "L001",
+   "lake": "Bellandur",
+   "year": 2017,
+   "file": "scenes_s2/s2_Bellandur_2017.webp",
+   "width": 1386,
+   "height": 747,
+   "n_scenes": 6,
+   "date_range": [
+    "2017-01-01",
+    "2017-05-01"
+   ],
+   "grid_epsg32643": [
+    786480,
+    1430340,
+    791100,
+    1432830
+   ],
+   "scale_m": 10,
+   "display_upscale": 3
+  },
+  {
+   "lake_id": "L001",
+   "lake": "Bellandur",
+   "year": 2023,
+   "file": "scenes_s2/s2_Bellandur_2023.webp",
+   "width": 1386,
+   "height": 747,
+   "n_scenes": 24,
+   "date_range": [
+    "2023-01-01",
+    "2023-05-01"
+   ],
+   "grid_epsg32643": [
+    786480,
+    1430340,
+    791100,
+    1432830
+   ],
+   "scale_m": 10,
+   "display_upscale": 3
+  },
+  {
+   "lake_id": "L006",
+   "lake": "Jakkur",
+   "year": 2024,
+   "file": "scenes_s2/s2_Jakkur_2024.webp",
+   "width": 1269,
+   "height": 693,
+   "n_scenes": 24,
+   "date_range": [
+    "2024-01-01",
+    "2024-05-01"
+   ],
+   "grid_epsg32643": [
+    780990,
+    1447020,
+    785220,
+    1449330
+   ],
+   "scale_m": 10,
+   "display_upscale": 3
+  }
+ ]
+}

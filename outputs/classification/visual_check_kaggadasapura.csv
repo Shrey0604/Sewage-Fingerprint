@@ -1,0 +1,4 @@
+lake_id,month,scene_date,mean_cs_cdf,file
+L037,2019-03,2019-03-15,0.8969411593131846,outputs\classification\thumbnails\L037_2019-03.png
+L037,2022-03,2022-03-04,0.9018803654924898,outputs\classification\thumbnails\L037_2022-03.png
+L037,2025-03,2025-03-15,0.8958198599637891,outputs\classification\thumbnails\L037_2025-03.png

@@ -1,0 +1,21 @@
+lake_id,name,rule_class_median_2017_2025,rule_class_wy2024,seen_oct2024_mar2025,visual_category,agrees_with_wy2024_numbers
+L016,Kogilu Lake,seasonal,persistent clear water,"Mar: dark open water over most of the lake, green vegetation in the NE corner; bare/construction ground to the SW. Oct partly cloudy, water visible.",open water (recently),yes
+L017,Attur Lake,seasonal,persistent clear water,"Mar: whole lake dark green-black, reads as water with some vegetation; built-up and bare plots around. Oct hazy.",open water (recently),yes
+L024,Saul Kere,seasonal,persistent weedy,"Oct: green vegetated surface. Mar: dark open-water core with green weeds around it; dense built-up all round.",weeds + water,yes
+L040,Lal Bahadur Shastri Nagar Lake,seasonal,seasonal,"Small irregular basin hemmed in by dense housing; Mar mostly green-brown with little open water; Oct cloudy.",dry vegetation; built-up to the edge,yes
+L043,Ullal Lake,seasonal,seasonal,"Bright green grass-like cover in both months, no open water visible.",dry vegetation,yes
+L059,(unnamed),seasonal,seasonal,"Olive-green scrub in both months next to a flyover; no open water visible.",dry vegetation,yes
+L070,BEL Lake,seasonal,seasonal,"Oct: dark, wet-looking surface. Mar: tan bare bed with a green rim.",seasonal fill on a dry bed,partly (S1 sees little water in Oct)
+L075,Amruthalli Lake,seasonal,persistent clear water,"Mar: dark open water around a central island, green rim; built-up around. Oct hazy.",open water (recently),yes
+L083,Pattandur Agrahara Lake,seasonal,seasonal,"Mixed green and tan patches, no open water; apartment blocks on the south side.",dry vegetation / part bare,yes
+L114,Nayandahalli Lake,seasonal,persistent clear water,"Mar: dark open water filling the lake between road flyovers; Oct similar but greener.",open water (recently),yes
+L116,(unnamed),seasonal,seasonal,"Mar: green field with an oval running track inside the outline; looks like a park or sports ground, not a lake. Oct cloudy.",park / sports ground,yes (no water)
+L118,Mylasandra Tank,seasonal,seasonal,"Oct: pale grey-tan interior. Mar: tan bed with a small dark water patch at the south end.",dry bed with a small pool,yes
+L053,(unnamed),persistent clear water,persistent clear water,"Dark open water in both months.",open water,yes
+L078,Sunkalpalya Lake,persistent clear water,persistent clear water,"Mar: dark water / dark olive surface filling the lake; Oct cloudy.",open water,yes
+L091,Parappana Agrahara Lake,persistent clear water,persistent weedy,"Mar: bright green mat over almost the whole lake (floating weeds); Oct greenish surface.",weed-covered water (recently),yes
+L107,Basavanapura Kere,persistent clear water,persistent clear water,"Dark open water in both months; construction ground to the north.",open water,yes
+L001,Bellandur Lake,persistent weedy,persistent weedy (intervention year),"Intervention year. Mar: green weed patches, brown/bare western cells, dark water in the east basin.",mixed: weeds + bare + water (drained parts),n/a (intervention)
+L002,Varthur Lake,persistent weedy,seasonal (intervention year),"Intervention year. Oct: dark water. Mar: brown/tan bare bed with green strips in the west.",drained bed in dry season,n/a (intervention)
+L044,Chikka Beguru Lake,persistent weedy,persistent weedy,"Green vegetation mat over the whole lake in both months, no open water visible.",weed-covered,yes
+L049,Puttenahalli Lake,persistent weedy,persistent weedy,"Mar: open water at the east end, green weeds over the west; Oct cloudy.",weeds + water,yes

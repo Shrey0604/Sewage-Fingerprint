@@ -1,0 +1,17 @@
+{
+  "script": "scripts/10c_rq5_analysis.py",
+  "label": "exploratory (proposal RQ5)",
+  "config": {
+    "seed": 42,
+    "n_boot": 2000,
+    "n_perm": 9999,
+    "n_blocks": 10,
+    "knn": 5,
+    "knn_alt": 8,
+    "moran_perm": 999
+  },
+  "run_utc": "2026-12-03T16:00:07+00:00",
+  "n_lakes": 117,
+  "n_flagged": 3,
+  "kspcb_used": false
+}

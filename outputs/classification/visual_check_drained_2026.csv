@@ -1,0 +1,13 @@
+lake_id,month,scene_date,mean_cs_cdf,file
+L014,2025-03,2025-03-13,0.8979691184656818,outputs\classification\thumbnails\L014_2025-03.png
+L014,2026-01,2026-01-22,0.9048079934697272,outputs\classification\thumbnails\L014_2026-01.png
+L014,2026-03,2026-03-10,0.8986820519708881,outputs\classification\thumbnails\L014_2026-03.png
+L014,2026-05,2026-05-02,0.8678313468317711,outputs\classification\thumbnails\L014_2026-05.png
+L007,2025-03,2025-03-13,0.8993970061075557,outputs\classification\thumbnails\L007_2025-03.png
+L007,2026-01,2026-01-22,0.9042987142085861,outputs\classification\thumbnails\L007_2026-01.png
+L007,2026-03,2026-03-10,0.8938692088626315,outputs\classification\thumbnails\L007_2026-03.png
+L007,2026-05,2026-05-02,0.8822861885722931,outputs\classification\thumbnails\L007_2026-05.png
+L010,2025-03,2025-03-13,0.9033117383321719,outputs\classification\thumbnails\L010_2025-03.png
+L010,2026-01,2026-01-22,0.9065379410718578,outputs\classification\thumbnails\L010_2026-01.png
+L010,2026-03,2026-03-10,0.9020272853245145,outputs\classification\thumbnails\L010_2026-03.png
+L010,2026-05,2026-05-02,0.8676362371414105,outputs\classification\thumbnails\L010_2026-05.png

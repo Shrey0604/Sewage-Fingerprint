@@ -1,0 +1,296 @@
+{
+ "generated_utc": "2026-12-03T19:28:47+00:00",
+ "script": "scripts/12_build_web_data.py",
+ "crs": "EPSG:4326 for all GeoJSON",
+ "missing_values": "null, never filled",
+ "total_bytes": 2355089,
+ "budget_bytes": 10485760,
+ "files": [
+  {
+   "file": "catchments.geojson",
+   "bytes": 199469,
+   "sources": [
+    "outputs/web/catchments.geojson"
+   ],
+   "description": "Incremental catchments from the GLO-30 surface model (exploratory)"
+  },
+  {
+   "file": "chains.geojson",
+   "bytes": 15095,
+   "sources": [
+    "outputs/web/lake_chains.geojson"
+   ],
+   "description": "Straight links from each lake to the next lake downstream (D8 trace)"
+  },
+  {
+   "file": "city.geojson",
+   "bytes": 88693,
+   "sources": [
+    "data/osm_cache/f1e6ea0ba59974034d2f3a60aa923b7efa24c8fe.json"
+   ],
+   "description": "OSM city boundary (Nominatim), for the map outline"
+  },
+  {
+   "file": "csv/dry_season_wetness_scores.csv",
+   "bytes": 27368,
+   "sources": [
+    "outputs/score/dry_season_wetness_scores.csv"
+   ],
+   "description": "Dry-season wetness scores"
+  },
+  {
+   "file": "csv/kspcb_lake_summary.csv",
+   "bytes": 7530,
+   "sources": [
+    "outputs/validation/kspcb_lake_summary.csv"
+   ],
+   "description": "KSPCB medians for matched lakes (validation only)"
+  },
+  {
+   "file": "csv/lake_classes.csv",
+   "bytes": 96759,
+   "sources": [
+    "outputs/classification/lake_classes.csv"
+   ],
+   "description": "Lake classes and confidence"
+  },
+  {
+   "file": "csv/lake_periods.csv",
+   "bytes": 19987,
+   "sources": [
+    "outputs/switches/lake_periods.csv"
+   ],
+   "description": "Class periods between switches"
+  },
+  {
+   "file": "csv/landsat_dry_season_yearly.csv",
+   "bytes": 219686,
+   "sources": [
+    "outputs/landsat_dry_season_yearly.csv"
+   ],
+   "description": "Landsat Jan-Apr shares per lake and year"
+  },
+  {
+   "file": "csv/rq5_lakes.csv",
+   "bytes": 37605,
+   "sources": [
+    "outputs/catchments/rq5_lakes.csv"
+   ],
+   "description": "Catchments, chains and plant distances (exploratory)"
+  },
+  {
+   "file": "csv/switch_events.csv",
+   "bytes": 17491,
+   "sources": [
+    "outputs/switches/switch_events.csv"
+   ],
+   "description": "Agreed switch events"
+  },
+  {
+   "file": "embedding.json",
+   "bytes": 15815,
+   "sources": [
+    "outputs/web/lake_embedding.json"
+   ],
+   "description": "POST-HOC CNN autoencoder version A (no rain): latent position, type and similar lakes, with caveat"
+  },
+  {
+   "file": "events.json",
+   "bytes": 6028,
+   "sources": [
+    "data/interventions.csv",
+    "data/documented_events.csv",
+    "outputs/switches/independent_test.csv"
+   ],
+   "description": "Documented interventions and independent test events with news source URLs and detection result (agreed method)"
+  },
+  {
+   "file": "kspcb.json",
+   "bytes": 31003,
+   "sources": [
+    "outputs/validation/kspcb_lake_summary.csv"
+   ],
+   "description": "KSPCB medians for the 81 high/medium-matched lakes (validation only)"
+  },
+  {
+   "file": "kspcb_h1.json",
+   "bytes": 16505,
+   "sources": [
+    "outputs/validation/h1_results.csv",
+    "outputs/validation/h1_units.csv"
+   ],
+   "description": "Frozen H1 test results and lake-period units"
+  },
+  {
+   "file": "kspcb_stations.geojson",
+   "bytes": 28259,
+   "sources": [
+    "data/kspcb/stations.csv",
+    "data/kspcb/name_matches.csv"
+   ],
+   "description": "KSPCB stations with coordinates inside the Bengaluru box; 'used' = high/medium match (validation only)"
+  },
+  {
+   "file": "lakes.geojson",
+   "bytes": 270233,
+   "sources": [
+    "outputs/web/lakes.geojson",
+    "outputs/score/dry_season_wetness_scores.csv",
+    "outputs/catchments/rq5_lakes.csv",
+    "outputs/switches/switch_events.csv",
+    "outputs/validation/kspcb_lake_summary.csv",
+    "outputs/web/lake_embedding.json",
+    "data/labels.csv",
+    "data/lake_flags.csv"
+   ],
+   "description": "119 OSM water bodies (117 lakes + 2 excluded non-lakes), EPSG:4326, with class, confidence, score, chain and plant lookups"
+  },
+  {
+   "file": "landsat.json",
+   "bytes": 147088,
+   "sources": [
+    "outputs/landsat_dry_season_yearly.csv",
+    "outputs/landsat_ndmi_threshold.json"
+   ],
+   "description": "Dry-season (Jan-Apr) surface shares per lake and year"
+  },
+  {
+   "file": "periods.json",
+   "bytes": 71575,
+   "sources": [
+    "outputs/web/lake_periods.json",
+    "outputs/switches/switch_events.csv"
+   ],
+   "description": "Class periods between agreed switches, and every agreed switch event (NaN in source written as null)"
+  },
+  {
+   "file": "plants_large.geojson",
+   "bytes": 11402,
+   "sources": [
+    "data/catchments/osm_wastewater_plants.gpkg",
+    "outputs/catchments/rq5_posthoc_large_plants.json"
+   ],
+   "description": "POST-HOC RQ5 subset: OSM man_made=wastewater_plant polygons with footprint >= 0.5 ha (area in EPSG:32643), as points"
+  },
+  {
+   "file": "scenes.json",
+   "bytes": 20934,
+   "sources": [
+    "outputs/figures/data/landsat_thumbnails_provenance.json",
+    "outputs/landsat_dry_season_yearly.csv",
+    "data/lakes.gpkg"
+   ],
+   "description": "Landsat scenes used in F2 with lake outlines in pixel coordinates"
+  },
+  {
+   "file": "scenes/landsat_Bellandur_2017-03.png",
+   "bytes": 41458,
+   "sources": [
+    "outputs/figures/data/landsat_Bellandur_2017-03.tif"
+   ],
+   "description": "Landsat true colour Bellandur 2017-03-23, 4x nearest upscale"
+  },
+  {
+   "file": "scenes/landsat_Bellandur_2023-03.png",
+   "bytes": 44468,
+   "sources": [
+    "outputs/figures/data/landsat_Bellandur_2023-03.tif"
+   ],
+   "description": "Landsat true colour Bellandur 2023-03-08, 4x nearest upscale"
+  },
+  {
+   "file": "scenes/landsat_Jakkur_2023-02.png",
+   "bytes": 38708,
+   "sources": [
+    "outputs/figures/data/landsat_Jakkur_2023-02.tif"
+   ],
+   "description": "Landsat true colour Jakkur 2023-02-20, 4x nearest upscale"
+  },
+  {
+   "file": "scenes/landsat_Jakkur_2023-03.png",
+   "bytes": 33920,
+   "sources": [
+    "outputs/figures/data/landsat_Jakkur_2023-03.tif"
+   ],
+   "description": "Landsat true colour Jakkur 2023-03-16, 4x nearest upscale"
+  },
+  {
+   "file": "scenes/landsat_Jakkur_2024-03.png",
+   "bytes": 36373,
+   "sources": [
+    "outputs/figures/data/landsat_Jakkur_2024-03.tif"
+   ],
+   "description": "Landsat true colour Jakkur 2024-03-18, 4x nearest upscale"
+  },
+  {
+   "file": "scenes_s2/s2_Bellandur_2017.webp",
+   "bytes": 139724,
+   "sources": [
+    "scripts/12d_web_hires_imagery.py (Earth Engine, display only)"
+   ],
+   "description": "Sentinel-2 Jan-Apr median true colour of a reference lake, 10 m"
+  },
+  {
+   "file": "scenes_s2/s2_Bellandur_2023.webp",
+   "bytes": 151076,
+   "sources": [
+    "scripts/12d_web_hires_imagery.py (Earth Engine, display only)"
+   ],
+   "description": "Sentinel-2 Jan-Apr median true colour of a reference lake, 10 m"
+  },
+  {
+   "file": "scenes_s2/s2_Jakkur_2024.webp",
+   "bytes": 157550,
+   "sources": [
+    "scripts/12d_web_hires_imagery.py (Earth Engine, display only)"
+   ],
+   "description": "Sentinel-2 Jan-Apr median true colour of a reference lake, 10 m"
+  },
+  {
+   "file": "scenes_s2/scenes_s2.json",
+   "bytes": 1622,
+   "sources": [
+    "scripts/12d_web_hires_imagery.py (Earth Engine, display only)"
+   ],
+   "description": "Provenance of the Sentinel-2 lake scenes"
+  },
+  {
+   "file": "series.json",
+   "bytes": 340911,
+   "sources": [
+    "outputs/web/monthly_series.json"
+   ],
+   "description": "Monthly per-lake series Jan 2017 - Oct 2026, columnar, rounded"
+  },
+  {
+   "file": "stats.json",
+   "bytes": 12816,
+   "sources": [
+    "data/kspcb/reports.csv",
+    "data/lake_flags.csv",
+    "outputs/catchments/rq5_kruskal.csv",
+    "outputs/catchments/rq5_lakes.csv",
+    "outputs/catchments/rq5_posthoc_large_plants.csv",
+    "outputs/catchments/rq5_posthoc_large_plants.json",
+    "outputs/classification/final_class_counts.csv",
+    "outputs/classification/run_meta.json",
+    "outputs/cnn_posthoc/comparison.csv",
+    "outputs/dry_season_provenance.json",
+    "outputs/landsat_ndmi_threshold.json",
+    "outputs/s1_threshold.json",
+    "outputs/score/dry_season_wetness_lake_years.csv",
+    "outputs/score/dry_season_wetness_scores.csv",
+    "outputs/score/score_provenance.json",
+    "outputs/switches/independent_test.csv",
+    "outputs/switches/method_validation.csv",
+    "outputs/switches/switch_events.csv",
+    "outputs/validation/exploratory_quality_results.csv",
+    "outputs/validation/h1_results.csv",
+    "outputs/validation/h1_units.csv",
+    "outputs/validation/kspcb_lake_summary.csv",
+    "outputs/validation/kspcb_pairing_accounting.csv"
+   ],
+   "description": "Headline numbers for the story and methods pages, each with its source file"
+  }
+ ]
+}

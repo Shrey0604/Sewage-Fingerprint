@@ -1,0 +1,1036 @@
+lake_id,water_year,name,cnn_kmeans,cnn_gmm,rule_class,kmeans_original
+L001,2017,Bellandur Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L002,2017,Varthur Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L002,2018,Varthur Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L003,2017,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2018,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2019,Yelahanka Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L003,2020,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2021,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2022,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2023,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2024,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L003,2025,Yelahanka Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L004,2017,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L004,2018,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L004,2019,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L004,2020,Madiwala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L004,2021,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L004,2022,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L004,2023,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.73),persistent open water,persistent open water
+L004,2024,Madiwala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L004,2025,Madiwala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.73),persistent open water,persistent open water
+L005,2017,Kalkere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L005,2018,Kalkere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L005,2019,Kalkere Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L005,2020,Kalkere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L005,2021,Kalkere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L005,2022,Kalkere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L005,2023,Kalkere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L005,2024,Kalkere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,persistent open water
+L005,2025,Kalkere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L006,2017,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L006,2018,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L006,2019,Jakkur Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L006,2020,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L006,2021,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L006,2022,Jakkur Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L006,2023,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L006,2024,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L006,2025,Jakkur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L007,2017,Hebbal Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L007,2018,Hebbal Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L007,2019,Hebbal Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L007,2020,Hebbal Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L007,2021,Hebbal Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L007,2022,Hebbal Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L007,2023,Hebbal Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L007,2024,Hebbal Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L008,2017,Begur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L008,2018,Begur Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L008,2019,Begur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L008,2020,Begur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L008,2021,Begur Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L008,2022,Begur Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L008,2023,Begur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L008,2024,Begur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L008,2025,Begur Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L009,2017,Hulimavu Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,persistent open water
+L009,2018,Hulimavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,persistent open water
+L009,2019,Hulimavu Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L009,2020,Hulimavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,persistent open water
+L009,2021,Hulimavu Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L009,2022,Hulimavu Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L009,2023,Hulimavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L009,2024,Hulimavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L009,2025,Hulimavu Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L010,2017,Ulsoor Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L010,2018,Ulsoor Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L010,2019,Ulsoor Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L010,2020,Ulsoor Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L010,2021,Ulsoor Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L010,2022,Ulsoor Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L010,2023,Ulsoor Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L010,2024,Ulsoor Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L011,2017,Doddanekundi Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L011,2018,Doddanekundi Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L011,2019,Doddanekundi Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L011,2020,Doddanekundi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L011,2021,Doddanekundi Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L011,2022,Doddanekundi Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L011,2023,Doddanekundi Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L011,2024,Doddanekundi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L011,2025,Doddanekundi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L012,2017,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L012,2018,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L012,2019,Rachenahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L012,2020,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L012,2021,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L012,2022,Rachenahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L012,2023,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L012,2024,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L012,2025,Rachenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L013,2017,Doddabommasandra Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L013,2018,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L013,2019,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L013,2020,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L013,2021,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L013,2022,Doddabommasandra Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L013,2023,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L013,2024,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L013,2025,Doddabommasandra Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L014,2017,Nagawara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L014,2018,Nagawara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L014,2019,Nagawara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L014,2020,Nagawara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L014,2021,Nagawara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L014,2022,Nagawara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L014,2023,Nagawara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L014,2024,Nagawara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L015,2017,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L015,2018,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L015,2019,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L015,2020,Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L015,2021,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L015,2022,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L015,2023,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.73),persistent open water,persistent open water
+L015,2024,Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L015,2025,Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.73),persistent open water,persistent open water
+L016,2017,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L016,2018,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L016,2019,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L016,2020,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L016,2021,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L016,2022,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L016,2023,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L016,2024,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L016,2025,Kogilu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,persistent open water
+L017,2017,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L017,2018,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L017,2019,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L017,2020,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L017,2021,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L017,2022,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L017,2023,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L017,2024,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L017,2025,Attur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L018,2017,Sarakki Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L018,2018,Sarakki Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L018,2019,Sarakki Kere,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L018,2020,Sarakki Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L018,2021,Sarakki Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L018,2022,Sarakki Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L018,2023,Sarakki Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L018,2024,Sarakki Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L018,2025,Sarakki Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L020,2017,Chikka Bellanduru Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L020,2018,Chikka Bellanduru Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L020,2019,Chikka Bellanduru Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L020,2020,Chikka Bellanduru Lake,partial water (S1 mean 0.39),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L020,2021,Chikka Bellanduru Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L020,2022,Chikka Bellanduru Lake,partial water (S1 mean 0.39),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L020,2023,Chikka Bellanduru Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L020,2024,Chikka Bellanduru Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L020,2025,Chikka Bellanduru Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L021,2017,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L021,2018,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L021,2019,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L021,2020,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L021,2021,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L021,2022,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L021,2023,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L021,2024,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L021,2025,Gantiganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L022,2017,Narasappanahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L022,2018,Narasappanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L022,2019,Narasappanahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L022,2020,Narasappanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L022,2021,Narasappanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L022,2022,Narasappanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L022,2023,Narasappanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L022,2024,Narasappanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L022,2025,Narasappanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L023,2017,Kaikondrahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L023,2018,Kaikondrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L023,2019,Kaikondrahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L023,2020,Kaikondrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L023,2021,Kaikondrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L023,2022,Kaikondrahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L023,2023,Kaikondrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L023,2024,Kaikondrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L023,2025,Kaikondrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L024,2017,Saul Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L024,2018,Saul Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L024,2019,Saul Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L024,2020,Saul Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L024,2021,Saul Kere,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L024,2022,Saul Kere,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L024,2023,Saul Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L024,2024,Saul Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L024,2025,Saul Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L025,2017,Kodigehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L025,2018,Kodigehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L025,2019,Kodigehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L025,2020,Kodigehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L025,2021,Kodigehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L025,2022,Kodigehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L025,2023,Kodigehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L025,2024,Kodigehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L025,2025,Kodigehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L026,2017,Horamavu Agara Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L026,2018,Horamavu Agara Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L026,2019,Horamavu Agara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L026,2020,Horamavu Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L026,2021,Horamavu Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L026,2022,Horamavu Agara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L026,2023,Horamavu Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L026,2024,Horamavu Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L026,2025,Horamavu Agara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L027,2017,Allalasandra Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L027,2018,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L027,2019,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L027,2020,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L027,2021,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L027,2022,Allalasandra Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L027,2023,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L027,2024,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L027,2025,Allalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L028,2017,Hosakerahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2018,Hosakerahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2019,Hosakerahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2020,Hosakerahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2021,Hosakerahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2022,Hosakerahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2023,Hosakerahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2024,Hosakerahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L028,2025,Hosakerahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2017,Vengayyana Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L029,2018,Vengayyana Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2019,Vengayyana Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2020,Vengayyana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2021,Vengayyana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2022,Vengayyana Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2023,Vengayyana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,2024,Vengayyana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L029,2025,Vengayyana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L030,2017,Hosakere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L030,2018,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L030,2019,Hosakere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L030,2020,Hosakere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L030,2021,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L030,2022,Hosakere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L030,2023,Hosakere,partial water (S1 mean 0.39),partial water (S1 mean 0.48),persistent open water,persistent open water
+L030,2024,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L030,2025,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L031,2017,Mallathahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L031,2018,Mallathahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L031,2019,Mallathahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L031,2020,Mallathahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L031,2021,Mallathahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L031,2022,Mallathahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L031,2023,Mallathahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L031,2024,Mallathahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L031,2025,Mallathahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L032,2017,Gunjuru Palya Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L032,2018,Gunjuru Palya Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L032,2019,Gunjuru Palya Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L032,2020,Gunjuru Palya Lake,partial water (S1 mean 0.39),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L032,2021,Gunjuru Palya Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L032,2022,Gunjuru Palya Lake,partial water (S1 mean 0.39),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L032,2023,Gunjuru Palya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L032,2024,Gunjuru Palya Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L032,2025,Gunjuru Palya Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L033,2017,Kasavanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L033,2018,Kasavanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L033,2019,Kasavanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L033,2020,Kasavanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L033,2021,Kasavanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L033,2022,Kasavanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L033,2023,Kasavanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L033,2024,Kasavanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L033,2025,Kasavanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L034,2017,Sankey Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L034,2018,Sankey Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L034,2019,Sankey Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L034,2020,Sankey Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L034,2021,Sankey Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L034,2022,Sankey Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L034,2023,Sankey Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L034,2024,Sankey Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L034,2025,Sankey Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L035,2017,Lalbagh Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L035,2018,Lalbagh Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L035,2019,Lalbagh Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L035,2020,Lalbagh Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L035,2021,Lalbagh Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L035,2022,Lalbagh Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L035,2023,Lalbagh Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L035,2024,Lalbagh Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L035,2025,Lalbagh Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L036,2017,Hosakere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L036,2018,Hosakere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L036,2019,Hosakere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L036,2020,Hosakere,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L036,2021,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L036,2022,Hosakere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L036,2023,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L036,2024,Hosakere,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L036,2025,Hosakere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2017,Kaggadasapura Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2018,Kaggadasapura Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2019,Kaggadasapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2020,Kaggadasapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2021,Kaggadasapura Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2022,Kaggadasapura Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L037,2023,Kaggadasapura Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,2024,Kaggadasapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L037,2025,Kaggadasapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L038,2017,Gottigere Tank,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L038,2018,Gottigere Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L038,2019,Gottigere Tank,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L038,2020,Gottigere Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L038,2021,Gottigere Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L038,2022,Gottigere Tank,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L038,2023,Gottigere Tank,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L038,2024,Gottigere Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L038,2025,Gottigere Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L039,2017,Doddabidirakallu Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2018,Doddabidirakallu Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2019,Doddabidirakallu Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2020,Doddabidirakallu Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2021,Doddabidirakallu Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2022,Doddabidirakallu Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2023,Doddabidirakallu Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,2024,Doddabidirakallu Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L039,2025,Doddabidirakallu Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L040,2017,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L040,2018,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L040,2019,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L040,2020,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L040,2021,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L040,2022,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L040,2023,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L040,2024,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,persistent open water
+L040,2025,Lal Bahadur Shastri Nagar Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,persistent open water
+L041,2017,Konasandra Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L041,2018,Konasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L041,2019,Konasandra Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L041,2020,Konasandra Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L041,2021,Konasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L041,2022,Konasandra Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L041,2023,Konasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L041,2024,Konasandra Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L041,2025,Konasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L042,2017,Herohalli Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L042,2018,Herohalli Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L042,2019,Herohalli Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L042,2020,Herohalli Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L042,2021,Herohalli Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L042,2022,Herohalli Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L042,2023,Herohalli Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L042,2024,Herohalli Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.36),persistent open water,persistent open water
+L042,2025,Herohalli Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L043,2017,Ullal Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L043,2018,Ullal Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L043,2019,Ullal Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L043,2020,Ullal Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L043,2021,Ullal Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L043,2022,Ullal Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,persistent open water
+L043,2023,Ullal Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L043,2024,Ullal Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L043,2025,Ullal Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2017,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2018,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2019,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2020,Chikka Beguru Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2021,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2022,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2023,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2024,Chikka Beguru Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,2025,Chikka Beguru Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2017,Abbigere Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2018,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2019,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2020,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2021,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2022,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2023,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,2024,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L045,2025,Abbigere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,persistent open water
+L046,2017,Kengeri Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2018,Kengeri Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2019,Kengeri Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2020,Kengeri Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2021,Kengeri Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2022,Kengeri Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2023,Kengeri Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2024,Kengeri Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,2025,Kengeri Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L047,2017,Dore Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L047,2018,Dore Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L047,2019,Dore Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L047,2020,Dore Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L047,2021,Dore Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L047,2022,Dore Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L047,2023,Dore Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L047,2024,Dore Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L047,2025,Dore Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L048,2017,Nallurahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L048,2018,Nallurahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L048,2019,Nallurahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L048,2020,Nallurahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L048,2021,Nallurahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L048,2022,Nallurahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L048,2023,Nallurahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L048,2024,Nallurahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L048,2025,Nallurahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L049,2017,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L049,2018,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L049,2019,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L049,2020,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L049,2021,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L049,2022,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L049,2023,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L049,2024,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L049,2025,Puttenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2017,Singapura Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2018,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2019,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2020,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2021,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2022,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2023,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,2024,Singapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L050,2025,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L051,2017,Haralur Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L051,2018,Haralur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L051,2019,Haralur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L051,2020,Haralur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L051,2021,Haralur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L051,2022,Haralur Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L051,2023,Haralur Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.48),persistent open water,persistent open water
+L051,2024,Haralur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L051,2025,Haralur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L052,2017,Seegehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L052,2018,Seegehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L052,2019,Seegehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L052,2020,Seegehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L052,2021,Seegehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L052,2022,Seegehalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L052,2023,Seegehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L052,2024,Seegehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L052,2025,Seegehalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L053,2017,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L053,2018,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L053,2019,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L053,2020,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,persistent open water
+L053,2021,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L053,2022,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L053,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L053,2024,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L053,2025,,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L054,2017,Hoodi Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L054,2018,Hoodi Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L054,2019,Hoodi Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L054,2020,Hoodi Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L054,2021,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L054,2022,Hoodi Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L054,2023,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L054,2024,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L054,2025,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L055,2017,Mahadevapura Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L055,2018,Mahadevapura Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L055,2019,Mahadevapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L055,2020,Mahadevapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L055,2021,Mahadevapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L055,2022,Mahadevapura Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L055,2023,Mahadevapura Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L055,2024,Mahadevapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L055,2025,Mahadevapura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L056,2017,Arekere Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L056,2018,Arekere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L056,2019,Arekere Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L056,2020,Arekere Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L056,2021,Arekere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L056,2022,Arekere Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L056,2023,Arekere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L056,2024,Arekere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L056,2025,Arekere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L057,2017,Kundalahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L057,2018,Kundalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L057,2019,Kundalahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L057,2020,Kundalahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L057,2021,Kundalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L057,2022,Kundalahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L057,2023,Kundalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L057,2024,Kundalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L057,2025,Kundalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L058,2017,Kammagondanahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L058,2018,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L058,2019,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L058,2020,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L058,2021,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L058,2022,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L058,2023,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L058,2024,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L058,2025,Kammagondanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L059,2017,,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L059,2018,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L059,2019,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L059,2020,,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,persistent open water
+L059,2021,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L059,2022,,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,persistent open water
+L059,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,persistent open water
+L059,2024,,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L059,2025,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L060,2017,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,persistent open water
+L060,2018,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,persistent open water
+L060,2019,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,persistent open water
+L060,2020,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L060,2021,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L060,2022,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L060,2023,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L060,2024,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L060,2025,Palanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L061,2017,Kempambudhi Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L061,2018,Kempambudhi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L061,2019,Kempambudhi Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L061,2020,Kempambudhi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L061,2021,Kempambudhi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L061,2022,Kempambudhi Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L061,2023,Kempambudhi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L061,2024,Kempambudhi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L061,2025,Kempambudhi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L062,2017,Doddakannelli Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L062,2018,Doddakannelli Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L062,2019,Doddakannelli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L062,2020,Doddakannelli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L062,2021,Doddakannelli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L062,2022,Doddakannelli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L062,2023,Doddakannelli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L062,2024,Doddakannelli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L062,2025,Doddakannelli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L063,2017,Thubarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L063,2018,Thubarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L063,2019,Thubarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L063,2020,Thubarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L063,2021,Thubarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L063,2022,Thubarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L063,2023,Thubarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L063,2024,Thubarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L063,2025,Thubarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L064,2017,Chunchagatta Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L064,2018,Chunchagatta Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L064,2019,Chunchagatta Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L064,2020,Chunchagatta Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L064,2021,Chunchagatta Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L064,2022,Chunchagatta Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L064,2023,Chunchagatta Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L064,2024,Chunchagatta Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L064,2025,Chunchagatta Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2017,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2018,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2019,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2020,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2021,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2022,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2023,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2024,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,2025,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L066,2017,Kacharakanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L066,2018,Kacharakanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L066,2019,Kacharakanahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L066,2020,Kacharakanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L066,2021,Kacharakanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L066,2022,Kacharakanahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L066,2023,Kacharakanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L066,2024,Kacharakanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L066,2025,Kacharakanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L067,2017,Benniganahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L067,2018,Benniganahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L067,2019,Benniganahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L067,2020,Benniganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L067,2021,Benniganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L067,2022,Benniganahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L067,2023,Benniganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L067,2024,Benniganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L067,2025,Benniganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L068,2017,Dasarahalli Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L068,2018,Dasarahalli Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L068,2019,Dasarahalli Tank,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L068,2020,Dasarahalli Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L068,2021,Dasarahalli Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L068,2022,Dasarahalli Tank,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L068,2023,Dasarahalli Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,persistent open water
+L068,2024,Dasarahalli Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L068,2025,Dasarahalli Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L069,2017,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L069,2018,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L069,2019,,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L069,2020,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L069,2021,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L069,2022,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L069,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L069,2024,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L069,2025,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L070,2017,BEL Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2018,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L070,2019,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2020,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2021,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2022,BEL Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2023,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2024,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L070,2025,BEL Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L071,2017,Kowdenahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L071,2018,Kowdenahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L071,2019,Kowdenahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L071,2020,Kowdenahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L071,2021,Kowdenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L071,2022,Kowdenahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L071,2023,Kowdenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L071,2024,Kowdenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L071,2025,Kowdenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L072,2017,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L072,2018,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L072,2019,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L072,2020,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L072,2021,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L072,2022,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L072,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L072,2024,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L072,2025,,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L073,2017,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L073,2018,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L073,2019,Thirumenahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L073,2020,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L073,2021,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L073,2022,Thirumenahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L073,2023,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L073,2024,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L073,2025,Thirumenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2017,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2018,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2019,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2020,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2021,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2022,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2023,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2024,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L074,2025,Kattigenahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L075,2017,Amruthalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L075,2018,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L075,2019,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L075,2020,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L075,2021,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L075,2022,Amruthalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L075,2023,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L075,2024,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L075,2025,Amruthalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L076,2017,Doddakalasandra Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L076,2018,Doddakalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L076,2019,Doddakalasandra Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L076,2020,Doddakalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L076,2021,Doddakalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L076,2022,Doddakalasandra Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L076,2023,Doddakalasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L076,2024,Doddakalasandra Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L076,2025,Doddakalasandra Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L077,2017,Avalahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L077,2018,Avalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L077,2019,Avalahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L077,2020,Avalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L077,2021,Avalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L077,2022,Avalahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L077,2023,Avalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L077,2024,Avalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L077,2025,Avalahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L078,2017,Sunkalpalya Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L078,2018,Sunkalpalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L078,2019,Sunkalpalya Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L078,2020,Sunkalpalya Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,persistent open water
+L078,2021,Sunkalpalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L078,2022,Sunkalpalya Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L078,2023,Sunkalpalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L078,2024,Sunkalpalya Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L078,2025,Sunkalpalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L079,2017,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2018,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2019,,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2020,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2021,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2022,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2024,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L079,2025,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L080,2017,Kadiranpalaya Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L080,2018,Kadiranpalaya Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L080,2019,Kadiranpalaya Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L080,2020,Kadiranpalaya Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L080,2021,Kadiranpalaya Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L080,2022,Kadiranpalaya Kere,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L080,2023,Kadiranpalaya Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L080,2024,Kadiranpalaya Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L080,2025,Kadiranpalaya Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L081,2017,Doddkammanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L081,2018,Doddkammanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L081,2019,Doddkammanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L081,2020,Doddkammanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L081,2021,Doddkammanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L081,2022,Doddkammanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L081,2023,Doddkammanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L081,2024,Doddkammanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L081,2025,Doddkammanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L082,2017,Horamavu Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L082,2018,Horamavu Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L082,2019,Horamavu Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L082,2020,Horamavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L082,2021,Horamavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L082,2022,Horamavu Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L082,2023,Horamavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L082,2024,Horamavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L082,2025,Horamavu Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L083,2017,Pattandur Agrahara Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2018,Pattandur Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2019,Pattandur Agrahara Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2020,Pattandur Agrahara Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2021,Pattandur Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2022,Pattandur Agrahara Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2023,Pattandur Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2024,Pattandur Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,2025,Pattandur Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L084,2017,Sheelavathana Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L084,2018,Sheelavathana Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L084,2019,Sheelavathana Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L084,2020,Sheelavathana Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L084,2021,Sheelavathana Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L084,2022,Sheelavathana Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L084,2023,Sheelavathana Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L084,2024,Sheelavathana Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L084,2025,Sheelavathana Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L085,2017,Krishna Nagara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L085,2018,Krishna Nagara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L085,2019,Krishna Nagara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L085,2020,Krishna Nagara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L085,2021,Krishna Nagara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L085,2022,Krishna Nagara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L085,2023,Krishna Nagara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L085,2024,Krishna Nagara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L085,2025,Krishna Nagara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L086,2017,Munekolala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L086,2018,Munekolala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L086,2019,Munekolala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L086,2020,Munekolala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L086,2021,Munekolala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L086,2022,Munekolala Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L086,2023,Munekolala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L086,2024,Munekolala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L086,2025,Munekolala Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L087,2017,Mallasandra Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2018,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2019,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2020,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2021,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2022,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2023,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2024,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L087,2025,Mallasandra Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L088,2017,Devasandra lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L088,2018,Devasandra lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L088,2019,Devasandra lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L088,2020,Devasandra lake,partial water (S1 mean 0.46),partial water (S1 mean 0.36),persistent open water,persistent open water
+L088,2021,Devasandra lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L088,2022,Devasandra lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L088,2023,Devasandra lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L088,2024,Devasandra lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L088,2025,Devasandra lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L089,2017,Mathikere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L089,2018,Mathikere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L089,2019,Mathikere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L089,2020,Mathikere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L089,2021,Mathikere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L089,2022,Mathikere Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L089,2023,Mathikere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L089,2024,Mathikere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L089,2025,Mathikere Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L090,2017,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L090,2018,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L090,2019,Agrahara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L090,2020,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L090,2021,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L090,2022,Agrahara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L090,2023,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L090,2024,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L090,2025,Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L091,2017,Parappana Agrahara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L091,2018,Parappana Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L091,2019,Parappana Agrahara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L091,2020,Parappana Agrahara Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L091,2021,Parappana Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L091,2022,Parappana Agrahara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L091,2023,Parappana Agrahara Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.48),persistent open water,persistent open water
+L091,2024,Parappana Agrahara Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L091,2025,Parappana Agrahara Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L092,2017,Panathuru Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L092,2018,Panathuru Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L092,2019,Panathuru Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L092,2020,Panathuru Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L092,2021,Panathuru Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L092,2022,Panathuru Kere,partial water (S1 mean 0.39),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L092,2023,Panathuru Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L092,2024,Panathuru Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L092,2025,Panathuru Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L093,2017,Dubasi Palya Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L093,2018,Dubasi Palya Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L093,2019,Dubasi Palya Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L093,2020,Dubasi Palya Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L093,2021,Dubasi Palya Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L093,2022,Dubasi Palya Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L093,2023,Dubasi Palya Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L093,2024,Dubasi Palya Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L093,2025,Dubasi Palya Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,persistent open water
+L094,2017,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,2018,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,2019,Thalaghattapura Lake,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,2020,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,2021,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,2022,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,2023,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L094,2024,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L094,2025,Thalaghattapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L095,2017,Byrasandra Melina Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L095,2018,Byrasandra Melina Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2019,Byrasandra Melina Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2020,Byrasandra Melina Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2021,Byrasandra Melina Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2022,Byrasandra Melina Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2023,Byrasandra Melina Kere,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2024,Byrasandra Melina Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,2025,Byrasandra Melina Kere,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L096,2017,Seetharampalya Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L096,2018,Seetharampalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L096,2019,Seetharampalya Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L096,2020,Seetharampalya Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L096,2021,Seetharampalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L096,2022,Seetharampalya Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L096,2023,Seetharampalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L096,2024,Seetharampalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L096,2025,Seetharampalya Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L097,2017,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L097,2018,,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L097,2019,,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L097,2020,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L097,2021,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L097,2022,,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L097,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L097,2024,,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L097,2025,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L098,2017,Yediyur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L098,2018,Yediyur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L098,2019,Yediyur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L098,2020,Yediyur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L098,2021,Yediyur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L098,2022,Yediyur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L098,2023,Yediyur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L098,2024,Yediyur Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L098,2025,Yediyur Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L099,2017,Uttarahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L099,2018,Uttarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L099,2019,Uttarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L099,2020,Uttarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.36),persistent open water,persistent open water
+L099,2021,Uttarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L099,2022,Uttarahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L099,2023,Uttarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,persistent open water
+L099,2024,Uttarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L099,2025,Uttarahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L100,2017,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L100,2018,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L100,2019,,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L100,2020,,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L100,2021,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L100,2022,,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L100,2023,,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L100,2024,,partial water (S1 mean 0.39),partial water (S1 mean 0.36),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L100,2025,,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L101,2017,Deverabisanahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L101,2018,Deverabisanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L101,2019,Deverabisanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L101,2020,Deverabisanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L101,2021,Deverabisanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L101,2022,Deverabisanahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L101,2023,Deverabisanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L101,2024,Deverabisanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L101,2025,Deverabisanahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L102,2017,Bhoganahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L102,2018,Bhoganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L102,2019,Bhoganahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L102,2020,Bhoganahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L102,2021,Bhoganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L102,2022,Bhoganahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L102,2023,Bhoganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L102,2024,Bhoganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L102,2025,Bhoganahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L103,2017,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L103,2018,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L103,2019,Subramanyapura Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L103,2020,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L103,2021,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L103,2022,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L103,2023,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L103,2024,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L103,2025,Subramanyapura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L104,2017,Narsipura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,2018,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,2019,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,2020,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,2021,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,2022,Narsipura Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L104,2023,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),low water / dry vegetated bed,persistent open water
+L104,2024,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,2025,Narsipura Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L105,2017,Andrahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L105,2018,Andrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L105,2019,Andrahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,persistent open water
+L105,2020,Andrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L105,2021,Andrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L105,2022,Andrahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L105,2023,Andrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L105,2024,Andrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L105,2025,Andrahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L106,2017,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L106,2018,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L106,2019,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L106,2020,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L106,2021,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L106,2022,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),"low water, vegetated",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L106,2023,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L106,2024,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),partial water (S1 mean 0.44),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L106,2025,Pattandur Agrahara Kunte,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L107,2017,Basavanapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L107,2018,Basavanapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L107,2019,Basavanapura Kere,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L107,2020,Basavanapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L107,2021,Basavanapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L107,2022,Basavanapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L107,2023,Basavanapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L107,2024,Basavanapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L107,2025,Basavanapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L108,2017,Subedharana Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L108,2018,Subedharana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L108,2019,Subedharana Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L108,2020,Subedharana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L108,2021,Subedharana Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L108,2022,Subedharana Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L108,2023,Subedharana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L108,2024,Subedharana Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L108,2025,Subedharana Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L109,2017,Ambalipura Upper Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2018,Ambalipura Upper Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2019,Ambalipura Upper Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2020,Ambalipura Upper Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2021,Ambalipura Upper Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2022,Ambalipura Upper Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2023,Ambalipura Upper Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2024,Ambalipura Upper Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L109,2025,Ambalipura Upper Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L110,2017,Kuppareddi Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L110,2018,Kuppareddi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L110,2019,Kuppareddi Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L110,2020,Kuppareddi Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L110,2021,Kuppareddi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L110,2022,Kuppareddi Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L110,2023,Kuppareddi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L110,2024,Kuppareddi Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.36),persistent open water,persistent open water
+L110,2025,Kuppareddi Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L111,2017,Palace Grounds Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L111,2018,Palace Grounds Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L111,2019,Palace Grounds Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L111,2020,Palace Grounds Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L111,2021,Palace Grounds Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L111,2022,Palace Grounds Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L111,2023,Palace Grounds Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L111,2024,Palace Grounds Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L111,2025,Palace Grounds Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L112,2017,Hoodi Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L112,2018,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L112,2019,Hoodi Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L112,2020,Hoodi Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L112,2021,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L112,2022,Hoodi Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L112,2023,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L112,2024,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L112,2025,Hoodi Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L113,2017,Puttenhalli Lake,partial water (S1 mean 0.46),"low water, vegetated",persistent open water,persistent open water
+L113,2018,Puttenhalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L113,2019,Puttenhalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L113,2020,Puttenhalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L113,2021,Puttenhalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L113,2022,Puttenhalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L113,2023,Puttenhalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L113,2024,Puttenhalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L113,2025,Puttenhalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L114,2017,Nayandahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L114,2018,Nayandahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L114,2019,Nayandahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L114,2020,Nayandahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L114,2021,Nayandahalli Lake,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L114,2022,Nayandahalli Lake,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L114,2023,Nayandahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L114,2024,Nayandahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L114,2025,Nayandahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L115,2017,Bhattarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L115,2018,Bhattarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L115,2019,Bhattarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L115,2020,Bhattarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L115,2021,Bhattarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L115,2022,Bhattarahalli Lake,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L115,2023,Bhattarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L115,2024,Bhattarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L115,2025,Bhattarahalli Lake,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L117,2017,Kudlu Lake/Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L117,2018,Kudlu Lake/Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L117,2019,Kudlu Lake/Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),low water / dry vegetated bed,persistent open water
+L117,2020,Kudlu Lake/Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L117,2021,Kudlu Lake/Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L117,2022,Kudlu Lake/Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),persistent open water,persistent open water
+L117,2023,Kudlu Lake/Kere,partial water (S1 mean 0.39),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L117,2024,Kudlu Lake/Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.44),persistent open water,persistent open water
+L117,2025,Kudlu Lake/Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L118,2017,Mylasandra Tank,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2018,Mylasandra Tank,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2019,Mylasandra Tank,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2020,Mylasandra Tank,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2021,Mylasandra Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2022,Mylasandra Tank,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2023,Mylasandra Tank,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2024,Mylasandra Tank,partial water (S1 mean 0.39),partial water (S1 mean 0.36),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L118,2025,Mylasandra Tank,partial water (S1 mean 0.46),"low water, vegetated",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L119,2017,Singapura Kere,partial water (S1 mean 0.39),partial water (S1 mean 0.40),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L119,2018,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L119,2019,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L119,2020,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water
+L119,2021,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L119,2022,Singapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L119,2023,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.48),persistent open water,persistent open water
+L119,2024,Singapura Kere,partial water (S1 mean 0.46),persistent water (S1 mean 0.70),persistent open water,persistent open water
+L119,2025,Singapura Kere,partial water (S1 mean 0.46),partial water (S1 mean 0.51),persistent open water,persistent open water

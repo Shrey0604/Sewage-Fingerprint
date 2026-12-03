@@ -1,0 +1,21 @@
+{
+  "script": "scripts/03b_jrc_validation.py",
+  "run_utc": "2026-12-03T14:34:32+00:00",
+  "earthengine_api_version": "1.7.55",
+  "collection": "JRC/GSW1_4/MonthlyHistory",
+  "collection_last_month": "2021-12",
+  "jrc_rule": "share of valid (water band 1 or 2) pixels with water == 2",
+  "jrc_quality_rule": "jrc_valid_frac >= 0.6",
+  "s1_source": "outputs/monthly_series.csv s1_water_frac (VV < -15 dB)",
+  "months": [
+    "2017-01",
+    "2021-12"
+  ],
+  "reduction": {
+    "reducer": "mean (pixel-area weighted)",
+    "scale_m": 30,
+    "crs": "EPSG:32643",
+    "geometry": "10 m inward lake footprint"
+  },
+  "ranking": "lakes with >= 6 pairs, sorted by MAE"
+}

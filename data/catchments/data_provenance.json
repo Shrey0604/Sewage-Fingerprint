@@ -1,0 +1,70 @@
+{
+  "script": "scripts/10a_catchment_data.py",
+  "run_utc": "2026-12-03T15:58:52+00:00",
+  "label": "exploratory (proposal RQ5)",
+  "earthengine_api_version": "1.7.55",
+  "grid": {
+    "crs": "EPSG:32643",
+    "crs_transform": [
+      30,
+      0,
+      756930,
+      0,
+      -30,
+      1464360
+    ],
+    "width": 1838,
+    "height": 1808,
+    "extent": "OSM boundary 'Bengaluru, Karnataka, India' + 10000 m buffer, snapped to 30 m"
+  },
+  "dem": {
+    "collection": "COPERNICUS/DEM/GLO30",
+    "band": "DEM",
+    "resampling": "bilinear",
+    "nodata": -9999,
+    "file": "data\\catchments\\dem_glo30_utm30.tif",
+    "shape": [
+      1808,
+      1838
+    ],
+    "min": 670.06982421875,
+    "max": 1031.3843994140625,
+    "nodata_cells": 0,
+    "limitation": "GLO-30 is a digital surface model (buildings and trees included)"
+  },
+  "builtup": {
+    "collection": "ESA/WorldCover/v200",
+    "class": 50,
+    "method": "fraction of 10 m pixels with Map == 50 per 30 m cell (reduceResolution mean)",
+    "file": "data\\catchments\\builtup_frac_utm30.tif",
+    "shape": [
+      1808,
+      1838
+    ],
+    "min": 0.0,
+    "max": 1.0,
+    "nodata_cells": 0
+  },
+  "osm": {
+    "waterway_tags": {
+      "waterway": [
+        "drain",
+        "canal",
+        "stream"
+      ]
+    },
+    "n_waterways": 3037,
+    "waterway_km": 1138.7732453456047,
+    "waterway_counts": {
+      "drain": 2711,
+      "stream": 324,
+      "canal": 2
+    },
+    "stp_tags": {
+      "man_made": "wastewater_plant"
+    },
+    "n_stp_features": 134,
+    "overpass_url": "https://maps.mail.ru/osm/tools/overpass/api",
+    "licence": "ODbL"
+  }
+}

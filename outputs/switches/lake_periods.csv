@@ -1,0 +1,243 @@
+lake_id,name,start,end,class,confidence,n_dry_seasons,mean_s1_water,overlaps_documented_intervention
+L001,Bellandur Lake,2017-01,2020-04,weed-covered water,high,4,0.295,True
+L001,Bellandur Lake,2020-05,2022-07,low water / dry vegetated bed,high,2,0.059,True
+L001,Bellandur Lake,2022-08,2026-04,low water / dry vegetated bed,high,4,0.248,True
+L001,Bellandur Lake,2026-05,2026-10,,no dry season in period,0,0.076,True
+L002,Varthur Lake,2017-01,2020-05,weed-covered water,high,4,0.279,True
+L002,Varthur Lake,2020-06,2025-05,low water / dry vegetated bed,high,5,0.088,True
+L002,Varthur Lake,2025-06,2026-10,persistent open water,moderate,1,0.565,True
+L003,Yelahanka Lake,2017-01,2026-10,persistent open water,high,10,0.958,False
+L004,Madiwala Lake,2017-01,2020-01,persistent open water,high,3,0.802,False
+L004,Madiwala Lake,2020-02,2026-10,persistent open water,moderate,7,0.582,False
+L005,Kalkere Lake,2017-01,2026-07,persistent open water,moderate,10,0.846,False
+L005,Kalkere Lake,2026-08,2026-10,,no dry season in period,0,0.097,False
+L006,Jakkur Lake,2017-01,2026-10,persistent open water,high,10,0.955,False
+L007,Hebbal Lake,2017-01,2020-03,persistent open water,high,4,0.776,False
+L007,Hebbal Lake,2020-04,2026-03,persistent open water,high,6,0.754,True
+L007,Hebbal Lake,2026-04,2026-10,,no dry season in period,0,0.169,True
+L008,Begur Lake,2017-01,2026-10,persistent open water,high,10,0.446,False
+L009,Hulimavu Lake,2017-01,2022-02,weed-covered water,moderate,5,0.434,False
+L009,Hulimavu Lake,2022-03,2022-08,weed-covered water,moderate,1,0.033,False
+L009,Hulimavu Lake,2022-09,2026-10,low water / dry vegetated bed,high,4,0.005,False
+L010,Ulsoor Lake,2017-01,2026-01,persistent open water,high,9,0.863,False
+L010,Ulsoor Lake,2026-02,2026-10,low water / dry vegetated bed,moderate,1,0.538,True
+L011,Doddanekundi Lake,2017-01,2022-08,weed-covered water,high,6,0.079,False
+L011,Doddanekundi Lake,2022-09,2024-08,low water / dry vegetated bed,high,2,0.146,False
+L011,Doddanekundi Lake,2024-09,2026-10,persistent open water,high,2,0.693,False
+L012,Rachenahalli Lake,2017-01,2026-10,persistent open water,high,10,0.95,False
+L013,Doddabommasandra Kere,2017-01,2022-08,low water / dry vegetated bed,moderate,6,0.048,False
+L013,Doddabommasandra Kere,2022-09,2026-10,persistent open water,high,4,0.702,False
+L014,Nagawara Lake,2017-01,2026-01,persistent open water,high,9,0.618,False
+L014,Nagawara Lake,2026-02,2026-10,low water / dry vegetated bed,moderate,1,0.175,True
+L015,Agara Lake,2017-01,2026-10,persistent open water,high,10,0.748,False
+L016,Kogilu Lake,2017-01,2023-07,low water / dry vegetated bed,high,7,0.137,False
+L016,Kogilu Lake,2023-08,2026-10,persistent open water,moderate,3,0.534,False
+L017,Attur Lake,2017-01,2022-08,low water / dry vegetated bed,high,6,0.053,False
+L017,Attur Lake,2022-09,2025-03,persistent open water,high,3,0.347,False
+L017,Attur Lake,2025-04,2026-10,persistent open water,moderate,1,0.887,False
+L018,Sarakki Kere,2017-01,2019-07,weed-covered water,moderate,3,0.061,False
+L018,Sarakki Kere,2019-08,2026-10,persistent open water,high,7,0.763,False
+L020,Chikka Bellanduru Lake,2017-01,2024-11,low water / dry vegetated bed,high,8,0.06,False
+L020,Chikka Bellanduru Lake,2024-12,2026-10,low water / dry vegetated bed,high,2,0.183,False
+L021,Gantiganahalli Lake,2017-01,2020-07,low water / dry vegetated bed,high,4,0.107,False
+L021,Gantiganahalli Lake,2020-08,2022-08,low water / dry vegetated bed,high,2,0.369,False
+L021,Gantiganahalli Lake,2022-09,2026-10,persistent open water,high,4,0.696,False
+L022,Narasappanahalli Lake,2017-01,2020-01,persistent open water,high,3,0.722,False
+L022,Narasappanahalli Lake,2020-02,2026-10,weed-covered water,moderate,7,0.014,False
+L023,Kaikondrahalli Lake,2017-01,2026-10,persistent open water,high,10,0.691,False
+L024,Saul Kere,2017-01,2018-08,persistent open water,high,2,0.486,False
+L024,Saul Kere,2018-09,2022-01,low water / dry vegetated bed,moderate,3,0.081,False
+L024,Saul Kere,2022-02,2022-07,persistent open water,moderate,1,0.191,False
+L024,Saul Kere,2022-08,2024-09,persistent open water,high,2,0.342,False
+L024,Saul Kere,2024-10,2026-10,weed-covered water,moderate,2,0.309,False
+L025,Kodigehalli Lake,2017-01,2019-09,low water / dry vegetated bed,moderate,3,0.432,False
+L025,Kodigehalli Lake,2019-10,2026-10,persistent open water,high,7,0.898,False
+L026,Horamavu Agara Lake,2017-01,2020-08,low water / dry vegetated bed,high,4,0.169,False
+L026,Horamavu Agara Lake,2020-09,2026-10,persistent open water,high,6,0.772,False
+L027,Allalasandra Lake,2017-01,2026-10,persistent open water,high,10,0.765,False
+L028,Hosakerahalli Lake,2017-01,2020-05,low water / dry vegetated bed,high,4,0.16,False
+L028,Hosakerahalli Lake,2020-06,2026-10,low water / dry vegetated bed,high,6,0.006,False
+L029,Vengayyana Lake,2017-01,2018-08,persistent open water,high,2,0.625,False
+L029,Vengayyana Lake,2018-09,2026-10,weed-covered water,high,8,0.195,False
+L030,Hosakere,2017-01,2026-10,persistent open water,high,10,0.828,False
+L031,Mallathahalli Lake,2017-01,2019-03,persistent open water,high,3,0.876,False
+L031,Mallathahalli Lake,2019-04,2021-07,persistent open water,high,2,0.637,False
+L031,Mallathahalli Lake,2021-08,2026-10,low water / dry vegetated bed,low,5,0.223,False
+L032,Gunjuru Palya Lake,2017-01,2022-08,low water / dry vegetated bed,high,6,0.01,False
+L032,Gunjuru Palya Lake,2022-09,2026-10,low water / dry vegetated bed,moderate,4,0.214,False
+L033,Kasavanahalli Lake,2017-01,2026-10,persistent open water,high,10,0.831,False
+L034,Sankey Tank,2017-01,2026-10,persistent open water,high,10,0.931,False
+L035,Lalbagh Tank,2017-01,2026-10,persistent open water,high,10,0.812,False
+L036,Hosakere,2017-01,2019-02,low water / dry vegetated bed,high,2,0.001,False
+L036,Hosakere,2019-03,2024-09,low water / dry vegetated bed,high,6,0.213,False
+L036,Hosakere,2024-10,2026-10,low water / dry vegetated bed,high,2,0.482,False
+L037,Kaggadasapura Lake,2017-01,2024-08,low water / dry vegetated bed,high,8,0.021,False
+L037,Kaggadasapura Lake,2024-09,2026-10,persistent open water,high,2,0.778,False
+L038,Gottigere Tank,2017-01,2018-08,weed-covered water,high,2,0.065,False
+L038,Gottigere Tank,2018-09,2023-08,low water / dry vegetated bed,high,5,0.105,False
+L038,Gottigere Tank,2023-09,2024-01,,no dry season in period,0,0.076,False
+L038,Gottigere Tank,2024-02,2026-10,persistent open water,high,3,0.572,False
+L039,Doddabidirakallu Kere,2017-01,2025-07,low water / dry vegetated bed,high,9,0.002,False
+L039,Doddabidirakallu Kere,2025-08,2026-10,low water / dry vegetated bed,moderate,1,0.303,False
+L040,Lal Bahadur Shastri Nagar Lake,2017-01,2023-02,low water / dry vegetated bed,high,6,0.029,False
+L040,Lal Bahadur Shastri Nagar Lake,2023-03,2026-10,low water / dry vegetated bed,high,4,0.46,False
+L041,Konasandra Lake,2017-01,2023-01,persistent open water,moderate,6,0.281,False
+L041,Konasandra Lake,2023-02,2026-10,persistent open water,high,4,0.765,False
+L042,Herohalli Kere,2017-01,2026-10,persistent open water,high,10,0.756,False
+L043,Ullal Lake,2017-01,2026-10,low water / dry vegetated bed,high,10,0.168,False
+L044,Chikka Beguru Lake,2017-01,2026-10,weed-covered water,high,10,0.003,False
+L045,Abbigere Lake,2017-01,2024-10,low water / dry vegetated bed,high,8,0.013,False
+L045,Abbigere Lake,2024-11,2026-10,persistent open water,moderate,2,0.678,False
+L046,Kengeri Lake,2017-01,2024-08,low water / dry vegetated bed,high,8,0.009,False
+L046,Kengeri Lake,2024-09,2026-05,weed-covered water,high,2,0.044,False
+L046,Kengeri Lake,2026-06,2026-10,,no dry season in period,0,0.332,False
+L047,Dore Kere,2017-01,2025-11,persistent open water,high,9,0.766,False
+L047,Dore Kere,2025-12,2026-10,persistent open water,moderate,1,0.43,False
+L048,Nallurahalli Lake,2017-01,2020-06,persistent open water,high,4,0.823,False
+L048,Nallurahalli Lake,2020-07,2022-08,low water / dry vegetated bed,moderate,2,0.239,False
+L048,Nallurahalli Lake,2022-09,2026-10,persistent open water,high,4,0.585,False
+L049,Puttenahalli Lake,2017-01,2021-03,weed-covered water,moderate,5,0.06,False
+L049,Puttenahalli Lake,2021-04,2025-01,persistent open water,high,3,0.344,False
+L049,Puttenahalli Lake,2025-02,2026-10,weed-covered water,high,2,0.021,False
+L050,Singapura Kere,2017-01,2025-01,low water / dry vegetated bed,high,8,0.152,False
+L050,Singapura Kere,2025-02,2026-10,persistent open water,moderate,2,0.396,False
+L051,Haralur Lake,2017-01,2026-10,persistent open water,high,10,0.843,False
+L052,Seegehalli Lake,2017-01,2021-12,persistent open water,high,5,0.646,False
+L052,Seegehalli Lake,2022-01,2026-10,persistent open water,high,5,0.582,False
+L053,,2017-01,2021-12,low water / dry vegetated bed,high,5,0.311,False
+L053,,2022-01,2026-10,persistent open water,high,5,0.589,False
+L054,Hoodi Lake,2017-01,2022-01,persistent open water,high,5,0.896,False
+L054,Hoodi Lake,2022-02,2026-10,persistent open water,low,5,0.209,False
+L055,Mahadevapura Lake,2017-01,2026-10,persistent open water,high,10,0.499,False
+L056,Arekere Lake,2017-01,2021-11,weed-covered water,high,5,0.083,False
+L056,Arekere Lake,2021-12,2023-08,persistent open water,moderate,2,0.352,False
+L056,Arekere Lake,2023-09,2026-10,persistent open water,high,3,0.47,False
+L057,Kundalahalli Lake,2017-01,2026-10,persistent open water,high,10,0.43,False
+L058,Kammagondanahalli Lake,2017-01,2026-10,low water / dry vegetated bed,high,10,0.135,False
+L059,,2017-01,2019-09,persistent open water,moderate,3,0.432,False
+L059,,2019-10,2026-01,low water / dry vegetated bed,high,6,0.297,False
+L059,,2026-02,2026-10,low water / dry vegetated bed,moderate,1,0.087,False
+L060,Palanahalli Lake,2017-01,2026-10,persistent open water,moderate,10,0.543,False
+L061,Kempambudhi Kere,2017-01,2026-10,persistent open water,high,10,0.741,False
+L062,Doddakannelli Lake,2017-01,2019-08,weed-covered water,high,3,0.029,False
+L062,Doddakannelli Lake,2019-09,2026-10,persistent open water,high,7,0.786,False
+L063,Thubarahalli Lake,2017-01,2021-03,persistent open water,high,5,0.836,False
+L063,Thubarahalli Lake,2021-04,2026-10,persistent open water,high,5,0.712,False
+L064,Chunchagatta Lake,2017-01,2019-07,low water / dry vegetated bed,moderate,3,0.174,False
+L064,Chunchagatta Lake,2019-08,2023-08,persistent open water,high,4,0.502,False
+L064,Chunchagatta Lake,2023-09,2026-10,low water / dry vegetated bed,high,3,0.259,False
+L065,,2017-01,2026-10,low water / dry vegetated bed,high,10,0.001,False
+L066,Kacharakanahalli Lake,2017-01,2025-08,low water / dry vegetated bed,high,9,0.001,False
+L066,Kacharakanahalli Lake,2025-09,2026-10,low water / dry vegetated bed,moderate,1,0.153,False
+L067,Benniganahalli Lake,2017-01,2019-09,low water / dry vegetated bed,high,3,0.105,False
+L067,Benniganahalli Lake,2019-10,2026-10,persistent open water,high,7,0.686,False
+L068,Dasarahalli Tank,2017-01,2024-02,persistent open water,high,7,0.642,False
+L068,Dasarahalli Tank,2024-03,2026-10,persistent open water,moderate,3,0.558,False
+L069,,2017-01,2023-03,persistent open water,high,7,0.559,False
+L069,,2023-04,2026-10,persistent open water,moderate,3,0.542,False
+L070,BEL Lake,2017-01,2024-09,low water / dry vegetated bed,high,8,0.013,False
+L070,BEL Lake,2024-10,2026-10,low water / dry vegetated bed,high,2,0.06,False
+L071,Kowdenahalli Lake,2017-01,2022-09,persistent open water,high,6,0.838,False
+L071,Kowdenahalli Lake,2022-10,2024-08,low water / dry vegetated bed,high,2,0.312,False
+L071,Kowdenahalli Lake,2024-09,2026-10,persistent open water,high,2,0.812,False
+L072,,2017-01,2019-08,low water / dry vegetated bed,high,3,0.053,False
+L072,,2019-09,2024-05,persistent open water,high,5,0.425,False
+L072,,2024-06,2026-10,persistent open water,high,2,0.8,False
+L073,Thirumenahalli Lake,2017-01,2019-10,low water / dry vegetated bed,moderate,3,0.324,False
+L073,Thirumenahalli Lake,2019-11,2021-08,low water / dry vegetated bed,high,2,0.08,False
+L073,Thirumenahalli Lake,2021-09,2021-11,,no dry season in period,0,0.192,False
+L073,Thirumenahalli Lake,2021-12,2026-10,persistent open water,high,5,0.6,False
+L074,Kattigenahalli Lake,2017-01,2026-10,persistent open water,high,10,0.877,False
+L075,Amruthalli Lake,2017-01,2024-10,low water / dry vegetated bed,high,8,0.119,False
+L075,Amruthalli Lake,2024-11,2025-12,persistent open water,moderate,1,0.427,False
+L075,Amruthalli Lake,2026-01,2026-10,persistent open water,moderate,1,0.761,False
+L076,Doddakalasandra Lake,2017-01,2020-07,persistent open water,high,4,0.683,False
+L076,Doddakalasandra Lake,2020-08,2023-08,low water / dry vegetated bed,low,3,0.093,False
+L076,Doddakalasandra Lake,2023-09,2026-10,low water / dry vegetated bed,moderate,3,0.071,False
+L077,Avalahalli Lake,2017-01,2018-08,persistent open water,high,2,0.72,False
+L077,Avalahalli Lake,2018-09,2020-08,low water / dry vegetated bed,high,2,0.233,False
+L077,Avalahalli Lake,2020-09,2026-10,persistent open water,high,6,0.78,False
+L078,Sunkalpalya Lake,2017-01,2026-10,persistent open water,moderate,10,0.556,False
+L079,,2017-01,2026-10,low water / dry vegetated bed,high,10,0.062,False
+L080,Kadiranpalaya Kere,2017-01,2019-08,persistent open water,moderate,3,0.495,False
+L080,Kadiranpalaya Kere,2019-09,2026-10,low water / dry vegetated bed,high,7,0.207,False
+L081,Doddkammanahalli Lake,2017-01,2020-08,persistent open water,high,4,0.563,False
+L081,Doddkammanahalli Lake,2020-09,2021-02,,no dry season in period,0,0.59,False
+L081,Doddkammanahalli Lake,2021-03,2022-08,low water / dry vegetated bed,high,2,0.168,False
+L081,Doddkammanahalli Lake,2022-09,2023-03,persistent open water,moderate,1,0.631,False
+L081,Doddkammanahalli Lake,2023-04,2026-10,persistent open water,high,3,0.871,False
+L082,Horamavu Lake,2017-01,2023-05,weed-covered water,moderate,7,0.002,False
+L082,Horamavu Lake,2023-06,2024-08,low water / dry vegetated bed,moderate,1,0.216,False
+L082,Horamavu Lake,2024-09,2026-10,persistent open water,high,2,0.631,False
+L083,Pattandur Agrahara Lake,2017-01,2026-10,low water / dry vegetated bed,high,10,0.0,False
+L084,Sheelavathana Kere,2017-01,2019-09,persistent open water,high,3,0.844,False
+L084,Sheelavathana Kere,2019-10,2026-10,persistent open water,high,7,0.818,False
+L085,Krishna Nagara Lake,2017-01,2026-10,persistent open water,high,10,0.762,False
+L086,Munekolala Lake,2017-01,2020-01,persistent open water,high,3,0.666,False
+L086,Munekolala Lake,2020-02,2026-10,persistent open water,high,7,0.798,False
+L087,Mallasandra Lake,2017-01,2026-10,low water / dry vegetated bed,high,10,0.0,False
+L088,Devasandra lake,2017-01,2026-10,persistent open water,high,10,0.595,False
+L089,Mathikere Lake,2017-01,2021-08,persistent open water,high,5,0.671,False
+L089,Mathikere Lake,2021-09,2023-12,low water / dry vegetated bed,moderate,2,0.313,False
+L089,Mathikere Lake,2024-01,2026-10,low water / dry vegetated bed,high,3,0.15,False
+L090,Agrahara Lake,2017-01,2026-10,persistent open water,moderate,10,0.748,False
+L091,Parappana Agrahara Lake,2017-01,2024-12,persistent open water,high,8,0.768,False
+L091,Parappana Agrahara Lake,2025-01,2026-10,weed-covered water,high,2,0.022,False
+L092,Panathuru Kere,2017-01,2019-09,weed-covered water,moderate,3,0.143,False
+L092,Panathuru Kere,2019-10,2026-10,persistent open water,high,7,0.695,False
+L093,Dubasi Palya Kere,2017-01,2026-10,low water / dry vegetated bed,moderate,10,0.204,False
+L094,Thalaghattapura Lake,2017-01,2023-02,low water / dry vegetated bed,moderate,6,0.027,False
+L094,Thalaghattapura Lake,2023-03,2024-10,low water / dry vegetated bed,moderate,2,0.554,False
+L094,Thalaghattapura Lake,2024-11,2026-10,persistent open water,high,2,0.721,False
+L095,Byrasandra Melina Kere,2017-01,2018-08,persistent open water,high,2,0.528,False
+L095,Byrasandra Melina Kere,2018-09,2019-02,,no dry season in period,0,0.309,False
+L095,Byrasandra Melina Kere,2019-03,2026-10,weed-covered water,high,8,0.218,False
+L096,Seetharampalya Lake,2017-01,2019-12,persistent open water,high,3,0.487,False
+L096,Seetharampalya Lake,2020-01,2026-10,persistent open water,high,7,0.344,False
+L097,,2017-01,2022-06,low water / dry vegetated bed,moderate,6,0.021,False
+L097,,2022-07,2023-08,low water / dry vegetated bed,moderate,1,0.176,False
+L097,,2023-09,2026-10,persistent open water,high,3,0.28,False
+L098,Yediyur Lake,2017-01,2026-10,persistent open water,high,10,0.725,False
+L099,Uttarahalli Lake,2017-01,2024-01,persistent open water,high,7,0.439,False
+L099,Uttarahalli Lake,2024-02,2026-10,low water / dry vegetated bed,moderate,3,0.239,False
+L100,,2017-01,2024-08,persistent open water,high,8,0.61,False
+L100,,2024-09,2026-10,weed-covered water,high,2,0.251,False
+L101,Deverabisanahalli Lake,2017-01,2022-06,persistent open water,moderate,6,0.58,False
+L101,Deverabisanahalli Lake,2022-07,2026-10,persistent open water,high,4,0.419,False
+L102,Bhoganahalli Lake,2017-01,2022-01,low water / dry vegetated bed,high,5,0.186,False
+L102,Bhoganahalli Lake,2022-02,2026-10,persistent open water,high,5,0.901,False
+L103,Subramanyapura Lake,2017-01,2022-09,low water / dry vegetated bed,high,6,0.026,False
+L103,Subramanyapura Lake,2022-10,2023-08,low water / dry vegetated bed,moderate,1,0.582,False
+L103,Subramanyapura Lake,2023-09,2026-10,persistent open water,high,3,0.741,False
+L104,Narsipura Lake,2017-01,2022-10,low water / dry vegetated bed,low,6,0.05,False
+L104,Narsipura Lake,2022-11,2024-08,persistent open water,moderate,2,0.447,False
+L104,Narsipura Lake,2024-09,2026-10,persistent open water,high,2,0.512,False
+L105,Andrahalli Lake,2017-01,2023-08,persistent open water,moderate,7,0.631,False
+L105,Andrahalli Lake,2023-09,2026-10,low water / dry vegetated bed,high,3,0.515,False
+L106,Pattandur Agrahara Kunte,2017-01,2022-06,persistent open water,high,6,0.58,False
+L106,Pattandur Agrahara Kunte,2022-07,2026-10,weed-covered water,high,4,0.181,False
+L107,Basavanapura Kere,2017-01,2020-08,low water / dry vegetated bed,high,4,0.249,False
+L107,Basavanapura Kere,2020-09,2026-10,persistent open water,high,6,0.756,False
+L108,Subedharana Lake,2017-01,2026-10,persistent open water,high,10,0.486,False
+L109,Ambalipura Upper Lake,2017-01,2019-11,low water / dry vegetated bed,moderate,3,0.172,False
+L109,Ambalipura Upper Lake,2019-12,2022-08,low water / dry vegetated bed,high,3,0.005,False
+L109,Ambalipura Upper Lake,2022-09,2026-10,low water / dry vegetated bed,high,4,0.13,False
+L110,Kuppareddi Kere,2017-01,2026-10,persistent open water,high,10,0.722,False
+L111,Palace Grounds Lake,2017-01,2026-10,persistent open water,high,10,0.597,False
+L112,Hoodi Lake,2017-01,2021-09,low water / dry vegetated bed,high,5,0.04,False
+L112,Hoodi Lake,2021-10,2023-12,persistent open water,moderate,2,0.298,False
+L112,Hoodi Lake,2024-01,2024-10,low water / dry vegetated bed,moderate,1,0.105,False
+L112,Hoodi Lake,2024-11,2026-10,persistent open water,high,2,0.249,False
+L113,Puttenhalli Lake,2017-01,2019-08,persistent open water,moderate,3,0.46,False
+L113,Puttenhalli Lake,2019-09,2021-08,low water / dry vegetated bed,high,2,0.112,False
+L113,Puttenhalli Lake,2021-09,2026-10,persistent open water,high,5,0.446,False
+L114,Nayandahalli Lake,2017-01,2023-01,low water / dry vegetated bed,high,6,0.003,False
+L114,Nayandahalli Lake,2023-02,2026-10,persistent open water,high,4,0.913,False
+L115,Bhattarahalli Lake,2017-01,2019-08,low water / dry vegetated bed,moderate,3,0.376,False
+L115,Bhattarahalli Lake,2019-09,2026-10,persistent open water,high,7,0.725,False
+L117,Kudlu Lake/Kere,2017-01,2020-08,low water / dry vegetated bed,high,4,0.446,False
+L117,Kudlu Lake/Kere,2020-09,2026-10,persistent open water,high,6,0.453,False
+L118,Mylasandra Tank,2017-01,2026-10,low water / dry vegetated bed,high,10,0.105,False
+L119,Singapura Kere,2017-01,2019-08,low water / dry vegetated bed,high,3,0.147,False
+L119,Singapura Kere,2019-09,2026-06,persistent open water,high,7,0.825,False
+L119,Singapura Kere,2026-07,2026-10,,no dry season in period,0,0.292,False

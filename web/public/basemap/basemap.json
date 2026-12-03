@@ -1,0 +1,188 @@
+{
+ "script": "scripts/12c_web_basemap.py",
+ "run_utc": "2026-12-03T18:50:23+00:00",
+ "frame_wgs84": [
+  77.38,
+  12.76,
+  77.86,
+  13.21
+ ],
+ "satellite": {
+  "collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "cloud_mask": "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED cs_cdf >= 0.6",
+  "date_range": [
+   "2026-01-01",
+   "2026-05-01"
+  ],
+  "n_scenes": 58,
+  "reducer": "median",
+  "visualisation": {
+   "bands": [
+    "B4",
+    "B3",
+    "B2"
+   ],
+   "min": 0,
+   "max": 2600,
+   "gamma": 1.15
+  },
+  "crs": "EPSG:3857",
+  "approx_scale_m": 11.1,
+  "ee_version": "1.7.55",
+  "quadrants": [
+   {
+    "file": "s2_nw.jpg",
+    "width": 2400,
+    "height": 2309,
+    "coordinates": [
+     [
+      77.38,
+      13.21
+     ],
+     [
+      77.62,
+      13.21
+     ],
+     [
+      77.62,
+      12.985102
+     ],
+     [
+      77.38,
+      12.985102
+     ]
+    ]
+   },
+   {
+    "file": "s2_sw.jpg",
+    "width": 2400,
+    "height": 2309,
+    "coordinates": [
+     [
+      77.38,
+      12.985102
+     ],
+     [
+      77.62,
+      12.985102
+     ],
+     [
+      77.62,
+      12.76
+     ],
+     [
+      77.38,
+      12.76
+     ]
+    ]
+   },
+   {
+    "file": "s2_ne.jpg",
+    "width": 2400,
+    "height": 2309,
+    "coordinates": [
+     [
+      77.62,
+      13.21
+     ],
+     [
+      77.86,
+      13.21
+     ],
+     [
+      77.86,
+      12.985102
+     ],
+     [
+      77.62,
+      12.985102
+     ]
+    ]
+   },
+   {
+    "file": "s2_se.jpg",
+    "width": 2400,
+    "height": 2309,
+    "coordinates": [
+     [
+      77.62,
+      12.985102
+     ],
+     [
+      77.86,
+      12.985102
+     ],
+     [
+      77.86,
+      12.76
+     ],
+     [
+      77.62,
+      12.76
+     ]
+    ]
+   }
+  ]
+ },
+ "terrain": {
+  "source": "data/catchments/dem_glo30_utm30.tif (Copernicus GLO-30, a surface model incl. buildings/trees)",
+  "encoding": "mapbox terrain-RGB: height = -10000 + (R*65536 + G*256 + B) * 0.1",
+  "zooms": [
+   8,
+   12
+  ],
+  "tile_size": 256,
+  "tiles": 60,
+  "resampling": "bilinear to EPSG:3857; cells outside the DEM padded with the tile median (outside the study area)",
+  "bounds": [
+   77.3663,
+   12.7401,
+   77.8794,
+   13.2352
+  ]
+ },
+ "attribution": "Contains modified Copernicus Sentinel data 2026; Copernicus GLO-30 DEM",
+ "satellite_tiles": {
+  "collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "cloud_mask": "Cloud Score+ cs_cdf >= 0.6",
+  "date_range": [
+   "2026-01-01",
+   "2026-05-01"
+  ],
+  "n_scenes": 58,
+  "reducer": "median",
+  "visualisation": {
+   "bands": [
+    "B4",
+    "B3",
+    "B2"
+   ],
+   "min": 0,
+   "max": 2600,
+   "gamma": 1.15
+  },
+  "crs": "EPSG:3857",
+  "units_per_px": 10.0,
+  "mosaic_px": [
+   5343,
+   5141
+  ],
+  "sharpen": "PIL UnsharpMask radius 1.1, 55 %, threshold 2 (display only)",
+  "tiles": {
+   "url": "/basemap/s2tiles/{z}/{x}/{y}.webp",
+   "minzoom": 9,
+   "maxzoom": 14,
+   "tileSize": 256,
+   "bounds": [
+    77.38,
+    12.76,
+    77.86,
+    13.21
+   ],
+   "count": 700,
+   "bytes": 15162428
+  }
+ },
+ "satellite_tiles_script": "scripts/12d_web_hires_imagery.py",
+ "satellite_tiles_run_utc": "2026-12-03T19:28:20+00:00"
+}

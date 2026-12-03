@@ -1,0 +1,103 @@
+{
+  "script": "scripts/01_lakes.py",
+  "run_utc": "2026-12-03T10:29:44+00:00",
+  "source": "OpenStreetMap via Overpass (osmnx), licence ODbL",
+  "overpass_url": "https://maps.mail.ru/osm/tools/overpass/api",
+  "boundary_query": "Bengaluru, Karnataka, India",
+  "boundary_osm": "relation/7902476",
+  "boundary_display_name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "osm_tags_downloaded": {
+    "natural": "water",
+    "water": [
+      "lake",
+      "reservoir",
+      "pond"
+    ],
+    "landuse": "reservoir"
+  },
+  "lake_water_values": [
+    "lake",
+    "pond",
+    "reservoir"
+  ],
+  "include_untagged_natural_water": true,
+  "analysis_crs": "EPSG:32643",
+  "min_area_ha": 3.0,
+  "inner_buffer_m": 10.0,
+  "merge_overlap_frac": 0.1,
+  "min_inner_area_frac": 0.4,
+  "reference_lakes": {
+    "Bellandur": [
+      "L001"
+    ],
+    "Varthur": [
+      "L002"
+    ],
+    "Jakkur": [
+      "L006"
+    ]
+  },
+  "n_lakes": 119,
+  "step_counts": [
+    {
+      "step": "download OSM features (bbox)",
+      "in": 1982,
+      "out": 1982,
+      "note": "all element types"
+    },
+    {
+      "step": "keep polygon geometries",
+      "in": 1982,
+      "out": 1978,
+      "note": "drops nodes and lines"
+    },
+    {
+      "step": "tag filter",
+      "in": 1978,
+      "out": 1245,
+      "note": "natural=water or landuse=reservoir; water in lake/reservoir/pond or untagged"
+    },
+    {
+      "step": "make_valid + to EPSG:32643",
+      "in": 1245,
+      "out": 1245,
+      "note": "0 repaired"
+    },
+    {
+      "step": "inside city boundary",
+      "in": 1245,
+      "out": 460,
+      "note": "representative point within boundary"
+    },
+    {
+      "step": "merge duplicate mappings",
+      "in": 460,
+      "out": 459,
+      "note": "1 lakes built from >1 OSM polygon"
+    },
+    {
+      "step": "area >= 3 ha",
+      "in": 459,
+      "out": 124,
+      "note": ""
+    },
+    {
+      "step": "inward 10 m buffer non-empty",
+      "in": 124,
+      "out": 124,
+      "note": ""
+    },
+    {
+      "step": "inner/outer area >= 0.4",
+      "in": 124,
+      "out": 119,
+      "note": "drops rivers and streams mapped as natural=water"
+    }
+  ],
+  "versions": {
+    "python": "3.13.0",
+    "osmnx": "2.2.0",
+    "geopandas": "1.2.1",
+    "shapely": "2.2.0"
+  }
+}

@@ -1,0 +1,6 @@
+lake_id,name,max_s1,rule_class,intervention_2024
+L087,Mallasandra Lake,0.005763102583225979,S1 water never > 0.1,False
+L083,Pattandur Agrahara Lake,0.012153918348193337,S1 water never > 0.1,False
+L065,,0.022936639407545107,S1 water never > 0.1,False
+L044,Chikka Beguru Lake,0.13416603958070714,near miss (max <= 0.15),False
+L019,Gunjuru Lake,0.1347659980897804,near miss (max <= 0.15),False

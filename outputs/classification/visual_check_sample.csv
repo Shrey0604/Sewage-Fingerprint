@@ -1,0 +1,21 @@
+lake_id,rule_class,name,intervention_2024
+L016,seasonal,Kogilu Lake,False
+L017,seasonal,Attur Lake,False
+L024,seasonal,Saul Kere,False
+L040,seasonal,Lal Bahadur Shastri Nagar Lake,False
+L043,seasonal,Ullal Lake,False
+L059,seasonal,,False
+L070,seasonal,BEL Lake,False
+L075,seasonal,Amruthalli Lake,False
+L083,seasonal,Pattandur Agrahara Lake,False
+L114,seasonal,Nayandahalli Lake,False
+L116,seasonal,,False
+L118,seasonal,Mylasandra Tank,False
+L053,persistent clear water,,False
+L078,persistent clear water,Sunkalpalya Lake,False
+L091,persistent clear water,Parappana Agrahara Lake,False
+L107,persistent clear water,Basavanapura Kere,False
+L001,persistent weedy,Bellandur Lake,True
+L002,persistent weedy,Varthur Lake,True
+L044,persistent weedy,Chikka Beguru Lake,False
+L049,persistent weedy,Puttenahalli Lake,False

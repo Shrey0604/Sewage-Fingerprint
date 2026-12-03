@@ -1,0 +1,6 @@
+lake_id,name,max_s1_water_2017_2026,group,seen_oct2024_mar2025,possible_non_lake
+L087,Mallasandra Lake,0.006,S1 water never > 0.1,"Olive-green vegetation fills the outline in March; October hazy; no open water visible.",possible (vegetated basin; needs a closer look)
+L083,Pattandur Agrahara Lake,0.012,S1 water never > 0.1,"Patchwork of green and tan inside the outline, apartment blocks on the south side; no open water in either month.",possible (vegetated / part-bare basin)
+L065,(unnamed),0.023,S1 water never > 0.1,"Dark green vegetation fills the outline next to a road or rail line, dense housing around; no open water.",possible (vegetated plot)
+L044,Chikka Beguru Lake,0.134,near miss (max <= 0.15),"Green vegetation mat over the whole lake in both months; consistent with weed-covered water (Landsat wet green 0.58).",unlikely
+L019,Gunjuru Lake,0.135,near miss (max <= 0.15),"Tan sandy bare ground with vehicle tracks inside the outline in both October and March; no water or vegetation cover.",strong candidate (cleared land / filled bed / works)

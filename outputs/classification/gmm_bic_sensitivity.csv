@@ -1,0 +1,5 @@
+reg_covar,bic_argmin_components,at_range_edge
+1e-06,12,True
+0.01,9,False
+0.05,6,False
+0.031224408988805945,7,False

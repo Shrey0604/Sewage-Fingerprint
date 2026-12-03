@@ -1,0 +1,129 @@
+{
+  "script": "scripts/10b_catchments.py",
+  "label": "exploratory (proposal RQ5)",
+  "run_utc": "2026-12-03T15:59:20+00:00",
+  "whitebox": "WhiteboxTools v2.4.0 (c) Dr. John Lindsay 2017-2023",
+  "steps": [
+    "FillMissingData filter=11",
+    "burn OSM waterway drain/canal/stream: all-touched cells lowered 5.0 m",
+    "BreachDepressionsLeastCost dist=100 cells, min_dist=True, fill=False",
+    "FillDepressions fix_flats=True",
+    "D8Pointer (Whitebox encoding)",
+    "D8FlowAccumulation (cells)",
+    "Watershed with all lake cells as numbered outlets -> incremental catchments"
+  ],
+  "dem_limitation": "GLO-30 is a surface model (buildings, trees); routing in dense areas follows roofs/streets",
+  "built_share": "mean WorldCover built-up fraction over non-lake cells of the catchment",
+  "stream_threshold_km2": 1.0,
+  "stream_threshold_alternatives_km2": [
+    0.5,
+    2.0
+  ],
+  "overlay_m": 60,
+  "tiny_ratio": 5,
+  "excluded_lakes": [
+    "L019",
+    "L116"
+  ],
+  "checks": {
+    "bellandur_flows_into": "L002",
+    "bellandur_into_varthur": true,
+    "lakes_flowing_into_bellandur_direct": 9,
+    "lakes_upstream_of_bellandur_total": 19,
+    "bellandur_upstream_lakes": "L004,L008,L009,L010,L015,L018,L035,L038,L044,L053,L056,L064,L065,L080,L081,L085,L108,L109,L113",
+    "varthur_flows_into": NaN,
+    "stream_overlay_osm": {
+      "1.0 km2": {
+        "burned (by construction)": {
+          "drain": {
+            "km": 842.5795553531829,
+            "share_within_m": 0.6281953054259246
+          },
+          "all": {
+            "km": 1138.7732453456047,
+            "share_within_m": 0.6769628126400127
+          }
+        },
+        "unburned (independent)": {
+          "drain": {
+            "km": 842.5795553531829,
+            "share_within_m": 0.41324789301386083
+          },
+          "all": {
+            "km": 1138.7732453456047,
+            "share_within_m": 0.4388424742376723
+          }
+        }
+      },
+      "0.5 km2": {
+        "burned (by construction)": {
+          "drain": {
+            "km": 842.5795553531829,
+            "share_within_m": 0.7591592951173644
+          },
+          "all": {
+            "km": 1138.7732453456047,
+            "share_within_m": 0.7912131354927128
+          }
+        },
+        "unburned (independent)": {
+          "drain": {
+            "km": 842.5795553531829,
+            "share_within_m": 0.5095075572891272
+          },
+          "all": {
+            "km": 1138.7732453456047,
+            "share_within_m": 0.5251561552855599
+          }
+        }
+      },
+      "2.0 km2": {
+        "burned (by construction)": {
+          "drain": {
+            "km": 842.5795553531829,
+            "share_within_m": 0.4973357943860138
+          },
+          "all": {
+            "km": 1138.7732453456047,
+            "share_within_m": 0.5624752918851962
+          }
+        },
+        "unburned (independent)": {
+          "drain": {
+            "km": 842.5795553531829,
+            "share_within_m": 0.3144110886675489
+          },
+          "all": {
+            "km": 1138.7732453456047,
+            "share_within_m": 0.3540705795535408
+          }
+        }
+      }
+    },
+    "tiny_catchment_lakes": [
+      {
+        "lake_id": "L015",
+        "name": "Agara Lake",
+        "catchment_to_lake_ratio": 2.54
+      },
+      {
+        "lake_id": "L046",
+        "name": "Kengeri Lake",
+        "catchment_to_lake_ratio": 4.67
+      },
+      {
+        "lake_id": "L070",
+        "name": "BEL Lake",
+        "catchment_to_lake_ratio": 2.78
+      }
+    ],
+    "lakes_with_no_downstream_lake": 31,
+    "catchments_touching_grid_edge": [],
+    "d8_decoding_check": 1.0,
+    "osm_wastewater_plants": {
+      "features": 134,
+      "inside_grid": 134
+    },
+    "cells_not_draining_to_any_lake_pct": 80.4774692576579
+  }
+}

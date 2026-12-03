@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="460.8pt" viewBox="0 0 504 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T22:39:22.692623</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 504 460.8 
+L 504 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.5888 123.876 
+L 108.7272 123.876 
+Q 114.516 123.876 114.516 119.33136 
+L 114.516 88.65504 
+Q 114.516 84.1104 108.7272 84.1104 
+L 16.5888 84.1104 
+Q 10.8 84.1104 10.8 88.65504 
+L 10.8 119.33136 
+Q 10.8 123.876 16.5888 123.876 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 16.5888 170.07984 
+L 108.7272 170.07984 
+Q 114.516 170.07984 114.516 165.5352 
+L 114.516 134.85888 
+Q 114.516 130.31424 108.7272 130.31424 
+L 16.5888 130.31424 
+Q 10.8 130.31424 10.8 134.85888 
+L 10.8 165.5352 
+Q 10.8 170.07984 16.5888 170.07984 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 16.5888 216.28368 
+L 108.7272 216.28368 
+Q 114.516 216.28368 114.516 211.73904 
+L 114.516 181.06272 
+Q 114.516 176.51808 108.7272 176.51808 
+L 16.5888 176.51808 
+Q 10.8 176.51808 10.8 181.06272 
+L 10.8 211.73904 
+Q 10.8 216.28368 16.5888 216.28368 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 16.5888 262.48752 
+L 108.7272 262.48752 
+Q 114.516 262.48752 114.516 257.94288 
+L 114.516 227.26656 
+Q 114.516 222.72192 108.7272 222.72192 
+L 16.5888 222.72192 
+Q 10.8 222.72192 10.8 227.26656 
+L 10.8 257.94288 
+Q 10.8 262.48752 16.5888 262.48752 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 16.5888 308.69136 
+L 108.7272 308.69136 
+Q 114.516 308.69136 114.516 304.14672 
+L 114.516 273.4704 
+Q 114.516 268.92576 108.7272 268.92576 
+L 16.5888 268.92576 
+Q 10.8 268.92576 10.8 273.4704 
+L 10.8 304.14672 
+Q 10.8 308.69136 16.5888 308.69136 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 16.5888 354.8952 
+L 108.7272 354.8952 
+Q 114.516 354.8952 114.516 350.35056 
+L 114.516 319.67424 
+Q 114.516 315.1296 108.7272 315.1296 
+L 16.5888 315.1296 
+Q 10.8 315.1296 10.8 319.67424 
+L 10.8 350.35056 
+Q 10.8 354.8952 16.5888 354.8952 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 139.6008 123.876 
+L 231.7392 123.876 
+Q 237.528 123.876 237.528 119.33136 
+L 237.528 88.65504 
+Q 237.528 84.1104 231.7392 84.1104 
+L 139.6008 84.1104 
+Q 133.812 84.1104 133.812 88.65504 
+L 133.812 119.33136 
+Q 133.812 123.876 139.6008 123.876 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 139.6008 170.07984 
+L 231.7392 170.07984 
+Q 237.528 170.07984 237.528 165.5352 
+L 237.528 134.85888 
+Q 237.528 130.31424 231.7392 130.31424 
+L 139.6008 130.31424 
+Q 133.812 130.31424 133.812 134.85888 
+L 133.812 165.5352 
+Q 133.812 170.07984 139.6008 170.07984 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 139.6008 216.28368 
+L 231.7392 216.28368 
+Q 237.528 216.28368 237.528 211.73904 
+L 237.528 181.06272 
+Q 237.528 176.51808 231.7392 176.51808 
+L 139.6008 176.51808 
+Q 133.812 176.51808 133.812 181.06272 
+L 133.812 211.73904 
+Q 133.812 216.28368 139.6008 216.28368 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 260.2008 123.876 
+L 352.3392 123.876 
+Q 358.128 123.876 358.128 119.33136 
+L 358.128 88.65504 
+Q 358.128 84.1104 352.3392 84.1104 
+L 260.2008 84.1104 
+Q 254.412 84.1104 254.412 88.65504 
+L 254.412 119.33136 
+Q 254.412 123.876 260.2008 123.876 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 260.2008 170.07984 
+L 352.3392 170.07984 
+Q 358.128 170.07984 358.128 165.5352 
+L 358.128 134.85888 
+Q 358.128 130.31424 352.3392 130.31424 
+L 260.2008 130.31424 
+Q 254.412 130.31424 254.412 134.85888 
+L 254.412 165.5352 
+Q 254.412 170.07984 260.2008 170.07984 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 260.2008 216.28368 
+L 352.3392 216.28368 
+Q 358.128 216.28368 358.128 211.73904 
+L 358.128 181.06272 
+Q 358.128 176.51808 352.3392 176.51808 
+L 260.2008 176.51808 
+Q 254.412 176.51808 254.412 181.06272 
+L 254.412 211.73904 
+Q 254.412 216.28368 260.2008 216.28368 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 260.2008 262.48752 
+L 352.3392 262.48752 
+Q 358.128 262.48752 358.128 257.94288 
+L 358.128 227.26656 
+Q 358.128 222.72192 352.3392 222.72192 
+L 260.2008 222.72192 
+Q 254.412 222.72192 254.412 227.26656 
+L 254.412 257.94288 
+Q 254.412 262.48752 260.2008 262.48752 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 260.2008 308.69136 
+L 352.3392 308.69136 
+Q 358.128 308.69136 358.128 304.14672 
+L 358.128 273.4704 
+Q 358.128 268.92576 352.3392 268.92576 
+L 260.2008 268.92576 
+Q 254.412 268.92576 254.412 273.4704 
+L 254.412 304.14672 
+Q 254.412 308.69136 260.2008 308.69136 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 397.6848 123.876 
+L 480.1752 123.876 
+Q 485.964 123.876 485.964 119.33136 
+L 485.964 88.65504 
+Q 485.964 84.1104 480.1752 84.1104 
+L 397.6848 84.1104 
+Q 391.896 84.1104 391.896 88.65504 
+L 391.896 119.33136 
+Q 391.896 123.876 397.6848 123.876 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 397.6848 170.07984 
+L 480.1752 170.07984 
+Q 485.964 170.07984 485.964 165.5352 
+L 485.964 134.85888 
+Q 485.964 130.31424 480.1752 130.31424 
+L 397.6848 130.31424 
+Q 391.896 130.31424 391.896 134.85888 
+L 391.896 165.5352 
+Q 391.896 170.07984 397.6848 170.07984 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke: #ddd7cc; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 139.6008 424.9584 
+L 231.7392 424.9584 
+Q 237.528 424.9584 237.528 420.41376 
+L 237.528 389.73744 
+Q 237.528 385.1928 231.7392 385.1928 
+L 139.6008 385.1928 
+Q 133.812 385.1928 133.812 389.73744 
+L 133.812 420.41376 
+Q 133.812 424.9584 139.6008 424.9584 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #8a847a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 257.7888 424.9584 
+L 349.9272 424.9584 
+Q 355.716 424.9584 355.716 420.41376 
+L 355.716 389.73744 
+Q 355.716 385.1928 349.9272 385.1928 
+L 257.7888 385.1928 
+Q 252 385.1928 252 389.73744 
+L 252 420.41376 
+Q 252 424.9584 257.7888 424.9584 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #8a847a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 375.9768 424.9584 
+L 468.1152 424.9584 
+Q 473.904 424.9584 473.904 420.41376 
+L 473.904 389.73744 
+Q 473.904 385.1928 468.1152 385.1928 
+L 375.9768 385.1928 
+Q 370.188 385.1928 370.188 389.73744 
+L 370.188 420.41376 
+Q 370.188 424.9584 375.9768 424.9584 
+z
+" clip-path="url(#p4a99fe9406)" style="fill: #faf8f3; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #c2185b; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="10.8" y="68.7186" transform="rotate(-0 10.8 68.7186)">1  Data</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="133.812" y="68.7186" transform="rotate(-0 133.812 68.7186)">2  Features</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="254.412" y="68.7186" transform="rotate(-0 254.412 68.7186)">3  Analyses</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="391.896" y="68.7186" transform="rotate(-0 391.896 68.7186)">4  Outputs</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="16.5888" y="97.09998" transform="rotate(-0 16.5888 97.09998)">OpenStreetMap lakes</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5c574f" x="16.5888" y="110.511752" transform="rotate(-0 16.5888 110.511752)">117 lakes &gt;= 3 ha, UTM 43N</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="16.5888" y="143.30382" transform="rotate(-0 16.5888 143.30382)">Sentinel-1 radar</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5c574f" x="16.5888" y="156.618092" transform="rotate(-0 16.5888 156.618092)">VV water, 2017-2026</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="16.5888" y="189.50766" transform="rotate(-0 16.5888 189.50766)">Sentinel-2 optical</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5c574f" x="16.5888" y="202.919432" transform="rotate(-0 16.5888 202.919432)">Cloud Score+, 2019-2026</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="16.5888" y="235.7115" transform="rotate(-0 16.5888 235.7115)">Landsat 8/9</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5c574f" x="16.5888" y="248.80792" transform="rotate(-0 16.5888 248.80792)">Jan-Apr, 2017-2026</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="16.5888" y="281.91534" transform="rotate(-0 16.5888 281.91534)">CHIRPS rain</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5c574f" x="16.5888" y="295.10926" transform="rotate(-0 16.5888 295.10926)">monthly, at each lake</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="16.5888" y="328.11918" transform="rotate(-0 16.5888 328.11918)">Terrain and land cover</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(16.5888 341.530952)">GLO-30 DEM, WorldCover,</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(16.5888 352.2981)">OSM drains and plants</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="139.6008" y="97.09998" transform="rotate(-0 139.6008 97.09998)">Monthly series</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 110.2939)">water, NDVI, rain per lake</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 121.304798)">(Earth Engine, fixed scale)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="139.6008" y="143.30382" transform="rotate(-0 139.6008 143.30382)">Dry-season shares</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 156.458638)">water, wet green, dry green,</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 167.54774)">bare (Landsat, Jan-Apr)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="139.6008" y="189.50766" transform="rotate(-0 139.6008 189.50766)">Water-year fingerprints</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 202.70158)">1,053 lake-years,</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 213.549978)">June-May</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="260.2008" y="97.09998" transform="rotate(-0 260.2008 97.09998)">Lake class</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 110.2939)">dry-season rule; k-means</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 121.889798)">and GMM for confidence</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="260.2008" y="143.30382" transform="rotate(-0 260.2008 143.30382)">Switch detection</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 156.458638)">3 methods, 2 must agree;</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 167.443638)">125 agreed switches</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="260.2008" y="189.50766" transform="rotate(-0 260.2008 189.50766)">Dry-season wetness score</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 203.312478)">Theil-Sen of wetness</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 214.297478)">on monsoon rain</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="260.2008" y="235.7115" transform="rotate(-0 260.2008 235.7115)">Catchments (exploratory)</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 248.90542)">built-up share, plant</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 260.072217)">distance (RQ5)</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="260.2008" y="281.91534" transform="rotate(-0 260.2008 281.91534)">CNN autoencoder</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 295.10926)">exploratory, vs PCA;</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(260.2008 306.09426)">rain-free rerun post-hoc</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="397.6848" y="97.09998" transform="rotate(-0 397.6848 97.09998)">Report figures</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(397.6848 110.511752)">F1-F9, each value</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(397.6848 121.239798)">checked against outputs/</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="397.6848" y="143.30382" transform="rotate(-0 397.6848 143.30382)">Web viewer</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(397.6848 156.657193)">GeoJSON / JSON in</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(397.6848 167.48274)">outputs/web/</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 116.4456 219.5028 
+Q 123.6816 219.5028 130.023173 219.5028 
+" style="fill: none; stroke: #5c574f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 126.823173 217.9028 
+L 130.023173 219.5028 
+L 126.823173 221.1028 
+z
+" style="fill: #5c574f; stroke: #5c574f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 239.4576 150.19704 
+Q 245.4876 150.19704 250.623173 150.19704 
+" style="fill: none; stroke: #5c574f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 247.423173 148.59704 
+L 250.623173 150.19704 
+L 247.423173 151.79704 
+z
+" style="fill: #5c574f; stroke: #5c574f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 360.0576 196.40088 
+Q 374.5296 196.40088 388.107173 196.40088 
+" style="fill: none; stroke: #5c574f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 384.907173 194.80088 
+L 388.107173 196.40088 
+L 384.907173 198.00088 
+z
+" style="fill: #5c574f; stroke: #5c574f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="133.812" y="371.3562" transform="rotate(-0 133.812 371.3562)">5  Validation (never used to tune anything)</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="139.6008" y="398.18238" transform="rotate(-0 139.6008 398.18238)">JRC surface water</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 411.987198)">checks the radar water</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(139.6008 422.630948)">fraction (2017-2021)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="257.7888" y="398.18238" transform="rotate(-0 257.7888 398.18238)">Documented events</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(257.7888 411.594152)">5 interventions, 6 test</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(257.7888 422.4263)">events (news reports)</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 600; font-size: 7.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f1d1a" x="375.9768" y="398.18238" transform="rotate(-0 375.9768 398.18238)">KSPCB water quality</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(375.9768 411.3763)">39 monthly reports; frozen</text>
+    <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; fill: #5c574f" transform="translate(375.9768 422.3613)">H1-H3; validation only</text>
+   </g>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 600; font-size: 12.5px; font-family: 'Spectral SemiBold'; text-anchor: start; fill: #1f1d1a" x="10.8" y="22.5975" transform="rotate(-0 10.8 22.5975)">From six open data sources to lake classes, switches and scores</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 8.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5c574f" x="10.8" y="37.5125" transform="rotate(-0 10.8 37.5125)">Every step is a script in scripts/; validation data (dashed) only check results, they never set thresholds or labels.</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 6.5px; font-family: 'IBM Plex Sans', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a847a" x="10.8" y="452.5325" transform="rotate(-0 10.8 452.5325)">Sources: scripts/01-13; counts from outputs/classification/, outputs/switches/switch_events.csv, data/kspcb/. All Earth Engine extractions carry a provenance JSON.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4a99fe9406">
+   <rect x="10.8" y="57.6" width="482.4" height="378.72"/>
+  </clipPath>
+ </defs>
+</svg>

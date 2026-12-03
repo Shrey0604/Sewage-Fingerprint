@@ -1,0 +1,22 @@
+# Environments and installed packages
+.venv/
+web/node_modules/
+web/dist/
+
+# Caches
+__pycache__/
+.pytest_cache/
+
+# Large intermediate files (rebuilt by the scripts)
+data/catchments/work/
+data/ee_cache/web_s2_mosaic_2026.png
+design/screenshots/
+
+# Local tool files
+.claude/
+skills-lock.json
+
+# OS junk and secrets
+Thumbs.db
+desktop.ini
+.env

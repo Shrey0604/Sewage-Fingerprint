@@ -1,0 +1,118 @@
+lake_id,name,final_class,nearest_stp_km,nearest_large_stp_km
+L001,Bellandur Lake,weed-covered water,0.10790142616822926,0.014926157648859932
+L002,Varthur Lake,weed-covered water,0.7463553608247416,0.48289165713437304
+L003,Yelahanka Lake,persistent open water,0.21379357780468666,1.2362435997197532
+L004,Madiwala Lake,persistent open water,0.07515488757226567,1.9595860526928934
+L005,Kalkere Lake,persistent open water,0.10166888777803869,0.020933899654439276
+L006,Jakkur Lake,persistent open water,0.16181481016866547,0.047425715780135054
+L007,Hebbal Lake,persistent open water,1.1681998481115048,1.1326487888645034
+L008,Begur Lake,persistent open water,0.8321674955494781,0.7762536858479053
+L009,Hulimavu Lake,low water / dry vegetated bed,0.05141655379918233,0.0
+L010,Ulsoor Lake,persistent open water,0.021325400782599948,2.8835611683665716
+L011,Doddanekundi Lake,low water / dry vegetated bed,1.7111175598520683,1.6988863015406634
+L012,Rachenahalli Lake,persistent open water,0.16919071557287735,0.0806105362961828
+L013,Doddabommasandra Kere,persistent open water,0.02771281022063272,0.5559347210149003
+L014,Nagawara Lake,persistent open water,0.19567762228856958,0.07160328013828698
+L015,Agara Lake,persistent open water,0.09380608976711417,0.06410003639144314
+L016,Kogilu Lake,low water / dry vegetated bed,1.7301289208938473,1.7464211173840305
+L017,Attur Lake,low water / dry vegetated bed,1.089253542499519,0.9873005757463855
+L018,Sarakki Kere,persistent open water,0.026680838518633582,4.355507238260795
+L020,Chikka Bellanduru Lake,low water / dry vegetated bed,2.712084808208826,2.5578162379269567
+L021,Gantiganahalli Lake,low water / dry vegetated bed,1.0567930966003245,2.641101970645613
+L022,Narasappanahalli Lake,low water / dry vegetated bed,2.0759613139444237,1.8213128620903536
+L023,Kaikondrahalli Lake,persistent open water,0.5465204515742769,2.818736289380127
+L024,Saul Kere,low water / dry vegetated bed,0.016743138990173715,2.430882902395465
+L025,Kodigehalli Lake,persistent open water,0.07859666642806025,1.995037348653524
+L026,Horamavu Agara Lake,persistent open water,0.055735428963662265,0.7059553669280276
+L027,Allalasandra Lake,persistent open water,0.03595255946517987,0.02385836517503345
+L028,Hosakerahalli Lake,low water / dry vegetated bed,0.45681677466401927,1.1486297513020698
+L029,Vengayyana Lake,weed-covered water,0.23406251578984305,0.10218395495068897
+L030,Hosakere,persistent open water,0.11239504580823975,2.637776905163043
+L031,Mallathahalli Lake,persistent open water,0.07854175086860217,0.03657951994098991
+L032,Gunjuru Palya Lake,low water / dry vegetated bed,2.235640462326549,2.0856526876409243
+L033,Kasavanahalli Lake,persistent open water,1.5546004902840331,2.8052388542730005
+L034,Sankey Tank,persistent open water,1.5918566063985642,4.266932987625265
+L035,Lalbagh Tank,persistent open water,0.05508021915895697,0.014658363623025824
+L036,Hosakere,low water / dry vegetated bed,1.274450633441319,1.220657453549945
+L037,Kaggadasapura Lake,low water / dry vegetated bed,0.03990168319714357,0.01006391072519646
+L038,Gottigere Tank,low water / dry vegetated bed,1.6440918222106582,1.5926696982659239
+L039,Doddabidirakallu Kere,low water / dry vegetated bed,0.0709405541041412,0.006650825046134792
+L040,Lal Bahadur Shastri Nagar Lake,low water / dry vegetated bed,0.8008243775432624,1.651809035687594
+L041,Konasandra Lake,persistent open water,0.4407846909514599,0.3516916535404671
+L042,Herohalli Kere,persistent open water,2.193895122597097,2.1508280712832746
+L043,Ullal Lake,low water / dry vegetated bed,1.5268538408650154,1.479984188271727
+L044,Chikka Beguru Lake,weed-covered water,0.05309516648797736,0.016621937206286862
+L045,Abbigere Lake,low water / dry vegetated bed,1.3959810413224192,1.3295257234653577
+L046,Kengeri Lake,low water / dry vegetated bed,0.08717631114078919,0.04928435024341712
+L047,Dore Kere,persistent open water,0.9333807669513821,4.30410141646557
+L048,Nallurahalli Lake,persistent open water,0.597061152082331,0.5483229621476368
+L049,Puttenahalli Lake,weed-covered water,0.08666209195248634,0.012376297290544026
+L050,Singapura Kere,low water / dry vegetated bed,2.1578638632127864,2.0908756208887946
+L051,Haralur Lake,persistent open water,1.367423551648972,2.8458276031156853
+L052,Seegehalli Lake,persistent open water,0.02260407133337552,0.5115273363025359
+L053,,persistent open water,1.0187483792534375,2.0168684201345615
+L054,Hoodi Lake,persistent open water,0.9478897957755261,1.4317968546896616
+L055,Mahadevapura Lake,persistent open water,1.7867601445068164,2.2453645051313402
+L056,Arekere Lake,low water / dry vegetated bed,0.924294747183859,1.839732147066354
+L057,Kundalahalli Lake,persistent open water,0.017853888567738965,1.9660479826856996
+L058,Kammagondanahalli Lake,low water / dry vegetated bed,1.8290994645279481,1.7519421381357534
+L059,,low water / dry vegetated bed,1.9763312485309958,1.8052480411469851
+L060,Palanahalli Lake,persistent open water,2.0140392595902186,2.2787744112437207
+L061,Kempambudhi Kere,persistent open water,0.13108227862552763,2.389817516650324
+L062,Doddakannelli Lake,persistent open water,0.909923501341934,3.539915858555345
+L063,Thubarahalli Lake,persistent open water,1.3768867658336519,1.722439196664092
+L064,Chunchagatta Lake,low water / dry vegetated bed,0.5406066655951521,3.6115460617090767
+L065,,low water / dry vegetated bed,1.1901637451422749,1.1434886041895127
+L066,Kacharakanahalli Lake,low water / dry vegetated bed,2.1368833017052924,3.128874494435715
+L067,Benniganahalli Lake,persistent open water,0.9629468909115646,1.4035248228718646
+L068,Dasarahalli Tank,persistent open water,1.9251103046905396,1.7867886422225032
+L069,,persistent open water,2.4013355654301076,2.135082261056709
+L070,BEL Lake,low water / dry vegetated bed,0.3474324671129077,0.09257566861733987
+L071,Kowdenahalli Lake,persistent open water,0.12488316300570292,0.5308114000099272
+L072,,persistent open water,3.941107499071353,3.8283635537766987
+L073,Thirumenahalli Lake,persistent open water,2.2121867236858326,2.0924449592543937
+L074,Kattigenahalli Lake,persistent open water,3.0886544899655823,2.9713350103455025
+L075,Amruthalli Lake,low water / dry vegetated bed,1.3055465777380748,1.233655991821253
+L076,Doddakalasandra Lake,low water / dry vegetated bed,1.9295288155882624,3.5442481447948686
+L077,Avalahalli Lake,persistent open water,1.5611187753489528,1.5113533791284885
+L078,Sunkalpalya Lake,persistent open water,0.9509869355390553,0.8434802786407877
+L079,,low water / dry vegetated bed,0.591210477705506,0.35578537443994085
+L080,Kadiranpalaya Kere,low water / dry vegetated bed,1.3786924049107376,3.4512041025226265
+L081,Doddkammanahalli Lake,persistent open water,0.8959055240897167,0.8378857748123665
+L082,Horamavu Lake,low water / dry vegetated bed,1.0674836319031762,1.959463280924837
+L083,Pattandur Agrahara Lake,low water / dry vegetated bed,0.9480145466326327,0.8485180108673074
+L084,Sheelavathana Kere,persistent open water,1.8173276125768596,1.7895671604641514
+L085,Krishna Nagara Lake,persistent open water,1.1982331851149413,2.61109131522982
+L086,Munekolala Lake,persistent open water,1.5618468018455423,1.6300415619376556
+L087,Mallasandra Lake,low water / dry vegetated bed,2.628164663044481,2.5635854262271325
+L088,Devasandra lake,persistent open water,1.6818018544822095,1.6331651534367109
+L089,Mathikere Lake,persistent open water,1.0644280117855434,1.4749898819014158
+L090,Agrahara Lake,persistent open water,1.8963297536501862,1.7777372375688836
+L091,Parappana Agrahara Lake,persistent open water,0.5882622211480875,2.420422706131083
+L092,Panathuru Kere,persistent open water,1.306858709436064,1.0677838476169057
+L093,Dubasi Palya Kere,low water / dry vegetated bed,1.1404573629810293,0.9253827299810946
+L094,Thalaghattapura Lake,low water / dry vegetated bed,0.7900921593039296,4.138333892801139
+L095,Byrasandra Melina Kere,weed-covered water,1.4984624400501074,1.4389429605628614
+L096,Seetharampalya Lake,persistent open water,1.2502581648519144,2.3926745067770843
+L097,,low water / dry vegetated bed,0.9004238197637932,0.9440213837745111
+L098,Yediyur Lake,persistent open water,1.304746700186156,1.213120001750218
+L099,Uttarahalli Lake,persistent open water,0.0115599173296743,3.3019088868663293
+L100,,persistent open water,0.9829790533738192,0.8270808607334387
+L101,Deverabisanahalli Lake,persistent open water,0.44062746891969135,2.4539677600631014
+L102,Bhoganahalli Lake,persistent open water,1.6822431580905062,2.268251496253042
+L103,Subramanyapura Lake,low water / dry vegetated bed,1.277522226215867,4.421024475121462
+L104,Narsipura Lake,weed-covered water,0.060876754491735116,0.015653904503662306
+L105,Andrahalli Lake,low water / dry vegetated bed,3.462158051869887,3.3070652213266842
+L106,Pattandur Agrahara Kunte,persistent open water,0.05841559677417037,0.026505285255903357
+L107,Basavanapura Kere,persistent open water,0.5797059183900319,1.2285234070499635
+L108,Subedharana Lake,persistent open water,0.9062191453189175,1.2912810088392581
+L109,Ambalipura Upper Lake,low water / dry vegetated bed,0.9635013776827496,2.2453546248002665
+L110,Kuppareddi Kere,persistent open water,1.4545672926055342,4.610264743883255
+L111,Palace Grounds Lake,persistent open water,2.7176562414726746,3.344588400617724
+L112,Hoodi Lake,low water / dry vegetated bed,0.9151531510643016,2.1536303097209757
+L113,Puttenhalli Lake,persistent open water,1.2795066222411777,3.1059889666486673
+L114,Nayandahalli Lake,low water / dry vegetated bed,0.41428850375204423,0.0889276142870208
+L115,Bhattarahalli Lake,persistent open water,0.8427357732097498,1.0317754388042502
+L117,Kudlu Lake/Kere,persistent open water,1.4819348735720475,1.8720334509318823
+L118,Mylasandra Tank,low water / dry vegetated bed,0.641428660787624,0.5147451749539256
+L119,Singapura Kere,persistent open water,2.3565834572766073,2.309942174042793

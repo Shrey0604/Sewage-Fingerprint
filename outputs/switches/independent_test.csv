@@ -1,0 +1,61 @@
+lake_id,lake_name,event,date,precision,window_months,date_note,method_setting,nearest_lag_months,detected
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,A k=3.0,0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,A k=2.5,0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,A k=3.5,0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,B pen=2.0x,0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,B pen=1.0x,0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,B pen=4.0x,0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,C states,7.0,False
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,"Agreed (>=2 of 3, main)",0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,"POST-HOC agreed, 12-mo window",0.0,True
+L114,Nayandahalli Lake,treated water released into the newly rejuvenated lake,2023-02,month,3,,"POST-HOC B dates, A or C within 12 mo",0.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,A k=3.0,-4.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,A k=2.5,-4.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,A k=3.5,-4.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,B pen=2.0x,1.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,B pen=1.0x,1.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,B pen=4.0x,1.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,C states,-1.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,"Agreed (>=2 of 3, main)",-1.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,"POST-HOC agreed, 12-mo window",-1.0,True
+L037,Kaggadasapura Lake,"restoration (desilting, embankments, inlets) completed",2024-10,quarter,6,completed between June 2024 and early 2025; date = midpoint,"POST-HOC B dates, A or C within 12 mo",1.0,True
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,A k=3.0,16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,A k=2.5,16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,A k=3.5,16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,B pen=2.0x,16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,B pen=1.0x,16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,B pen=4.0x,16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,C states,,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,"Agreed (>=2 of 3, main)",16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,"POST-HOC agreed, 12-mo window",16.0,False
+L045,Abbigere Lake,rejuvenation completed,2023,year,12,about 2023,"POST-HOC B dates, A or C within 12 mo",16.0,False
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',A k=3.0,0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',A k=2.5,0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',A k=3.5,0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',B pen=2.0x,0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',B pen=1.0x,0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',B pen=4.0x,0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',C states,,False
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',"Agreed (>=2 of 3, main)",0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',"POST-HOC agreed, 12-mo window",0.0,True
+L014,Nagawara Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: drained 'in the past two weeks',"POST-HOC B dates, A or C within 12 mo",0.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),A k=3.0,2.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),A k=2.5,2.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),A k=3.5,2.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),B pen=2.0x,1.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),B pen=1.0x,2.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),B pen=4.0x,1.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),C states,,False
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),"Agreed (>=2 of 3, main)",2.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),"POST-HOC agreed, 12-mo window",2.0,True
+L007,Hebbal Lake,drained for desilting,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026),"POST-HOC B dates, A or C within 12 mo",1.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,A k=3.0,0.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,A k=2.5,0.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,A k=3.5,0.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,B pen=2.0x,-3.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,B pen=1.0x,-3.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,B pen=4.0x,-3.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,C states,,False
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,"Agreed (>=2 of 3, main)",0.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,"POST-HOC agreed, 12-mo window",0.0,True
+L010,Ulsoor Lake,Halasuru: drained for rejuvenation,2026-02,month,3,year confirmed by the user (GBA drainage reports late Feb - 1 Mar 2026); DH: Halasuru drained 'in the past two weeks' -> month precision,"POST-HOC B dates, A or C within 12 mo",-3.0,True

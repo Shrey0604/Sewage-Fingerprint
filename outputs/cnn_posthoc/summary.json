@@ -1,0 +1,15 @@
+{
+  "label": "POST-HOC (after step 11)",
+  "run_utc": "2026-12-03T16:29:48+00:00",
+  "decision_thresholds": {
+    "lake_ari_rule_min": 0.5,
+    "year_ari_water_year_max": 0.1,
+    "stability_min": 0.6
+  },
+  "versions_recovering_lake_types": [
+    "A"
+  ],
+  "web_updated": true,
+  "main_declared_result": "step 11 (outputs/cnn)",
+  "web_version": "A"
+}

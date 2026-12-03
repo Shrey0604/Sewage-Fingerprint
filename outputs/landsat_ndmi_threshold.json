@@ -1,0 +1,58 @@
+{
+  "ndmi_threshold": 0.3400000000000012,
+  "rule": "water = MNDWI > 0.0; green = NDVI > 0.3; for green non-water pixels wet_green = NDMI > t, dry_green = NDMI <= t; bare = neither water nor green",
+  "method": "minimise P(dry green >= t) + P(wet green < t) over bin edges; lakes weighted equally",
+  "wet_green_class": {
+    "lakes": [
+      "Bellandur",
+      "Varthur"
+    ],
+    "months": [
+      "2017-01",
+      "2017-02",
+      "2017-03",
+      "2017-04",
+      "2018-01",
+      "2018-02",
+      "2018-03",
+      "2018-04"
+    ],
+    "region": "lake polygon inset 50 m",
+    "assumption": "green lake surface before the 2019 drainage = floating weeds on water (Landsat check and thumbnails; not field-verified)"
+  },
+  "dry_green_class": {
+    "months": [
+      "2017-04",
+      "2018-04"
+    ],
+    "region": "ring 100-300 m outside both shorelines, minus all lakes >= 3 ha"
+  },
+  "wet_green_omission_frac": 0.06219338362119372,
+  "wet_green_omission_by_lake": {
+    "Bellandur": 0.08704117689478619,
+    "Varthur": 0.037345590347601265
+  },
+  "dry_green_commission_frac": 0.06755162241887902,
+  "all_land_ring_pixels_called_wet_green": 0.05018888197656016,
+  "pixels": {
+    "Bellandur green, Jan-Apr 2017-18": 13867,
+    "Varthur green, Jan-Apr 2017-18": 6962,
+    "Land ring green, Apr 2017-18": 6780
+  },
+  "histogram_bins": [
+    -1.0,
+    1.0,
+    0.02
+  ],
+  "landsat": {
+    "collections": [
+      "LANDSAT/LC08/C02/T1_L2",
+      "LANDSAT/LC09/C02/T1_L2"
+    ],
+    "cloud_mask": "QA_PIXEL bits [0, 1, 2, 3, 4, 5] and QA_RADSAT",
+    "composite": "monthly per-pixel median",
+    "scale_m": 30,
+    "crs": "EPSG:32643"
+  },
+  "run_utc": "2026-12-03T12:02:12+00:00"
+}

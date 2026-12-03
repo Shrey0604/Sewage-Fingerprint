@@ -1,0 +1,152 @@
+{
+  "overall": {
+    "n": 4769,
+    "pearson_r": 0.7630980762887127,
+    "spearman_r": 0.7899364539548368,
+    "mean_diff_s1_minus_jrc": 0.14601577269219326,
+    "mae": 0.16445211793035466,
+    "rmse": 0.2704354328339385
+  },
+  "excluding_intervention_months": {
+    "n": 4721,
+    "pearson_r": 0.7618517025124141,
+    "spearman_r": 0.7893229497367179,
+    "mean_diff_s1_minus_jrc": 0.14720690546168558,
+    "mae": 0.16575357637014448,
+    "rmse": 0.27174004486251196
+  },
+  "reference_lakes": {
+    "Bellandur": {
+      "n": 46,
+      "pearson_r": 0.8869295412044239,
+      "spearman_r": 0.8770751438560359,
+      "mean_diff_s1_minus_jrc": 0.02408945021250817,
+      "mae": 0.04939735815901332,
+      "rmse": 0.07053754869018244
+    },
+    "Jakkur": {
+      "n": 39,
+      "pearson_r": -0.17069321769980514,
+      "spearman_r": 0.03629916994481238,
+      "mean_diff_s1_minus_jrc": 0.47451742590270957,
+      "mae": 0.47451742590270957,
+      "rmse": 0.5907642721466458
+    },
+    "Varthur": {
+      "n": 46,
+      "pearson_r": 0.8339357449620632,
+      "spearman_r": 0.8607584827696032,
+      "mean_diff_s1_minus_jrc": 0.026795228532998535,
+      "mae": 0.066276558672823,
+      "rmse": 0.09531355857239095
+    }
+  },
+  "pairs_by_calendar_month": {
+    "01": 564,
+    "02": 585,
+    "03": 584,
+    "04": 585,
+    "05": 564,
+    "06": 229,
+    "07": 105,
+    "08": 60,
+    "09": 368,
+    "10": 250,
+    "11": 419,
+    "12": 456
+  },
+  "lakes_with_pairs": 117,
+  "lakes_eligible_for_ranking": 117,
+  "top_disagreeing_lakes": [
+    {
+      "lake_id": "L012",
+      "name": "Rachenahalli Lake",
+      "n": 38,
+      "mae": 0.525,
+      "mean_diff_s1_minus_jrc": 0.525,
+      "s1_mean": 0.958,
+      "jrc_mean": 0.433
+    },
+    {
+      "lake_id": "L091",
+      "name": "Parappana Agrahara Lake",
+      "n": 38,
+      "mae": 0.509,
+      "mean_diff_s1_minus_jrc": 0.509,
+      "s1_mean": 0.734,
+      "jrc_mean": 0.225
+    },
+    {
+      "lake_id": "L089",
+      "name": "Mathikere Lake",
+      "n": 39,
+      "mae": 0.495,
+      "mean_diff_s1_minus_jrc": 0.495,
+      "s1_mean": 0.669,
+      "jrc_mean": 0.173
+    },
+    {
+      "lake_id": "L006",
+      "name": "Jakkur Lake",
+      "n": 39,
+      "mae": 0.475,
+      "mean_diff_s1_minus_jrc": 0.475,
+      "s1_mean": 0.95,
+      "jrc_mean": 0.475
+    },
+    {
+      "lake_id": "L005",
+      "name": "Kalkere Lake",
+      "n": 40,
+      "mae": 0.473,
+      "mean_diff_s1_minus_jrc": 0.473,
+      "s1_mean": 0.895,
+      "jrc_mean": 0.423
+    },
+    {
+      "lake_id": "L076",
+      "name": "Doddakalasandra Lake",
+      "n": 35,
+      "mae": 0.473,
+      "mean_diff_s1_minus_jrc": 0.472,
+      "s1_mean": 0.558,
+      "jrc_mean": 0.086
+    },
+    {
+      "lake_id": "L061",
+      "name": "Kempambudhi Kere",
+      "n": 38,
+      "mae": 0.469,
+      "mean_diff_s1_minus_jrc": 0.469,
+      "s1_mean": 0.72,
+      "jrc_mean": 0.251
+    },
+    {
+      "lake_id": "L084",
+      "name": "Sheelavathana Kere",
+      "n": 41,
+      "mae": 0.456,
+      "mean_diff_s1_minus_jrc": 0.456,
+      "s1_mean": 0.842,
+      "jrc_mean": 0.385
+    },
+    {
+      "lake_id": "L051",
+      "name": "Haralur Lake",
+      "n": 38,
+      "mae": 0.449,
+      "mean_diff_s1_minus_jrc": 0.449,
+      "s1_mean": 0.89,
+      "jrc_mean": 0.441
+    },
+    {
+      "lake_id": "L047",
+      "name": "Dore Kere",
+      "n": 35,
+      "mae": 0.446,
+      "mean_diff_s1_minus_jrc": 0.446,
+      "s1_mean": 0.82,
+      "jrc_mean": 0.374
+    }
+  ]
+}

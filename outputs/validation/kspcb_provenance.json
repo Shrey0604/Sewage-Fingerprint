@@ -1,0 +1,55 @@
+{
+  "run_utc": "2026-12-03T14:36:14+00:00",
+  "months_covered": [
+    "2023-07",
+    "2026-10"
+  ],
+  "n_months": 39,
+  "missing_months": [
+    "2023-11"
+  ],
+  "n_rows": 4704,
+  "n_stations": 156,
+  "n_stations_with_coords": 140,
+  "station_flags": {
+    "flag_outside_bengaluru_box": 10,
+    "flag_coords_differ_gt200m": 0,
+    "flag_latlon_swapped": 0,
+    "flag_no_coords": 16,
+    "flag_first_seen_aug2026_or_later": 1
+  },
+  "row_links": {
+    "stn_code": 4091,
+    "coords": 522,
+    "exact normalised name": 86,
+    "none (own station)": 3,
+    "none (name matches 2 codes)": 2
+  },
+  "match_confidence_stations": {
+    "high": 68,
+    "none": 49,
+    "low": 25,
+    "medium": 14
+  },
+  "lakes_by_best_confidence": {
+    "high": 67,
+    "medium": 14,
+    "low": 7
+  },
+  "lakes_in_summary": 81,
+  "map_points_outside_frame": 10,
+  "bengaluru_box_deg": [
+    77.4492,
+    12.8134,
+    77.7774,
+    13.1716
+  ],
+  "rules": {
+    "link_radius_m": 100,
+    "near_m": 150,
+    "coord_spread_flag_m": 200,
+    "summary_uses": "high + medium matches only; excluded lakes removed",
+    "censored_median": "BDL ranked lowest; if the median falls on a censored value it is reported as <limit"
+  },
+  "use_rule": "KSPCB used only for validation (CLAUDE.md rule 8); no comparison with satellite results here"
+}

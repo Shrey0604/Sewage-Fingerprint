@@ -1,0 +1,19 @@
+label,subset,predictor,group_a,group_b,U,p,p_holm
+exploratory (proposal RQ5),all lakes,built_share_total,persistent open water,weed-covered water,230.0,0.8936989747509092,0.9145645854980451
+exploratory (proposal RQ5),all lakes,built_share_total,persistent open water,low water / dry vegetated bed,1608.0,0.2694327963843459,0.8082983891530378
+exploratory (proposal RQ5),all lakes,built_share_total,weed-covered water,low water / dry vegetated bed,174.0,0.45728229274902255,0.9145645854980451
+exploratory (proposal RQ5),all lakes,built_share_inc,persistent open water,weed-covered water,235.0,0.9644766890219837,1.0
+exploratory (proposal RQ5),all lakes,built_share_inc,persistent open water,low water / dry vegetated bed,1578.0,0.35767969710947134,1.0
+exploratory (proposal RQ5),all lakes,built_share_inc,weed-covered water,low water / dry vegetated bed,172.0,0.4921935105819537,1.0
+exploratory (proposal RQ5),all lakes,nearest_stp_km,persistent open water,weed-covered water,331.0,0.0924950287300445,0.184990057460089
+exploratory (proposal RQ5),all lakes,nearest_stp_km,persistent open water,low water / dry vegetated bed,1182.0,0.13093291758866565,0.184990057460089
+exploratory (proposal RQ5),all lakes,nearest_stp_km,weed-covered water,low water / dry vegetated bed,59.0,0.010081212020630732,0.030243636061892197
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_total,persistent open water,weed-covered water,226.0,0.8850664312907346,0.8850664312907346
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_total,persistent open water,low water / dry vegetated bed,1506.0,0.2865877054897503,0.859763116469251
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_total,weed-covered water,low water / dry vegetated bed,167.0,0.4367715579493503,0.8735431158987006
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_inc,persistent open water,weed-covered water,231.0,0.956776608732541,1.0
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_inc,persistent open water,low water / dry vegetated bed,1473.0,0.3935741319405328,1.0
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_inc,weed-covered water,low water / dry vegetated bed,164.0,0.4908460839834651,1.0
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,nearest_stp_km,persistent open water,weed-covered water,328.0,0.08599938791019408,0.17199877582038817
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,nearest_stp_km,persistent open water,low water / dry vegetated bed,1077.0,0.09098779398532,0.17199877582038817
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,nearest_stp_km,weed-covered water,low water / dry vegetated bed,53.0,0.007540796570932425,0.022622389712797276

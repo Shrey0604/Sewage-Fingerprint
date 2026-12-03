@@ -1,0 +1,118 @@
+{
+  "script": "scripts/02b_thumbnails.py",
+  "run_utc": "2026-12-03T11:10:09+00:00",
+  "earthengine_api_version": "1.7.55",
+  "collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "scene_choice": "highest mean GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED cs_cdf over the box, scale 20 m, EPSG:32643",
+  "cloud_mask": "none (single real scene shown)",
+  "box": "lake shoreline bounds buffered 200 m in EPSG:32643",
+  "visualisation": {
+    "bands": [
+      "B4",
+      "B3",
+      "B2"
+    ],
+    "min": 0,
+    "max": 2500,
+    "gamma": 1.2
+  },
+  "dimensions_px": 600,
+  "thumbnails": [
+    {
+      "lake": "Bellandur",
+      "month": "2023-01",
+      "scene_date": "2023-01-28",
+      "scene_id": "20230128T051049_20230128T052242_T43PGQ",
+      "mean_cs_cdf": 0.903030994615428,
+      "file": "outputs\\thumbnails\\Bellandur_2023-01_2023-01-28.png"
+    },
+    {
+      "lake": "Bellandur",
+      "month": "2023-04",
+      "scene_date": "2023-04-13",
+      "scene_id": "20230413T050651_20230413T052406_T43PGQ",
+      "mean_cs_cdf": 0.8936755005450511,
+      "file": "outputs\\thumbnails\\Bellandur_2023-04_2023-04-13.png"
+    },
+    {
+      "lake": "Bellandur",
+      "month": "2023-07",
+      "scene_date": "2023-07-12",
+      "scene_id": "20230712T050701_20230712T052411_T43PGQ",
+      "mean_cs_cdf": 0.5103310125472325,
+      "file": "outputs\\thumbnails\\Bellandur_2023-07_2023-07-12.png"
+    },
+    {
+      "lake": "Bellandur",
+      "month": "2023-10",
+      "scene_date": "2023-10-25",
+      "scene_id": "20231025T050859_20231025T051705_T43PGQ",
+      "mean_cs_cdf": 0.8921896554581004,
+      "file": "outputs\\thumbnails\\Bellandur_2023-10_2023-10-25.png"
+    },
+    {
+      "lake": "Varthur",
+      "month": "2023-01",
+      "scene_date": "2023-01-28",
+      "scene_id": "20230128T051049_20230128T052242_T43PGQ",
+      "mean_cs_cdf": 0.9002623361812844,
+      "file": "outputs\\thumbnails\\Varthur_2023-01_2023-01-28.png"
+    },
+    {
+      "lake": "Varthur",
+      "month": "2023-04",
+      "scene_date": "2023-04-13",
+      "scene_id": "20230413T050651_20230413T052406_T43PGQ",
+      "mean_cs_cdf": 0.8913265250112202,
+      "file": "outputs\\thumbnails\\Varthur_2023-04_2023-04-13.png"
+    },
+    {
+      "lake": "Varthur",
+      "month": "2023-07",
+      "scene_date": "2023-07-12",
+      "scene_id": "20230712T050701_20230712T052411_T43PGQ",
+      "mean_cs_cdf": 0.6759800702881348,
+      "file": "outputs\\thumbnails\\Varthur_2023-07_2023-07-12.png"
+    },
+    {
+      "lake": "Varthur",
+      "month": "2023-10",
+      "scene_date": "2023-10-25",
+      "scene_id": "20231025T050859_20231025T051705_T43PGQ",
+      "mean_cs_cdf": 0.8870929868240303,
+      "file": "outputs\\thumbnails\\Varthur_2023-10_2023-10-25.png"
+    },
+    {
+      "lake": "Jakkur",
+      "month": "2023-01",
+      "scene_date": "2023-01-18",
+      "scene_id": "20230118T051139_20230118T052404_T43PGQ",
+      "mean_cs_cdf": 0.9004479866199708,
+      "file": "outputs\\thumbnails\\Jakkur_2023-01_2023-01-18.png"
+    },
+    {
+      "lake": "Jakkur",
+      "month": "2023-04",
+      "scene_date": "2023-04-13",
+      "scene_id": "20230413T050651_20230413T052406_T43PGQ",
+      "mean_cs_cdf": 0.8899580806393297,
+      "file": "outputs\\thumbnails\\Jakkur_2023-04_2023-04-13.png"
+    },
+    {
+      "lake": "Jakkur",
+      "month": "2023-07",
+      "scene_date": "2023-07-17",
+      "scene_id": "20230717T050659_20230717T051801_T43PGQ",
+      "mean_cs_cdf": 0.4926942631294665,
+      "file": "outputs\\thumbnails\\Jakkur_2023-07_2023-07-17.png"
+    },
+    {
+      "lake": "Jakkur",
+      "month": "2023-10",
+      "scene_date": "2023-10-25",
+      "scene_id": "20231025T050859_20231025T051705_T43PGQ",
+      "mean_cs_cdf": 0.8893842289376872,
+      "file": "outputs\\thumbnails\\Jakkur_2023-10_2023-10-25.png"
+    }
+  ]
+}

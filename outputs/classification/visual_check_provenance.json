@@ -1,0 +1,309 @@
+{
+  "script": "scripts/04a_class_thumbnails.py",
+  "run_utc": "2026-12-03T12:39:05+00:00",
+  "collection": "COPERNICUS/S2_SR_HARMONIZED",
+  "scene_choice": "highest mean cs_cdf over the box, no cloud mask",
+  "sample": {
+    "seasonal": 12,
+    "persistent clear water": 4,
+    "persistent weedy": 4
+  },
+  "seed": 42,
+  "months": [
+    "2024-10",
+    "2025-03"
+  ],
+  "box_buffer_m": 200,
+  "visualisation": {
+    "bands": [
+      "B4",
+      "B3",
+      "B2"
+    ],
+    "min": 0,
+    "max": 2500,
+    "gamma": 1.2
+  },
+  "thumbnails": [
+    {
+      "lake_id": "L016",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.633557875488615,
+      "file": "outputs\\classification\\thumbnails\\L016_2024-10.png"
+    },
+    {
+      "lake_id": "L016",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.894817544947122,
+      "file": "outputs\\classification\\thumbnails\\L016_2025-03.png"
+    },
+    {
+      "lake_id": "L017",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.6900986482659698,
+      "file": "outputs\\classification\\thumbnails\\L017_2024-10.png"
+    },
+    {
+      "lake_id": "L017",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8932610663188145,
+      "file": "outputs\\classification\\thumbnails\\L017_2025-03.png"
+    },
+    {
+      "lake_id": "L024",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8394427689684478,
+      "file": "outputs\\classification\\thumbnails\\L024_2024-10.png"
+    },
+    {
+      "lake_id": "L024",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8985552327366023,
+      "file": "outputs\\classification\\thumbnails\\L024_2025-03.png"
+    },
+    {
+      "lake_id": "L040",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.6093445326649254,
+      "file": "outputs\\classification\\thumbnails\\L040_2024-10.png"
+    },
+    {
+      "lake_id": "L040",
+      "month": "2025-03",
+      "scene_date": "2025-03-15",
+      "mean_cs_cdf": 0.8962858675487695,
+      "file": "outputs\\classification\\thumbnails\\L040_2025-03.png"
+    },
+    {
+      "lake_id": "L043",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.807020229467988,
+      "file": "outputs\\classification\\thumbnails\\L043_2024-10.png"
+    },
+    {
+      "lake_id": "L043",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8955974007006753,
+      "file": "outputs\\classification\\thumbnails\\L043_2025-03.png"
+    },
+    {
+      "lake_id": "L059",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8803800216148208,
+      "file": "outputs\\classification\\thumbnails\\L059_2024-10.png"
+    },
+    {
+      "lake_id": "L059",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8966475698158777,
+      "file": "outputs\\classification\\thumbnails\\L059_2025-03.png"
+    },
+    {
+      "lake_id": "L070",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.6027562454842265,
+      "file": "outputs\\classification\\thumbnails\\L070_2024-10.png"
+    },
+    {
+      "lake_id": "L070",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8982123090493147,
+      "file": "outputs\\classification\\thumbnails\\L070_2025-03.png"
+    },
+    {
+      "lake_id": "L075",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.6758160058754833,
+      "file": "outputs\\classification\\thumbnails\\L075_2024-10.png"
+    },
+    {
+      "lake_id": "L075",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8985046177831558,
+      "file": "outputs\\classification\\thumbnails\\L075_2025-03.png"
+    },
+    {
+      "lake_id": "L083",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.820494195473125,
+      "file": "outputs\\classification\\thumbnails\\L083_2024-10.png"
+    },
+    {
+      "lake_id": "L083",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.897256872301733,
+      "file": "outputs\\classification\\thumbnails\\L083_2025-03.png"
+    },
+    {
+      "lake_id": "L114",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8251294447132224,
+      "file": "outputs\\classification\\thumbnails\\L114_2024-10.png"
+    },
+    {
+      "lake_id": "L114",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8979815702980662,
+      "file": "outputs\\classification\\thumbnails\\L114_2025-03.png"
+    },
+    {
+      "lake_id": "L116",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.5171790699866772,
+      "file": "outputs\\classification\\thumbnails\\L116_2024-10.png"
+    },
+    {
+      "lake_id": "L116",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8999020620878339,
+      "file": "outputs\\classification\\thumbnails\\L116_2025-03.png"
+    },
+    {
+      "lake_id": "L118",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8204380615416083,
+      "file": "outputs\\classification\\thumbnails\\L118_2024-10.png"
+    },
+    {
+      "lake_id": "L118",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8964938479329091,
+      "file": "outputs\\classification\\thumbnails\\L118_2025-03.png"
+    },
+    {
+      "lake_id": "L053",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8849387582175592,
+      "file": "outputs\\classification\\thumbnails\\L053_2024-10.png"
+    },
+    {
+      "lake_id": "L053",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8953424446253538,
+      "file": "outputs\\classification\\thumbnails\\L053_2025-03.png"
+    },
+    {
+      "lake_id": "L078",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.7613798264343619,
+      "file": "outputs\\classification\\thumbnails\\L078_2024-10.png"
+    },
+    {
+      "lake_id": "L078",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8942764222023233,
+      "file": "outputs\\classification\\thumbnails\\L078_2025-03.png"
+    },
+    {
+      "lake_id": "L091",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8808514262011539,
+      "file": "outputs\\classification\\thumbnails\\L091_2024-10.png"
+    },
+    {
+      "lake_id": "L091",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.897428329779004,
+      "file": "outputs\\classification\\thumbnails\\L091_2025-03.png"
+    },
+    {
+      "lake_id": "L107",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.6484215139246637,
+      "file": "outputs\\classification\\thumbnails\\L107_2024-10.png"
+    },
+    {
+      "lake_id": "L107",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8928185391840044,
+      "file": "outputs\\classification\\thumbnails\\L107_2025-03.png"
+    },
+    {
+      "lake_id": "L001",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8497365985556187,
+      "file": "outputs\\classification\\thumbnails\\L001_2024-10.png"
+    },
+    {
+      "lake_id": "L001",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8984875750341109,
+      "file": "outputs\\classification\\thumbnails\\L001_2025-03.png"
+    },
+    {
+      "lake_id": "L002",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8303312701846156,
+      "file": "outputs\\classification\\thumbnails\\L002_2024-10.png"
+    },
+    {
+      "lake_id": "L002",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8937240761930821,
+      "file": "outputs\\classification\\thumbnails\\L002_2025-03.png"
+    },
+    {
+      "lake_id": "L044",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.8310331310717408,
+      "file": "outputs\\classification\\thumbnails\\L044_2024-10.png"
+    },
+    {
+      "lake_id": "L044",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8965987606950947,
+      "file": "outputs\\classification\\thumbnails\\L044_2025-03.png"
+    },
+    {
+      "lake_id": "L049",
+      "month": "2024-10",
+      "scene_date": "2024-10-29",
+      "mean_cs_cdf": 0.6331848611802725,
+      "file": "outputs\\classification\\thumbnails\\L049_2024-10.png"
+    },
+    {
+      "lake_id": "L049",
+      "month": "2025-03",
+      "scene_date": "2025-03-13",
+      "mean_cs_cdf": 0.8980545669900294,
+      "file": "outputs\\classification\\thumbnails\\L049_2025-03.png"
+    }
+  ]
+}

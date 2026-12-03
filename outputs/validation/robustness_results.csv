@@ -1,0 +1,6 @@
+analysis,parameter,statistic,observed,p_one_sided,blocks_with_both_groups,n_persistent,n_low_water,U,cliffs_delta,cliffs_delta_ci_lo,cliffs_delta_ci_hi,median_persistent,median_low_water,n_censored_units,status
+"ADDITIONAL spatial-block permutation (10 k-means blocks, within-block)",ammonical_n_mg_l,Cliff's delta,-0.2429193899782135,0.9068,9.0,,,,,,,,,,
+"ADDITIONAL spatial-block permutation (10 k-means blocks, within-block)",fecal_coliform_mpn_100ml,Cliff's delta,-0.2815904139433551,0.976,9.0,,,,,,,,,,
+ADDITIONAL H1 without reference lakes,ammonical_n_mg_l,,,0.9673771803682837,,66.0,27.0,674.0,-0.24354657687991021,-0.5028058361391695,0.023007856341189674,0.6174999999999999,0.86,0.0,
+ADDITIONAL H1 without reference lakes,fecal_coliform_mpn_100ml,,,0.9848953772384286,,66.0,27.0,635.5,-0.2867564534231201,-0.5460578002244669,-0.018476430976431205,480.0,1300.0,0.0,
+ADDITIONAL Moran's I on H2 residuals,-,,,,,,,,,,,,,,not run: H2 not testable

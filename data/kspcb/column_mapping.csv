@@ -1,0 +1,2376 @@
+page,col,raw_header,canonical,method,file
+1,0,STN Code,stn_code,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,1,Name Of Monitoring Location,station_name,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,2,Use Based Class,use_class,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,3,Temperature,temperature_c,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,5,pH,ph,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,6,Conductivity (&micro;mho /cm),conductivity_umho_cm,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,8,NitrateN (mg/L),nitrate_n_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,9,NitriteN (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,10,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,11,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,12,Fecal Streptococci (MPN/ 100ml),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,15,Turbidity (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,16,Phenolpht halein Alkalinity (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,18,Chlorides (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,19,COD (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,21,Ammoni cal-N (mg/L),ammonical_n_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,22,Total Hardness (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,24,Calcium as Ca,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,26,Magnesi um as mg,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,27,Sulphate (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,28,Sodium (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,30,Total Suspende d Solids (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,31,Phosphate (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,32,Boron (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,33,Potassium (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,34,Fluoride (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,35,Sodium Percenta ge,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,36,SAR,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,38,Cadmium (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,39,Copper (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,40,Lead (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,41,Chromium Total (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,42,Nickel (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,43,Zinc (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,44,Iron (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,45,Manganese (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,0,STN Code,stn_code,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,1,Name Of Monitoring Location,station_name,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,2,Use Based Class,use_class,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,3,Temperature,temperature_c,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,4,Dissolved O2 (mg/L),do_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,5,pH,ph,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,6,Conductivity (&micro;mho /cm),conductivity_umho_cm,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,7,BOD (mg/L),bod_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,8,NitrateN (mg/L),nitrate_n_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,9,NitriteN (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,10,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,11,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,12,Fecal Streptococci (MPN/ 100ml),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,13,Carbonate (CO3-) (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,14,Bicarbonate (HCO3-) (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,15,Turbidity (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,16,Phenolpht halein Alkalinity (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,17,Total Alkalinity (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,18,Chlorides (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,19,COD (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,21,Ammoni cal-N (mg/L),ammonical_n_mg_l,regex,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,22,Total Hardness (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,23,Ca as CaCo3 (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,24,Calcium as Ca,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,25,Mg as CaCo3 (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,26,Magnesi um as mg,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,27,Sulphate (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,28,Sodium (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,29,Total Dissolved Solids (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,30,Total Suspende d Solids (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,31,Phosphate (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,32,Boron (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,33,Potassium (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,34,Fluoride (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,35,Sodium Percenta ge,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,36,SAR,,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,37,Ortho Phosphate (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,38,Cadmium (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,39,Copper (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,40,Lead (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,41,Chromium Total (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,42,Nickel (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,43,Zinc (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,44,Iron (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+2,45,Manganese (mg/L),,unmapped,02cb6a87-ac5e-4bd7-bba8-bf3398e991bb.pdf
+1,0,STN Code,stn_code,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,1,Name Of Monitoring Location,station_name,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,2,Use Based Class,use_class,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,3,Temperature,temperature_c,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,5,pH,ph,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,6,Conductivity (&micro; mho/cm),conductivity_umho_cm,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,8,NitrateN (mg/L),nitrate_n_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,9,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,10,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,11,Fecal Streptococci (MPN/100ml),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,12,Carbonate (CO3-) (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,13,Bicarbonate (HCO3-) (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,14,Turbidity (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,15,Phenolphthalein Alkalinity (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,16,Total Alkalinity (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,17,Chlorides (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,18,COD (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,19,Total Kjeldahl Nitrogen (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,20,Ammonical-N (mg/L),ammonical_n_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,21,T o t a l Ha r d n e ss (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,22,Ca as CaCo3 (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,23,Mg as CaCo3 (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,24,Sulphate (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,25,Sodium (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,26,Total Dissolved Solids (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,27,Total Suspended Solids (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,28,Phosphate (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,29,Boron (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,30,Potassium (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,31,Fluoride (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,32,Sodium Percentage,,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,33,SAR,,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,34,Ortho Phosphate (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,0,STN Code,stn_code,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,1,Name Of Monitoring Location,station_name,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,2,Use Based Class,use_class,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,3,Temperature,temperature_c,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,4,Dissolved O2 (mg/L),do_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,5,pH,ph,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,6,Conductivity (&micro; mho/cm),conductivity_umho_cm,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,7,BOD (mg/L),bod_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,8,NitrateN (mg/L),nitrate_n_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,9,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,10,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,11,Fecal Streptococci (MPN/100ml),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,12,Carbonate (CO3-) (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,13,Bicarbonate (HCO3-) (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,14,Turbidity (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,15,Phenolphthalein Alkalinity (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,16,Total Alkalinity (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,17,Chlorides (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,18,COD (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,19,Total Kjeldahl Nitrogen (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,20,Ammonical-N (mg/L),ammonical_n_mg_l,regex,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,21,T o t a l Ha r d n e ss (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,22,Ca as CaCo3 (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,23,Mg as CaCo3 (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,24,Sulphate (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,25,Sodium (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,26,Total Dissolved Solids (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,27,Total Suspended Solids (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,28,Phosphate (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,29,Boron (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,30,Potassium (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,31,Fluoride (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,32,Sodium Percentage,,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,33,SAR,,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+2,34,Ortho Phosphate (mg/L),,unmapped,04037d30-7119-462e-89fb-fae189e1e8fe.pdf
+1,0,CSTodNe,stn_code,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,1,SMamopnltihng,sampling_month,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,2,MonitNoraimnge LOofc ation,station_name,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,3,UseC lBaasssed,use_class,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,4,Traetmupree,temperature_c,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,5,OD2is s(molgv/eLd),do_mg_l,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,6,pH,ph,regex,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,7,(&Cmoicnrdou;cmtihvoit/ycm ),conductivity_umho_cm,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,8,(mBOg/DL),bod_mg_l,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,9,N(imtrga/tLe)N,nitrate_n_mg_l,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,10,F(MecaPlN C/1o0li0fomrlm),fecal_coliform_mpn_100ml,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,11,T (oMtaPl NC/o1l0if0omrml),total_coliform_mpn_100ml,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,12,Fe(cMal PSNtr/e1p0t0omcol)cci,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,13,(CCOa3r-b)o (nmagte/L ),,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,14,(HBCicOa3r-b)o (nmagte/L ),,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,15,T(umrbgi/dLi)ty,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,16,PheAn (lokm lap glh /iLnthi)tayl ein,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,17,Tota(lm Aglk/La)linity,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,18,C h(mlogri/dLe)s,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,19,(mCOg/DL),,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,20,NTiotrtoagl eKnj e(lmdagh/Ll),,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,21,Am m(mongi/cLa)l-N,ammonical_n_mg_l,anagram,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,22,Tota(lm Hga/Lrd)ness,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,23,Ca a(ms gC/aLC)o3,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,24,Mg (amsg C/La)Co3,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,25,S(umlpgh/Lat)e,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,26,S(modgi/uLm),,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,27,TSootalild Ds i(smsogl/vLe)d,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,28,ToStoalli dSsu (smpegn/Lde)d,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,29,Ph (omspgh/La)te,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,30,(Bmogr/oLn),,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,31,Po (tmasgs/Liu)m,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,32,F(lmuogr/Lid)e,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,33,PeSrocedniutmag e,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,34,SAR,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,35,Ortho(m Pgh/oLs)phate,,unmapped,1d5fbdde-d593-4589-aca2-531b3a39f9b1.pdf
+1,0,STN Code,stn_code,regex,2026-01_Lakes.pdf
+1,1,Sampling Month,sampling_month,regex,2026-01_Lakes.pdf
+1,2,Name Of Monitoring Location,station_name,regex,2026-01_Lakes.pdf
+1,3,Latitude,latitude,regex,2026-01_Lakes.pdf
+1,4,Longitude,longitude,regex,2026-01_Lakes.pdf
+1,5,Use Based Class,use_class,regex,2026-01_Lakes.pdf
+1,6,Temperature,temperature_c,regex,2026-01_Lakes.pdf
+1,7,Dissolved O2 (mg/L),do_mg_l,regex,2026-01_Lakes.pdf
+1,8,pH,ph,regex,2026-01_Lakes.pdf
+1,9,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,2026-01_Lakes.pdf
+1,10,BOD (mg/L),bod_mg_l,regex,2026-01_Lakes.pdf
+1,11,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-01_Lakes.pdf
+1,12,NitriteN (mg/L),,unmapped,2026-01_Lakes.pdf
+1,13,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,2026-01_Lakes.pdf
+1,14,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,2026-01_Lakes.pdf
+1,15,F e c a l Stre p t o c o cci (MPN/100ml),,unmapped,2026-01_Lakes.pdf
+1,16,Carbonate (CO3-) (mg/L),,unmapped,2026-01_Lakes.pdf
+1,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-01_Lakes.pdf
+1,18,Turbidity (mg/L),,unmapped,2026-01_Lakes.pdf
+1,19,Phenolphthale in Alkalinity (mg/L),,unmapped,2026-01_Lakes.pdf
+1,20,Total Alkalinity (mg/L),,unmapped,2026-01_Lakes.pdf
+1,21,Chlorides (mg/L),,unmapped,2026-01_Lakes.pdf
+1,22,COD (mg/L),,unmapped,2026-01_Lakes.pdf
+1,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-01_Lakes.pdf
+1,24,Ammonical- N (mg/L),ammonical_n_mg_l,regex,2026-01_Lakes.pdf
+1,25,Total Hardness (mg/L),,unmapped,2026-01_Lakes.pdf
+1,26,Ca as CaCo3 (mg/L),,unmapped,2026-01_Lakes.pdf
+1,27,Ca (mg/L),,unmapped,2026-01_Lakes.pdf
+1,28,Mg as CaCo3 (mg/L),,unmapped,2026-01_Lakes.pdf
+1,29,Mg (mg/L),,unmapped,2026-01_Lakes.pdf
+1,30,Sulphate (mg/L),,unmapped,2026-01_Lakes.pdf
+1,31,Sodium (mg/L),,unmapped,2026-01_Lakes.pdf
+1,32,Total Dissolved Solids (mg/L),,unmapped,2026-01_Lakes.pdf
+1,33,Total Suspended Solids (mg/L),,unmapped,2026-01_Lakes.pdf
+1,34,Phosphate (mg/L),,unmapped,2026-01_Lakes.pdf
+1,35,Boron (mg/L),,unmapped,2026-01_Lakes.pdf
+1,36,Potassium (mg/L),,unmapped,2026-01_Lakes.pdf
+1,37,Fluoride (mg/L),,unmapped,2026-01_Lakes.pdf
+1,38,Sodium Percentage,,unmapped,2026-01_Lakes.pdf
+1,39,SAR,,unmapped,2026-01_Lakes.pdf
+1,40,Ortho Phosphate (mg/L),,unmapped,2026-01_Lakes.pdf
+2,0,STN Code,stn_code,regex,2026-01_Lakes.pdf
+2,1,Sampling Month,sampling_month,regex,2026-01_Lakes.pdf
+2,2,Name Of Monitoring Location,station_name,regex,2026-01_Lakes.pdf
+2,3,Latitude,latitude,regex,2026-01_Lakes.pdf
+2,4,Longitude,longitude,regex,2026-01_Lakes.pdf
+2,5,Use Based Class,use_class,regex,2026-01_Lakes.pdf
+2,6,Temperature,temperature_c,regex,2026-01_Lakes.pdf
+2,7,Dissolved O2 (mg/L),do_mg_l,regex,2026-01_Lakes.pdf
+2,8,pH,ph,regex,2026-01_Lakes.pdf
+2,9,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,2026-01_Lakes.pdf
+2,10,BOD (mg/L),bod_mg_l,regex,2026-01_Lakes.pdf
+2,11,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-01_Lakes.pdf
+2,12,NitriteN (mg/L),,unmapped,2026-01_Lakes.pdf
+2,13,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,2026-01_Lakes.pdf
+2,14,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,2026-01_Lakes.pdf
+2,15,F e c a l Stre p t o c o cci (MPN/100ml),,unmapped,2026-01_Lakes.pdf
+2,16,Carbonate (CO3-) (mg/L),,unmapped,2026-01_Lakes.pdf
+2,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-01_Lakes.pdf
+2,18,Turbidity (mg/L),,unmapped,2026-01_Lakes.pdf
+2,19,Phenolphthale in Alkalinity (mg/L),,unmapped,2026-01_Lakes.pdf
+2,20,Total Alkalinity (mg/L),,unmapped,2026-01_Lakes.pdf
+2,21,Chlorides (mg/L),,unmapped,2026-01_Lakes.pdf
+2,22,COD (mg/L),,unmapped,2026-01_Lakes.pdf
+2,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-01_Lakes.pdf
+2,24,Ammonical- N (mg/L),ammonical_n_mg_l,regex,2026-01_Lakes.pdf
+2,25,Total Hardness (mg/L),,unmapped,2026-01_Lakes.pdf
+2,26,Ca as CaCo3 (mg/L),,unmapped,2026-01_Lakes.pdf
+2,27,Ca (mg/L),,unmapped,2026-01_Lakes.pdf
+2,28,Mg as CaCo3 (mg/L),,unmapped,2026-01_Lakes.pdf
+2,29,Mg (mg/L),,unmapped,2026-01_Lakes.pdf
+2,30,Sulphate (mg/L),,unmapped,2026-01_Lakes.pdf
+2,31,Sodium (mg/L),,unmapped,2026-01_Lakes.pdf
+2,32,Total Dissolved Solids (mg/L),,unmapped,2026-01_Lakes.pdf
+2,33,Total Suspended Solids (mg/L),,unmapped,2026-01_Lakes.pdf
+2,34,Phosphate (mg/L),,unmapped,2026-01_Lakes.pdf
+2,35,Boron (mg/L),,unmapped,2026-01_Lakes.pdf
+2,36,Potassium (mg/L),,unmapped,2026-01_Lakes.pdf
+2,37,Fluoride (mg/L),,unmapped,2026-01_Lakes.pdf
+2,38,Sodium Percentage,,unmapped,2026-01_Lakes.pdf
+2,39,SAR,,unmapped,2026-01_Lakes.pdf
+2,40,Ortho Phosphate (mg/L),,unmapped,2026-01_Lakes.pdf
+1,0,SL. No,sl_no,regex,2026-02_Lakes.pdf
+1,1,STN Code,stn_code,regex,2026-02_Lakes.pdf
+1,2,Sampling Month,sampling_month,regex,2026-02_Lakes.pdf
+1,3,Name Of Monitoring Location,station_name,regex,2026-02_Lakes.pdf
+1,4,Latitude,latitude,regex,2026-02_Lakes.pdf
+1,5,Longitude,longitude,regex,2026-02_Lakes.pdf
+1,6,Use Based Class,use_class,regex,2026-02_Lakes.pdf
+1,7,Temperature,temperature_c,regex,2026-02_Lakes.pdf
+1,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-02_Lakes.pdf
+1,9,pH,ph,regex,2026-02_Lakes.pdf
+1,10,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,2026-02_Lakes.pdf
+1,11,BOD (mg/L),bod_mg_l,regex,2026-02_Lakes.pdf
+1,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-02_Lakes.pdf
+1,13,NitriteN (mg/L),,unmapped,2026-02_Lakes.pdf
+1,14,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,2026-02_Lakes.pdf
+1,15,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,2026-02_Lakes.pdf
+1,16,Carbonate (CO3-) (mg/L),,unmapped,2026-02_Lakes.pdf
+1,17,Turbidity (mg/L),,unmapped,2026-02_Lakes.pdf
+1,18,Phenolphthalein Alkalinity (mg/L),,unmapped,2026-02_Lakes.pdf
+1,19,Total Alkalinity (mg/L),,unmapped,2026-02_Lakes.pdf
+1,20,Chlorides (mg/L),,unmapped,2026-02_Lakes.pdf
+1,21,COD (mg/L),,unmapped,2026-02_Lakes.pdf
+1,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-02_Lakes.pdf
+1,23,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-02_Lakes.pdf
+1,24,Total Hardness (mg/L),,unmapped,2026-02_Lakes.pdf
+1,25,Ca as CaCo3 (mg/L),,unmapped,2026-02_Lakes.pdf
+1,26,Ca (mg/L),,unmapped,2026-02_Lakes.pdf
+1,27,Mg as CaCo3 (mg/L),,unmapped,2026-02_Lakes.pdf
+1,28,Mg (mg/L),,unmapped,2026-02_Lakes.pdf
+1,29,Sulphate (mg/L),,unmapped,2026-02_Lakes.pdf
+1,30,Sodium (mg/L),,unmapped,2026-02_Lakes.pdf
+1,31,Total Dissolved Solids (mg/L),,unmapped,2026-02_Lakes.pdf
+1,32,Total Suspended Solids (mg/L),,unmapped,2026-02_Lakes.pdf
+1,33,Phosphate (mg/L),,unmapped,2026-02_Lakes.pdf
+1,34,Boron (mg/L),,unmapped,2026-02_Lakes.pdf
+1,35,Potassium (mg/L),,unmapped,2026-02_Lakes.pdf
+1,36,Fluoride (mg/L),,unmapped,2026-02_Lakes.pdf
+1,37,Sodium Percentage,,unmapped,2026-02_Lakes.pdf
+1,38,SAR,,unmapped,2026-02_Lakes.pdf
+1,39,Ortho Phosphate (mg/L),,unmapped,2026-02_Lakes.pdf
+1,0,Sl.No,sl_no,regex,2026-03_Lakes.pdf
+1,1,STN Code,stn_code,regex,2026-03_Lakes.pdf
+1,2,Sampling Month,sampling_month,regex,2026-03_Lakes.pdf
+1,3,Name Of Monitoring Location,station_name,regex,2026-03_Lakes.pdf
+1,4,Latitude,latitude,regex,2026-03_Lakes.pdf
+1,5,Longitude,longitude,regex,2026-03_Lakes.pdf
+1,6,Use Based Class,use_class,regex,2026-03_Lakes.pdf
+1,7,Temperature C0,temperature_c,regex,2026-03_Lakes.pdf
+1,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-03_Lakes.pdf
+1,9,pH,ph,regex,2026-03_Lakes.pdf
+1,10,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,2026-03_Lakes.pdf
+1,11,BOD (mg/L),bod_mg_l,regex,2026-03_Lakes.pdf
+1,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-03_Lakes.pdf
+1,13,NitriteN (mg/L),,unmapped,2026-03_Lakes.pdf
+1,14,Fecal Coliform (MPN/100 ml),fecal_coliform_mpn_100ml,regex,2026-03_Lakes.pdf
+1,15,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-03_Lakes.pdf
+1,16,Carbonate (CO3-) (mg/L),,unmapped,2026-03_Lakes.pdf
+1,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-03_Lakes.pdf
+1,18,Turbidity NTU,,unmapped,2026-03_Lakes.pdf
+1,19,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-03_Lakes.pdf
+1,20,Total Alkalinity (mg/L),,unmapped,2026-03_Lakes.pdf
+1,21,Chlorides (mg/L),,unmapped,2026-03_Lakes.pdf
+1,22,COD (mg/L),,unmapped,2026-03_Lakes.pdf
+1,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-03_Lakes.pdf
+1,24,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-03_Lakes.pdf
+1,25,Total Hardness (mg/L),,unmapped,2026-03_Lakes.pdf
+1,26,Ca as CaCo3 (mg/L),,unmapped,2026-03_Lakes.pdf
+1,27,Ca (mg/L),,unmapped,2026-03_Lakes.pdf
+1,28,Mg as CaCo3 (mg/L),,unmapped,2026-03_Lakes.pdf
+1,29,Mg as (mg/L),,unmapped,2026-03_Lakes.pdf
+1,30,Sulphate (mg/L),,unmapped,2026-03_Lakes.pdf
+1,31,Sodium (mg/L),,unmapped,2026-03_Lakes.pdf
+1,32,Total Dissolved Solids (mg/L),,unmapped,2026-03_Lakes.pdf
+1,33,Total Suspended Solids (mg/L),,unmapped,2026-03_Lakes.pdf
+1,34,Phosphate (mg/L),,unmapped,2026-03_Lakes.pdf
+1,35,Boron (mg/L),,unmapped,2026-03_Lakes.pdf
+1,36,Potassium (mg/L),,unmapped,2026-03_Lakes.pdf
+1,37,Fluoride (mg/L),,unmapped,2026-03_Lakes.pdf
+1,38,Sodium Percentage,,unmapped,2026-03_Lakes.pdf
+1,39,SAR,,unmapped,2026-03_Lakes.pdf
+1,40,Ortho Phosphate (mg/L),,unmapped,2026-03_Lakes.pdf
+2,0,Sl.No,sl_no,regex,2026-03_Lakes.pdf
+2,1,STN Code,stn_code,regex,2026-03_Lakes.pdf
+2,2,Sampling Month,sampling_month,regex,2026-03_Lakes.pdf
+2,3,Name Of Monitoring Location,station_name,regex,2026-03_Lakes.pdf
+2,4,Latitude,latitude,regex,2026-03_Lakes.pdf
+2,5,Longitude,longitude,regex,2026-03_Lakes.pdf
+2,6,Use Based Class,use_class,regex,2026-03_Lakes.pdf
+2,7,Temperature C0,temperature_c,regex,2026-03_Lakes.pdf
+2,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-03_Lakes.pdf
+2,9,pH,ph,regex,2026-03_Lakes.pdf
+2,10,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,2026-03_Lakes.pdf
+2,11,BOD (mg/L),bod_mg_l,regex,2026-03_Lakes.pdf
+2,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-03_Lakes.pdf
+2,13,NitriteN (mg/L),,unmapped,2026-03_Lakes.pdf
+2,14,Fecal Coliform (MPN/100 ml),fecal_coliform_mpn_100ml,regex,2026-03_Lakes.pdf
+2,15,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-03_Lakes.pdf
+2,16,Carbonate (CO3-) (mg/L),,unmapped,2026-03_Lakes.pdf
+2,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-03_Lakes.pdf
+2,18,Turbidity NTU,,unmapped,2026-03_Lakes.pdf
+2,19,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-03_Lakes.pdf
+2,20,Total Alkalinity (mg/L),,unmapped,2026-03_Lakes.pdf
+2,21,Chlorides (mg/L),,unmapped,2026-03_Lakes.pdf
+2,22,COD (mg/L),,unmapped,2026-03_Lakes.pdf
+2,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-03_Lakes.pdf
+2,24,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-03_Lakes.pdf
+2,25,Total Hardness (mg/L),,unmapped,2026-03_Lakes.pdf
+2,26,Ca as CaCo3 (mg/L),,unmapped,2026-03_Lakes.pdf
+2,27,Ca (mg/L),,unmapped,2026-03_Lakes.pdf
+2,28,Mg as CaCo3 (mg/L),,unmapped,2026-03_Lakes.pdf
+2,29,Mg as (mg/L),,unmapped,2026-03_Lakes.pdf
+2,30,Sulphate (mg/L),,unmapped,2026-03_Lakes.pdf
+2,31,Sodium (mg/L),,unmapped,2026-03_Lakes.pdf
+2,32,Total Dissolved Solids (mg/L),,unmapped,2026-03_Lakes.pdf
+2,33,Total Suspended Solids (mg/L),,unmapped,2026-03_Lakes.pdf
+2,34,Phosphate (mg/L),,unmapped,2026-03_Lakes.pdf
+2,35,Boron (mg/L),,unmapped,2026-03_Lakes.pdf
+2,36,Potassium (mg/L),,unmapped,2026-03_Lakes.pdf
+2,37,Fluoride (mg/L),,unmapped,2026-03_Lakes.pdf
+2,38,Sodium Percentage,,unmapped,2026-03_Lakes.pdf
+2,39,SAR,,unmapped,2026-03_Lakes.pdf
+2,40,Ortho Phosphate (mg/L),,unmapped,2026-03_Lakes.pdf
+1,0,Sl. no,sl_no,regex,2026-04_Lakes.pdf
+1,1,STN Code,stn_code,regex,2026-04_Lakes.pdf
+1,2,Samplin g Month,sampling_month,regex,2026-04_Lakes.pdf
+1,3,Name Of Monitoring Location,station_name,regex,2026-04_Lakes.pdf
+1,4,Latitude,latitude,regex,2026-04_Lakes.pdf
+1,5,Longitude,longitude,regex,2026-04_Lakes.pdf
+1,6,Use Based Class,use_class,regex,2026-04_Lakes.pdf
+1,7,Temperature C0,temperature_c,regex,2026-04_Lakes.pdf
+1,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-04_Lakes.pdf
+1,9,pH,ph,regex,2026-04_Lakes.pdf
+1,10,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,2026-04_Lakes.pdf
+1,11,BOD (mg/L),bod_mg_l,regex,2026-04_Lakes.pdf
+1,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-04_Lakes.pdf
+1,13,NitriteN (mg/L),,unmapped,2026-04_Lakes.pdf
+1,14,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,2026-04_Lakes.pdf
+1,15,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-04_Lakes.pdf
+1,16,Carbonate (CO3-) (mg/L),,unmapped,2026-04_Lakes.pdf
+1,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-04_Lakes.pdf
+1,18,Turbidity NTU,,unmapped,2026-04_Lakes.pdf
+1,19,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-04_Lakes.pdf
+1,20,Total Alkalinit y (mg/L),,unmapped,2026-04_Lakes.pdf
+1,21,Chlorides (mg/L),,unmapped,2026-04_Lakes.pdf
+1,22,COD (mg/L),,unmapped,2026-04_Lakes.pdf
+1,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-04_Lakes.pdf
+1,24,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-04_Lakes.pdf
+1,25,Total Hardness (mg/L),,unmapped,2026-04_Lakes.pdf
+1,26,Ca as CaCo3 (mg/L),,unmapped,2026-04_Lakes.pdf
+1,27,Ca as (mg/L),,unmapped,2026-04_Lakes.pdf
+1,28,Mg as CaCo3 (mg/L),,unmapped,2026-04_Lakes.pdf
+1,29,Mg (mg/L),,unmapped,2026-04_Lakes.pdf
+1,30,Sulphat e (mg/L),,unmapped,2026-04_Lakes.pdf
+1,31,Sodium (mg/L),,unmapped,2026-04_Lakes.pdf
+1,32,Total Dissolved Solids (mg/L),,unmapped,2026-04_Lakes.pdf
+1,33,Total Suspended Solids (mg/L),,unmapped,2026-04_Lakes.pdf
+1,34,Phosphate (mg/L),,unmapped,2026-04_Lakes.pdf
+1,35,Boron (mg/L),,unmapped,2026-04_Lakes.pdf
+1,36,Potassium (mg/L),,unmapped,2026-04_Lakes.pdf
+1,37,Fluoride (mg/L),,unmapped,2026-04_Lakes.pdf
+1,38,Sodium Percentage,,unmapped,2026-04_Lakes.pdf
+1,39,SAR,,unmapped,2026-04_Lakes.pdf
+1,40,Ortho Phosphate (mg/L),,unmapped,2026-04_Lakes.pdf
+1,41,Cadmium (mg/L),,unmapped,2026-04_Lakes.pdf
+1,42,Copper (mg/L),,unmapped,2026-04_Lakes.pdf
+1,43,Lead (mg/L),,unmapped,2026-04_Lakes.pdf
+1,44,Chromium Total (mg/L),,unmapped,2026-04_Lakes.pdf
+1,45,Nickel (mg/L),,unmapped,2026-04_Lakes.pdf
+1,46,Zinc (mg/L),,unmapped,2026-04_Lakes.pdf
+1,47,Iron (mg/L),,unmapped,2026-04_Lakes.pdf
+1,48,Manganese (mg/L),,unmapped,2026-04_Lakes.pdf
+2,0,Sl. no,sl_no,regex,2026-04_Lakes.pdf
+2,1,STN Code,stn_code,regex,2026-04_Lakes.pdf
+2,2,Samplin g Month,sampling_month,regex,2026-04_Lakes.pdf
+2,3,Name Of Monitoring Location,station_name,regex,2026-04_Lakes.pdf
+2,4,Latitude,latitude,regex,2026-04_Lakes.pdf
+2,5,Longitude,longitude,regex,2026-04_Lakes.pdf
+2,6,Use Based Class,use_class,regex,2026-04_Lakes.pdf
+2,7,Temperature C0,temperature_c,regex,2026-04_Lakes.pdf
+2,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-04_Lakes.pdf
+2,9,pH,ph,regex,2026-04_Lakes.pdf
+2,10,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,2026-04_Lakes.pdf
+2,11,BOD (mg/L),bod_mg_l,regex,2026-04_Lakes.pdf
+2,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-04_Lakes.pdf
+2,13,NitriteN (mg/L),,unmapped,2026-04_Lakes.pdf
+2,14,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,2026-04_Lakes.pdf
+2,15,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-04_Lakes.pdf
+2,16,Carbonate (CO3-) (mg/L),,unmapped,2026-04_Lakes.pdf
+2,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-04_Lakes.pdf
+2,18,Turbidity NTU,,unmapped,2026-04_Lakes.pdf
+2,19,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-04_Lakes.pdf
+2,20,Total Alkalinit y (mg/L),,unmapped,2026-04_Lakes.pdf
+2,21,Chlorides (mg/L),,unmapped,2026-04_Lakes.pdf
+2,22,COD (mg/L),,unmapped,2026-04_Lakes.pdf
+2,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-04_Lakes.pdf
+2,24,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-04_Lakes.pdf
+2,25,Total Hardness (mg/L),,unmapped,2026-04_Lakes.pdf
+2,26,Ca as CaCo3 (mg/L),,unmapped,2026-04_Lakes.pdf
+2,27,Ca as (mg/L),,unmapped,2026-04_Lakes.pdf
+2,28,Mg as CaCo3 (mg/L),,unmapped,2026-04_Lakes.pdf
+2,29,Mg (mg/L),,unmapped,2026-04_Lakes.pdf
+2,30,Sulphat e (mg/L),,unmapped,2026-04_Lakes.pdf
+2,31,Sodium (mg/L),,unmapped,2026-04_Lakes.pdf
+2,32,Total Dissolved Solids (mg/L),,unmapped,2026-04_Lakes.pdf
+2,33,Total Suspended Solids (mg/L),,unmapped,2026-04_Lakes.pdf
+2,34,Phosphate (mg/L),,unmapped,2026-04_Lakes.pdf
+2,35,Boron (mg/L),,unmapped,2026-04_Lakes.pdf
+2,36,Potassium (mg/L),,unmapped,2026-04_Lakes.pdf
+2,37,Fluoride (mg/L),,unmapped,2026-04_Lakes.pdf
+2,38,Sodium Percentage,,unmapped,2026-04_Lakes.pdf
+2,39,SAR,,unmapped,2026-04_Lakes.pdf
+2,40,Ortho Phosphate (mg/L),,unmapped,2026-04_Lakes.pdf
+2,41,Cadmium (mg/L),,unmapped,2026-04_Lakes.pdf
+2,42,Copper (mg/L),,unmapped,2026-04_Lakes.pdf
+2,43,Lead (mg/L),,unmapped,2026-04_Lakes.pdf
+2,44,Chromium Total (mg/L),,unmapped,2026-04_Lakes.pdf
+2,45,Nickel (mg/L),,unmapped,2026-04_Lakes.pdf
+2,46,Zinc (mg/L),,unmapped,2026-04_Lakes.pdf
+2,47,Iron (mg/L),,unmapped,2026-04_Lakes.pdf
+2,48,Manganese (mg/L),,unmapped,2026-04_Lakes.pdf
+1,0,Sl.No,sl_no,regex,2026-05_Lakes.pdf
+1,1,STN Code,stn_code,regex,2026-05_Lakes.pdf
+1,2,Sampling Month,sampling_month,regex,2026-05_Lakes.pdf
+1,3,Name Of Monitoring Location,station_name,regex,2026-05_Lakes.pdf
+1,4,Latitude,latitude,regex,2026-05_Lakes.pdf
+1,5,Longitude,longitude,regex,2026-05_Lakes.pdf
+1,6,Use Based Class,use_class,regex,2026-05_Lakes.pdf
+1,7,Temperat ure C0,temperature_c,regex,2026-05_Lakes.pdf
+1,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-05_Lakes.pdf
+1,9,pH,ph,regex,2026-05_Lakes.pdf
+1,10,Conducti vity (&micro; mho/cm),conductivity_umho_cm,regex,2026-05_Lakes.pdf
+1,11,BOD (mg/L),bod_mg_l,regex,2026-05_Lakes.pdf
+1,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-05_Lakes.pdf
+1,13,NitriteN (mg/L),,unmapped,2026-05_Lakes.pdf
+1,14,Fecal Coliform (MPN/100m l),fecal_coliform_mpn_100ml,regex,2026-05_Lakes.pdf
+1,15,Total Coliform (MPN/100m l),total_coliform_mpn_100ml,regex,2026-05_Lakes.pdf
+1,16,Carbonate (CO3-) (mg/L),,unmapped,2026-05_Lakes.pdf
+1,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-05_Lakes.pdf
+1,18,Turbidity NTU,,unmapped,2026-05_Lakes.pdf
+1,19,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-05_Lakes.pdf
+1,20,Total Alkalinity (mg/L),,unmapped,2026-05_Lakes.pdf
+1,21,Chlorides (mg/L),,unmapped,2026-05_Lakes.pdf
+1,22,COD (mg/L),,unmapped,2026-05_Lakes.pdf
+1,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-05_Lakes.pdf
+1,24,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,2026-05_Lakes.pdf
+1,25,Total Hardness (mg/L),,unmapped,2026-05_Lakes.pdf
+1,26,Ca as CaCo3 (mg/L),,unmapped,2026-05_Lakes.pdf
+1,27,Ca (mg/L),,unmapped,2026-05_Lakes.pdf
+1,28,Mg as CaCo3 (mg/L),,unmapped,2026-05_Lakes.pdf
+1,29,Mg (mg/L),,unmapped,2026-05_Lakes.pdf
+1,30,Sulphate (mg/L),,unmapped,2026-05_Lakes.pdf
+1,31,Sodium (mg/L),,unmapped,2026-05_Lakes.pdf
+1,32,Total Dissolved Solids (mg/L),,unmapped,2026-05_Lakes.pdf
+1,33,Total Suspended Solids (mg/L),,unmapped,2026-05_Lakes.pdf
+1,34,Phosphate (mg/L),,unmapped,2026-05_Lakes.pdf
+1,35,Boron (mg/L),,unmapped,2026-05_Lakes.pdf
+1,36,Potassium (mg/L),,unmapped,2026-05_Lakes.pdf
+1,37,Fluoride (mg/L),,unmapped,2026-05_Lakes.pdf
+1,38,Sodium Percentage,,unmapped,2026-05_Lakes.pdf
+1,39,SAR,,unmapped,2026-05_Lakes.pdf
+1,40,Ortho Phosphate (mg/L),,unmapped,2026-05_Lakes.pdf
+2,0,Sl.No,sl_no,regex,2026-05_Lakes.pdf
+2,1,STN Code,stn_code,regex,2026-05_Lakes.pdf
+2,2,Sampling Month,sampling_month,regex,2026-05_Lakes.pdf
+2,3,Name Of Monitoring Location,station_name,regex,2026-05_Lakes.pdf
+2,4,Latitude,latitude,regex,2026-05_Lakes.pdf
+2,5,Longitude,longitude,regex,2026-05_Lakes.pdf
+2,6,Use Based Class,use_class,regex,2026-05_Lakes.pdf
+2,7,Temperat ure C0,temperature_c,regex,2026-05_Lakes.pdf
+2,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-05_Lakes.pdf
+2,9,pH,ph,regex,2026-05_Lakes.pdf
+2,10,Conducti vity (&micro; mho/cm),conductivity_umho_cm,regex,2026-05_Lakes.pdf
+2,11,BOD (mg/L),bod_mg_l,regex,2026-05_Lakes.pdf
+2,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-05_Lakes.pdf
+2,13,NitriteN (mg/L),,unmapped,2026-05_Lakes.pdf
+2,14,Fecal Coliform (MPN/100m l),fecal_coliform_mpn_100ml,regex,2026-05_Lakes.pdf
+2,15,Total Coliform (MPN/100m l),total_coliform_mpn_100ml,regex,2026-05_Lakes.pdf
+2,16,Carbonate (CO3-) (mg/L),,unmapped,2026-05_Lakes.pdf
+2,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-05_Lakes.pdf
+2,18,Turbidity NTU,,unmapped,2026-05_Lakes.pdf
+2,19,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-05_Lakes.pdf
+2,20,Total Alkalinity (mg/L),,unmapped,2026-05_Lakes.pdf
+2,21,Chlorides (mg/L),,unmapped,2026-05_Lakes.pdf
+2,22,COD (mg/L),,unmapped,2026-05_Lakes.pdf
+2,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-05_Lakes.pdf
+2,24,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,2026-05_Lakes.pdf
+2,25,Total Hardness (mg/L),,unmapped,2026-05_Lakes.pdf
+2,26,Ca as CaCo3 (mg/L),,unmapped,2026-05_Lakes.pdf
+2,27,Ca (mg/L),,unmapped,2026-05_Lakes.pdf
+2,28,Mg as CaCo3 (mg/L),,unmapped,2026-05_Lakes.pdf
+2,29,Mg (mg/L),,unmapped,2026-05_Lakes.pdf
+2,30,Sulphate (mg/L),,unmapped,2026-05_Lakes.pdf
+2,31,Sodium (mg/L),,unmapped,2026-05_Lakes.pdf
+2,32,Total Dissolved Solids (mg/L),,unmapped,2026-05_Lakes.pdf
+2,33,Total Suspended Solids (mg/L),,unmapped,2026-05_Lakes.pdf
+2,34,Phosphate (mg/L),,unmapped,2026-05_Lakes.pdf
+2,35,Boron (mg/L),,unmapped,2026-05_Lakes.pdf
+2,36,Potassium (mg/L),,unmapped,2026-05_Lakes.pdf
+2,37,Fluoride (mg/L),,unmapped,2026-05_Lakes.pdf
+2,38,Sodium Percentage,,unmapped,2026-05_Lakes.pdf
+2,39,SAR,,unmapped,2026-05_Lakes.pdf
+2,40,Ortho Phosphate (mg/L),,unmapped,2026-05_Lakes.pdf
+1,0,,,empty,2026-06_Lakes.pdf
+1,1,Sampling Date,sampling_month,regex,2026-06_Lakes.pdf
+1,2,Name Of Monitoring Location,station_name,regex,2026-06_Lakes.pdf
+1,3,Latitude,latitude,regex,2026-06_Lakes.pdf
+1,4,Longitude,longitude,regex,2026-06_Lakes.pdf
+1,5,Temperat ure C0,temperature_c,regex,2026-06_Lakes.pdf
+1,6,Dissolved O2 (mg/L),do_mg_l,regex,2026-06_Lakes.pdf
+1,7,pH,ph,regex,2026-06_Lakes.pdf
+1,8,Conducti vity (&micro; mho/cm),conductivity_umho_cm,regex,2026-06_Lakes.pdf
+1,9,BOD (mg/L),bod_mg_l,regex,2026-06_Lakes.pdf
+1,10,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-06_Lakes.pdf
+1,11,NitriteN (mg/L),,unmapped,2026-06_Lakes.pdf
+1,12,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,2026-06_Lakes.pdf
+1,13,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-06_Lakes.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,2026-06_Lakes.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-06_Lakes.pdf
+1,16,Turbidity NTU,,unmapped,2026-06_Lakes.pdf
+1,17,Phenolphth alein Alkalinity (mg/L),,unmapped,2026-06_Lakes.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,2026-06_Lakes.pdf
+1,19,Chlorides (mg/L),,unmapped,2026-06_Lakes.pdf
+1,20,COD (mg/L),,unmapped,2026-06_Lakes.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-06_Lakes.pdf
+1,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,2026-06_Lakes.pdf
+1,23,Total Hardness (mg/L),,unmapped,2026-06_Lakes.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,2026-06_Lakes.pdf
+1,25,Ca,,unmapped,2026-06_Lakes.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,2026-06_Lakes.pdf
+1,27,Mg,,unmapped,2026-06_Lakes.pdf
+1,28,Sulphate (mg/L),,unmapped,2026-06_Lakes.pdf
+1,29,Sodium (mg/L),,unmapped,2026-06_Lakes.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,2026-06_Lakes.pdf
+1,31,Total Suspende d Solids (mg/L),,unmapped,2026-06_Lakes.pdf
+1,32,Phosphate (mg/L),,unmapped,2026-06_Lakes.pdf
+1,33,Boron (mg/L),,unmapped,2026-06_Lakes.pdf
+1,34,Potassium (mg/L),,unmapped,2026-06_Lakes.pdf
+1,35,Fluoride (mg/L),,unmapped,2026-06_Lakes.pdf
+1,36,Sodium Percentage,,unmapped,2026-06_Lakes.pdf
+1,37,SAR,,unmapped,2026-06_Lakes.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,2026-06_Lakes.pdf
+1,39,Use Based Class,use_class,regex,2026-06_Lakes.pdf
+2,0,,,empty,2026-06_Lakes.pdf
+2,1,Sampling Date,sampling_month,regex,2026-06_Lakes.pdf
+2,2,Name Of Monitoring Location,station_name,regex,2026-06_Lakes.pdf
+2,3,Latitude,latitude,regex,2026-06_Lakes.pdf
+2,4,Longitude,longitude,regex,2026-06_Lakes.pdf
+2,5,Temperat ure C0,temperature_c,regex,2026-06_Lakes.pdf
+2,6,Dissolved O2 (mg/L),do_mg_l,regex,2026-06_Lakes.pdf
+2,7,pH,ph,regex,2026-06_Lakes.pdf
+2,8,Conducti vity (&micro; mho/cm),conductivity_umho_cm,regex,2026-06_Lakes.pdf
+2,9,BOD (mg/L),bod_mg_l,regex,2026-06_Lakes.pdf
+2,10,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-06_Lakes.pdf
+2,11,NitriteN (mg/L),,unmapped,2026-06_Lakes.pdf
+2,12,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,2026-06_Lakes.pdf
+2,13,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-06_Lakes.pdf
+2,14,Carbonate (CO3-) (mg/L),,unmapped,2026-06_Lakes.pdf
+2,15,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-06_Lakes.pdf
+2,16,Turbidity NTU,,unmapped,2026-06_Lakes.pdf
+2,17,Phenolphth alein Alkalinity (mg/L),,unmapped,2026-06_Lakes.pdf
+2,18,Total Alkalinity (mg/L),,unmapped,2026-06_Lakes.pdf
+2,19,Chlorides (mg/L),,unmapped,2026-06_Lakes.pdf
+2,20,COD (mg/L),,unmapped,2026-06_Lakes.pdf
+2,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-06_Lakes.pdf
+2,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,2026-06_Lakes.pdf
+2,23,Total Hardness (mg/L),,unmapped,2026-06_Lakes.pdf
+2,24,Ca as CaCo3 (mg/L),,unmapped,2026-06_Lakes.pdf
+2,25,Ca,,unmapped,2026-06_Lakes.pdf
+2,26,Mg as CaCo3 (mg/L),,unmapped,2026-06_Lakes.pdf
+2,27,Mg,,unmapped,2026-06_Lakes.pdf
+2,28,Sulphate (mg/L),,unmapped,2026-06_Lakes.pdf
+2,29,Sodium (mg/L),,unmapped,2026-06_Lakes.pdf
+2,30,Total Dissolved Solids (mg/L),,unmapped,2026-06_Lakes.pdf
+2,31,Total Suspende d Solids (mg/L),,unmapped,2026-06_Lakes.pdf
+2,32,Phosphate (mg/L),,unmapped,2026-06_Lakes.pdf
+2,33,Boron (mg/L),,unmapped,2026-06_Lakes.pdf
+2,34,Potassium (mg/L),,unmapped,2026-06_Lakes.pdf
+2,35,Fluoride (mg/L),,unmapped,2026-06_Lakes.pdf
+2,36,Sodium Percentage,,unmapped,2026-06_Lakes.pdf
+2,37,SAR,,unmapped,2026-06_Lakes.pdf
+2,38,Ortho Phosphate (mg/L),,unmapped,2026-06_Lakes.pdf
+2,39,Use Based Class,use_class,regex,2026-06_Lakes.pdf
+1,0,Sl.No,sl_no,regex,2026-07_Lakes.pdf
+1,1,Sampling Month,sampling_month,regex,2026-07_Lakes.pdf
+1,2,Name Of Monitoring Location,station_name,regex,2026-07_Lakes.pdf
+1,3,Latitude,latitude,regex,2026-07_Lakes.pdf
+1,4,Longitude,longitude,regex,2026-07_Lakes.pdf
+1,5,Use Based Class,use_class,regex,2026-07_Lakes.pdf
+1,6,Temperat ure C0,temperature_c,regex,2026-07_Lakes.pdf
+1,7,Dissolved O2 (mg/L),do_mg_l,regex,2026-07_Lakes.pdf
+1,8,pH,ph,regex,2026-07_Lakes.pdf
+1,9,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,2026-07_Lakes.pdf
+1,10,BOD (mg/L),bod_mg_l,regex,2026-07_Lakes.pdf
+1,11,Nitrate-N (mg/L),nitrate_n_mg_l,regex,2026-07_Lakes.pdf
+1,12,Nitrite-N (mg/L),,unmapped,2026-07_Lakes.pdf
+1,13,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,2026-07_Lakes.pdf
+1,14,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-07_Lakes.pdf
+1,15,Carbonate (CO3-) (mg/L),,unmapped,2026-07_Lakes.pdf
+1,16,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-07_Lakes.pdf
+1,17,Turbidity NTU,,unmapped,2026-07_Lakes.pdf
+1,18,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-07_Lakes.pdf
+1,19,Total Alkalinity (mg/L),,unmapped,2026-07_Lakes.pdf
+1,20,Chlorides (mg/L),,unmapped,2026-07_Lakes.pdf
+1,21,COD (mg/L),,unmapped,2026-07_Lakes.pdf
+1,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-07_Lakes.pdf
+1,23,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,2026-07_Lakes.pdf
+1,24,Total Hardness (mg/L),,unmapped,2026-07_Lakes.pdf
+1,25,Ca as CaCO3 (mg/L),,unmapped,2026-07_Lakes.pdf
+1,26,Ca (mg/L),,unmapped,2026-07_Lakes.pdf
+1,27,Mg as CaCO3 (mg/L),,unmapped,2026-07_Lakes.pdf
+1,28,Mg (mg/L),,unmapped,2026-07_Lakes.pdf
+1,29,Sulphate (mg/L),,unmapped,2026-07_Lakes.pdf
+1,30,Sodium (mg/L),,unmapped,2026-07_Lakes.pdf
+1,31,Total Dissolved Solids (mg/L),,unmapped,2026-07_Lakes.pdf
+1,32,Total Suspended Solids (mg/L),,unmapped,2026-07_Lakes.pdf
+1,33,Total Phosphate (mg/L),,unmapped,2026-07_Lakes.pdf
+1,34,Boron (mg/L),,unmapped,2026-07_Lakes.pdf
+1,35,Potassium (mg/L),,unmapped,2026-07_Lakes.pdf
+1,36,Fluoride (mg/L),,unmapped,2026-07_Lakes.pdf
+1,37,Sodium Percentage,,unmapped,2026-07_Lakes.pdf
+1,38,SAR,,unmapped,2026-07_Lakes.pdf
+1,39,Ortho Phosphate (mg/L),,unmapped,2026-07_Lakes.pdf
+2,0,Sl.No,sl_no,regex,2026-07_Lakes.pdf
+2,1,Sampling Month,sampling_month,regex,2026-07_Lakes.pdf
+2,2,Name Of Monitoring Location,station_name,regex,2026-07_Lakes.pdf
+2,3,Latitude,latitude,regex,2026-07_Lakes.pdf
+2,4,Longitude,longitude,regex,2026-07_Lakes.pdf
+2,5,Use Based Class,use_class,regex,2026-07_Lakes.pdf
+2,6,Temperat ure C0,temperature_c,regex,2026-07_Lakes.pdf
+2,7,Dissolved O2 (mg/L),do_mg_l,regex,2026-07_Lakes.pdf
+2,8,pH,ph,regex,2026-07_Lakes.pdf
+2,9,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,2026-07_Lakes.pdf
+2,10,BOD (mg/L),bod_mg_l,regex,2026-07_Lakes.pdf
+2,11,Nitrate-N (mg/L),nitrate_n_mg_l,regex,2026-07_Lakes.pdf
+2,12,Nitrite-N (mg/L),,unmapped,2026-07_Lakes.pdf
+2,13,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,2026-07_Lakes.pdf
+2,14,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,2026-07_Lakes.pdf
+2,15,Carbonate (CO3-) (mg/L),,unmapped,2026-07_Lakes.pdf
+2,16,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-07_Lakes.pdf
+2,17,Turbidity NTU,,unmapped,2026-07_Lakes.pdf
+2,18,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-07_Lakes.pdf
+2,19,Total Alkalinity (mg/L),,unmapped,2026-07_Lakes.pdf
+2,20,Chlorides (mg/L),,unmapped,2026-07_Lakes.pdf
+2,21,COD (mg/L),,unmapped,2026-07_Lakes.pdf
+2,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-07_Lakes.pdf
+2,23,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,2026-07_Lakes.pdf
+2,24,Total Hardness (mg/L),,unmapped,2026-07_Lakes.pdf
+2,25,Ca as CaCO3 (mg/L),,unmapped,2026-07_Lakes.pdf
+2,26,Ca (mg/L),,unmapped,2026-07_Lakes.pdf
+2,27,Mg as CaCO3 (mg/L),,unmapped,2026-07_Lakes.pdf
+2,28,Mg (mg/L),,unmapped,2026-07_Lakes.pdf
+2,29,Sulphate (mg/L),,unmapped,2026-07_Lakes.pdf
+2,30,Sodium (mg/L),,unmapped,2026-07_Lakes.pdf
+2,31,Total Dissolved Solids (mg/L),,unmapped,2026-07_Lakes.pdf
+2,32,Total Suspended Solids (mg/L),,unmapped,2026-07_Lakes.pdf
+2,33,Total Phosphate (mg/L),,unmapped,2026-07_Lakes.pdf
+2,34,Boron (mg/L),,unmapped,2026-07_Lakes.pdf
+2,35,Potassium (mg/L),,unmapped,2026-07_Lakes.pdf
+2,36,Fluoride (mg/L),,unmapped,2026-07_Lakes.pdf
+2,37,Sodium Percentage,,unmapped,2026-07_Lakes.pdf
+2,38,SAR,,unmapped,2026-07_Lakes.pdf
+2,39,Ortho Phosphate (mg/L),,unmapped,2026-07_Lakes.pdf
+1,0,Sl.No,sl_no,regex,2026-08_Lakes.pdf
+1,1,Sampling Month,sampling_month,regex,2026-08_Lakes.pdf
+1,2,Name Of Monitoring Location,station_name,regex,2026-08_Lakes.pdf
+1,3,Latitude,latitude,regex,2026-08_Lakes.pdf
+1,4,Longitude,longitude,regex,2026-08_Lakes.pdf
+1,5,Use Based Class,use_class,regex,2026-08_Lakes.pdf
+1,6,Temperature C0,temperature_c,regex,2026-08_Lakes.pdf
+1,7,Dis s ol v e d O2 ( m g / L ),do_mg_l,regex,2026-08_Lakes.pdf
+1,8,pH,ph,regex,2026-08_Lakes.pdf
+1,9,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,2026-08_Lakes.pdf
+1,10,BOD (mg/L),bod_mg_l,regex,2026-08_Lakes.pdf
+1,11,Nitrate-N (mg/L),nitrate_n_mg_l,regex,2026-08_Lakes.pdf
+1,12,Nitrite-N (mg/L),,unmapped,2026-08_Lakes.pdf
+1,13,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,2026-08_Lakes.pdf
+1,14,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,2026-08_Lakes.pdf
+1,15,Carbonate (CO3-) (mg/L),,unmapped,2026-08_Lakes.pdf
+1,16,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-08_Lakes.pdf
+1,17,Turbidity NTU,,unmapped,2026-08_Lakes.pdf
+1,18,Phenolphthalein Alkalinity (mg/L),,unmapped,2026-08_Lakes.pdf
+1,19,Total Alkalinity (mg/L),,unmapped,2026-08_Lakes.pdf
+1,20,Chlorides (mg/L),,unmapped,2026-08_Lakes.pdf
+1,21,COD (mg/L),,unmapped,2026-08_Lakes.pdf
+1,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-08_Lakes.pdf
+1,23,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-08_Lakes.pdf
+1,24,Total Hardness (mg/L),,unmapped,2026-08_Lakes.pdf
+1,25,Ca as CaCO3 (mg/L),,unmapped,2026-08_Lakes.pdf
+1,26,Ca (mg/L),,unmapped,2026-08_Lakes.pdf
+1,27,Mg as CaCO3 (mg/L),,unmapped,2026-08_Lakes.pdf
+1,28,Mg (mg/L),,unmapped,2026-08_Lakes.pdf
+1,29,Sulphate (mg/L),,unmapped,2026-08_Lakes.pdf
+1,30,Sodium (mg/L),,unmapped,2026-08_Lakes.pdf
+1,31,Total Dissolved Solids (mg/L),,unmapped,2026-08_Lakes.pdf
+1,32,Total Suspended Solids (mg/L),,unmapped,2026-08_Lakes.pdf
+1,33,Total Phosphate (mg/L),,unmapped,2026-08_Lakes.pdf
+1,34,Boron (mg/L),,unmapped,2026-08_Lakes.pdf
+1,35,Potassium (mg/L),,unmapped,2026-08_Lakes.pdf
+1,36,Fluoride (mg/L),,unmapped,2026-08_Lakes.pdf
+1,37,Sodium Percentage,,unmapped,2026-08_Lakes.pdf
+1,38,SAR,,unmapped,2026-08_Lakes.pdf
+1,39,Ortho Phosphate (mg/L),,unmapped,2026-08_Lakes.pdf
+2,0,Sl.No,sl_no,regex,2026-08_Lakes.pdf
+2,1,Sampling Month,sampling_month,regex,2026-08_Lakes.pdf
+2,2,Name Of Monitoring Location,station_name,regex,2026-08_Lakes.pdf
+2,3,Latitude,latitude,regex,2026-08_Lakes.pdf
+2,4,Longitude,longitude,regex,2026-08_Lakes.pdf
+2,5,Use Based Class,use_class,regex,2026-08_Lakes.pdf
+2,6,Temperature C0,temperature_c,regex,2026-08_Lakes.pdf
+2,7,Dis s ol v e d O2 ( m g / L ),do_mg_l,regex,2026-08_Lakes.pdf
+2,8,pH,ph,regex,2026-08_Lakes.pdf
+2,9,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,2026-08_Lakes.pdf
+2,10,BOD (mg/L),bod_mg_l,regex,2026-08_Lakes.pdf
+2,11,Nitrate-N (mg/L),nitrate_n_mg_l,regex,2026-08_Lakes.pdf
+2,12,Nitrite-N (mg/L),,unmapped,2026-08_Lakes.pdf
+2,13,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,2026-08_Lakes.pdf
+2,14,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,2026-08_Lakes.pdf
+2,15,Carbonate (CO3-) (mg/L),,unmapped,2026-08_Lakes.pdf
+2,16,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-08_Lakes.pdf
+2,17,Turbidity NTU,,unmapped,2026-08_Lakes.pdf
+2,18,Phenolphthalein Alkalinity (mg/L),,unmapped,2026-08_Lakes.pdf
+2,19,Total Alkalinity (mg/L),,unmapped,2026-08_Lakes.pdf
+2,20,Chlorides (mg/L),,unmapped,2026-08_Lakes.pdf
+2,21,COD (mg/L),,unmapped,2026-08_Lakes.pdf
+2,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-08_Lakes.pdf
+2,23,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-08_Lakes.pdf
+2,24,Total Hardness (mg/L),,unmapped,2026-08_Lakes.pdf
+2,25,Ca as CaCO3 (mg/L),,unmapped,2026-08_Lakes.pdf
+2,26,Ca (mg/L),,unmapped,2026-08_Lakes.pdf
+2,27,Mg as CaCO3 (mg/L),,unmapped,2026-08_Lakes.pdf
+2,28,Mg (mg/L),,unmapped,2026-08_Lakes.pdf
+2,29,Sulphate (mg/L),,unmapped,2026-08_Lakes.pdf
+2,30,Sodium (mg/L),,unmapped,2026-08_Lakes.pdf
+2,31,Total Dissolved Solids (mg/L),,unmapped,2026-08_Lakes.pdf
+2,32,Total Suspended Solids (mg/L),,unmapped,2026-08_Lakes.pdf
+2,33,Total Phosphate (mg/L),,unmapped,2026-08_Lakes.pdf
+2,34,Boron (mg/L),,unmapped,2026-08_Lakes.pdf
+2,35,Potassium (mg/L),,unmapped,2026-08_Lakes.pdf
+2,36,Fluoride (mg/L),,unmapped,2026-08_Lakes.pdf
+2,37,Sodium Percentage,,unmapped,2026-08_Lakes.pdf
+2,38,SAR,,unmapped,2026-08_Lakes.pdf
+2,39,Ortho Phosphate (mg/L),,unmapped,2026-08_Lakes.pdf
+1,0,Sl.No,sl_no,regex,2026-09_Lakes.pdf
+1,1,Name Of Monitoring Location,station_name,regex,2026-09_Lakes.pdf
+1,2,Latitude,latitude,regex,2026-09_Lakes.pdf
+1,3,Longitude,longitude,regex,2026-09_Lakes.pdf
+1,4,Use Based Class,use_class,regex,2026-09_Lakes.pdf
+1,5,Temperature,temperature_c,regex,2026-09_Lakes.pdf
+1,6,Dissolved O2 (mg/L),do_mg_l,regex,2026-09_Lakes.pdf
+1,7,pH,ph,regex,2026-09_Lakes.pdf
+1,8,Conductivity (micro;mho/c m),conductivity_umho_cm,regex,2026-09_Lakes.pdf
+1,9,BOD (mg/L),bod_mg_l,regex,2026-09_Lakes.pdf
+1,10,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-09_Lakes.pdf
+1,11,NitriteN (mg/L),,unmapped,2026-09_Lakes.pdf
+1,12,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,2026-09_Lakes.pdf
+1,13,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,2026-09_Lakes.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,2026-09_Lakes.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-09_Lakes.pdf
+1,16,Turbidity (mg/L),,unmapped,2026-09_Lakes.pdf
+1,17,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-09_Lakes.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,2026-09_Lakes.pdf
+1,19,Chlorides (mg/L),,unmapped,2026-09_Lakes.pdf
+1,20,COD (mg/L),,unmapped,2026-09_Lakes.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-09_Lakes.pdf
+1,22,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-09_Lakes.pdf
+1,23,Total Hardness (mg/L),,unmapped,2026-09_Lakes.pdf
+1,24,Ca as CaCO3 (mg/L),,unmapped,2026-09_Lakes.pdf
+1,25,Ca (mg/L),,unmapped,2026-09_Lakes.pdf
+1,26,Mg as CaCO3 (mg/L),,unmapped,2026-09_Lakes.pdf
+1,27,Mg (mg/L),,unmapped,2026-09_Lakes.pdf
+1,28,Sulphate (mg/L),,unmapped,2026-09_Lakes.pdf
+1,29,Sodium (mg/L),,unmapped,2026-09_Lakes.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,2026-09_Lakes.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,2026-09_Lakes.pdf
+1,32,Total Phosphate as P (mg/L),,unmapped,2026-09_Lakes.pdf
+1,33,Boron (mg/L),,unmapped,2026-09_Lakes.pdf
+1,34,Potassium (mg/L),,unmapped,2026-09_Lakes.pdf
+1,35,Fluoride (mg/L),,unmapped,2026-09_Lakes.pdf
+1,36,Percent Sodium in %,,unmapped,2026-09_Lakes.pdf
+1,37,SAR,,unmapped,2026-09_Lakes.pdf
+1,38,Ortho Phosphateas PO4 (mg/L),,unmapped,2026-09_Lakes.pdf
+2,0,Sl.No,sl_no,regex,2026-09_Lakes.pdf
+2,1,Name Of Monitoring Location,station_name,regex,2026-09_Lakes.pdf
+2,2,Latitude,latitude,regex,2026-09_Lakes.pdf
+2,3,Longitude,longitude,regex,2026-09_Lakes.pdf
+2,4,Use Based Class,use_class,regex,2026-09_Lakes.pdf
+2,5,Temperature,temperature_c,regex,2026-09_Lakes.pdf
+2,6,Dissolved O2 (mg/L),do_mg_l,regex,2026-09_Lakes.pdf
+2,7,pH,ph,regex,2026-09_Lakes.pdf
+2,8,Conductivity (micro;mho/c m),conductivity_umho_cm,regex,2026-09_Lakes.pdf
+2,9,BOD (mg/L),bod_mg_l,regex,2026-09_Lakes.pdf
+2,10,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-09_Lakes.pdf
+2,11,NitriteN (mg/L),,unmapped,2026-09_Lakes.pdf
+2,12,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,2026-09_Lakes.pdf
+2,13,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,2026-09_Lakes.pdf
+2,14,Carbonate (CO3-) (mg/L),,unmapped,2026-09_Lakes.pdf
+2,15,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-09_Lakes.pdf
+2,16,Turbidity (mg/L),,unmapped,2026-09_Lakes.pdf
+2,17,Phenolpht halein Alkalinity (mg/L),,unmapped,2026-09_Lakes.pdf
+2,18,Total Alkalinity (mg/L),,unmapped,2026-09_Lakes.pdf
+2,19,Chlorides (mg/L),,unmapped,2026-09_Lakes.pdf
+2,20,COD (mg/L),,unmapped,2026-09_Lakes.pdf
+2,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-09_Lakes.pdf
+2,22,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-09_Lakes.pdf
+2,23,Total Hardness (mg/L),,unmapped,2026-09_Lakes.pdf
+2,24,Ca as CaCO3 (mg/L),,unmapped,2026-09_Lakes.pdf
+2,25,Ca (mg/L),,unmapped,2026-09_Lakes.pdf
+2,26,Mg as CaCO3 (mg/L),,unmapped,2026-09_Lakes.pdf
+2,27,Mg (mg/L),,unmapped,2026-09_Lakes.pdf
+2,28,Sulphate (mg/L),,unmapped,2026-09_Lakes.pdf
+2,29,Sodium (mg/L),,unmapped,2026-09_Lakes.pdf
+2,30,Total Dissolved Solids (mg/L),,unmapped,2026-09_Lakes.pdf
+2,31,Total Suspended Solids (mg/L),,unmapped,2026-09_Lakes.pdf
+2,32,Total Phosphate as P (mg/L),,unmapped,2026-09_Lakes.pdf
+2,33,Boron (mg/L),,unmapped,2026-09_Lakes.pdf
+2,34,Potassium (mg/L),,unmapped,2026-09_Lakes.pdf
+2,35,Fluoride (mg/L),,unmapped,2026-09_Lakes.pdf
+2,36,Percent Sodium in %,,unmapped,2026-09_Lakes.pdf
+2,37,SAR,,unmapped,2026-09_Lakes.pdf
+2,38,Ortho Phosphateas PO4 (mg/L),,unmapped,2026-09_Lakes.pdf
+1,0,Sl.No.,sl_no,regex,2026-10_Lakes.pdf
+1,1,STN Code,stn_code,regex,2026-10_Lakes.pdf
+1,2,Sampling Month,sampling_month,regex,2026-10_Lakes.pdf
+1,3,Name Of Monitoring Location,station_name,regex,2026-10_Lakes.pdf
+1,4,Latitude,latitude,regex,2026-10_Lakes.pdf
+1,5,Longitude,longitude,regex,2026-10_Lakes.pdf
+1,6,Use Based Class,use_class,regex,2026-10_Lakes.pdf
+1,7,Temperature,temperature_c,regex,2026-10_Lakes.pdf
+1,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-10_Lakes.pdf
+1,9,pH,ph,regex,2026-10_Lakes.pdf
+1,10,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,2026-10_Lakes.pdf
+1,11,BOD (mg/L),bod_mg_l,regex,2026-10_Lakes.pdf
+1,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-10_Lakes.pdf
+1,13,NitriteN (mg/L),,unmapped,2026-10_Lakes.pdf
+1,14,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,2026-10_Lakes.pdf
+1,15,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,2026-10_Lakes.pdf
+1,16,Carbonate (CO3- ) (mg/L),,unmapped,2026-10_Lakes.pdf
+1,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-10_Lakes.pdf
+1,18,Turbidity (mg/L),,unmapped,2026-10_Lakes.pdf
+1,19,Phenolphthalein Alkalinity (mg/L),,unmapped,2026-10_Lakes.pdf
+1,20,Total Alkalinity (mg/L),,unmapped,2026-10_Lakes.pdf
+1,21,Chlorides (mg/L),,unmapped,2026-10_Lakes.pdf
+1,22,COD (mg/L),,unmapped,2026-10_Lakes.pdf
+1,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-10_Lakes.pdf
+1,24,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-10_Lakes.pdf
+1,25,Total Hardness (mg/L),,unmapped,2026-10_Lakes.pdf
+1,26,Ca as CaCo3 (mg/L),,unmapped,2026-10_Lakes.pdf
+1,27,Mg as CaCo3 (mg/L),,unmapped,2026-10_Lakes.pdf
+1,28,Sulphate (mg/L),,unmapped,2026-10_Lakes.pdf
+1,29,Sodium (mg/L),,unmapped,2026-10_Lakes.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,2026-10_Lakes.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,2026-10_Lakes.pdf
+1,32,Phosphate (mg/L),,unmapped,2026-10_Lakes.pdf
+1,33,Boron (mg/L),,unmapped,2026-10_Lakes.pdf
+1,34,Potassium (mg/L),,unmapped,2026-10_Lakes.pdf
+1,35,Fluoride (mg/L),,unmapped,2026-10_Lakes.pdf
+1,36,Sodium Percentage,,unmapped,2026-10_Lakes.pdf
+1,37,SAR,,unmapped,2026-10_Lakes.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,2026-10_Lakes.pdf
+1,39,Cadmium (mg/L),,unmapped,2026-10_Lakes.pdf
+1,40,Copper (mg/L),,unmapped,2026-10_Lakes.pdf
+1,41,Lead (mg/L),,unmapped,2026-10_Lakes.pdf
+1,42,Chromium Total (mg/L),,unmapped,2026-10_Lakes.pdf
+1,43,Nickel (mg/L),,unmapped,2026-10_Lakes.pdf
+1,44,Zinc (mg/L),,unmapped,2026-10_Lakes.pdf
+1,45,Iron (mg/L),,unmapped,2026-10_Lakes.pdf
+1,46,Manganese (mg/L),,unmapped,2026-10_Lakes.pdf
+2,0,Sl.No.,sl_no,regex,2026-10_Lakes.pdf
+2,1,STN Code,stn_code,regex,2026-10_Lakes.pdf
+2,2,Sampling Month,sampling_month,regex,2026-10_Lakes.pdf
+2,3,Name Of Monitoring Location,station_name,regex,2026-10_Lakes.pdf
+2,4,Latitude,latitude,regex,2026-10_Lakes.pdf
+2,5,Longitude,longitude,regex,2026-10_Lakes.pdf
+2,6,Use Based Class,use_class,regex,2026-10_Lakes.pdf
+2,7,Temperature,temperature_c,regex,2026-10_Lakes.pdf
+2,8,Dissolved O2 (mg/L),do_mg_l,regex,2026-10_Lakes.pdf
+2,9,pH,ph,regex,2026-10_Lakes.pdf
+2,10,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,2026-10_Lakes.pdf
+2,11,BOD (mg/L),bod_mg_l,regex,2026-10_Lakes.pdf
+2,12,NitrateN (mg/L),nitrate_n_mg_l,regex,2026-10_Lakes.pdf
+2,13,NitriteN (mg/L),,unmapped,2026-10_Lakes.pdf
+2,14,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,2026-10_Lakes.pdf
+2,15,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,2026-10_Lakes.pdf
+2,16,Carbonate (CO3- ) (mg/L),,unmapped,2026-10_Lakes.pdf
+2,17,Bicarbonate (HCO3-) (mg/L),,unmapped,2026-10_Lakes.pdf
+2,18,Turbidity (mg/L),,unmapped,2026-10_Lakes.pdf
+2,19,Phenolphthalein Alkalinity (mg/L),,unmapped,2026-10_Lakes.pdf
+2,20,Total Alkalinity (mg/L),,unmapped,2026-10_Lakes.pdf
+2,21,Chlorides (mg/L),,unmapped,2026-10_Lakes.pdf
+2,22,COD (mg/L),,unmapped,2026-10_Lakes.pdf
+2,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,2026-10_Lakes.pdf
+2,24,Ammonical-N (mg/L),ammonical_n_mg_l,regex,2026-10_Lakes.pdf
+2,25,Total Hardness (mg/L),,unmapped,2026-10_Lakes.pdf
+2,26,Ca as CaCo3 (mg/L),,unmapped,2026-10_Lakes.pdf
+2,27,Mg as CaCo3 (mg/L),,unmapped,2026-10_Lakes.pdf
+2,28,Sulphate (mg/L),,unmapped,2026-10_Lakes.pdf
+2,29,Sodium (mg/L),,unmapped,2026-10_Lakes.pdf
+2,30,Total Dissolved Solids (mg/L),,unmapped,2026-10_Lakes.pdf
+2,31,Total Suspended Solids (mg/L),,unmapped,2026-10_Lakes.pdf
+2,32,Phosphate (mg/L),,unmapped,2026-10_Lakes.pdf
+2,33,Boron (mg/L),,unmapped,2026-10_Lakes.pdf
+2,34,Potassium (mg/L),,unmapped,2026-10_Lakes.pdf
+2,35,Fluoride (mg/L),,unmapped,2026-10_Lakes.pdf
+2,36,Sodium Percentage,,unmapped,2026-10_Lakes.pdf
+2,37,SAR,,unmapped,2026-10_Lakes.pdf
+2,38,Ortho Phosphate (mg/L),,unmapped,2026-10_Lakes.pdf
+2,39,Cadmium (mg/L),,unmapped,2026-10_Lakes.pdf
+2,40,Copper (mg/L),,unmapped,2026-10_Lakes.pdf
+2,41,Lead (mg/L),,unmapped,2026-10_Lakes.pdf
+2,42,Chromium Total (mg/L),,unmapped,2026-10_Lakes.pdf
+2,43,Nickel (mg/L),,unmapped,2026-10_Lakes.pdf
+2,44,Zinc (mg/L),,unmapped,2026-10_Lakes.pdf
+2,45,Iron (mg/L),,unmapped,2026-10_Lakes.pdf
+2,46,Manganese (mg/L),,unmapped,2026-10_Lakes.pdf
+1,0,Dissolved O2 (mg/L),do_mg_l,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,1,pH,ph,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,2,Conductivi ty (&micro; mho/cm),conductivity_umho_cm,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,3,BOD (mg/L),bod_mg_l,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,4,Nitrate (mg/L),nitrate_n_mg_l,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,5,Fecal N Coliform (MPN/100m l),fecal_coliform_mpn_100ml,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,6,Total Coliform (MPN/100ml)),total_coliform_mpn_100ml,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,7,Carbona te (CO3- (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,8,Bicarbon ate (HCO3-) (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,9,Turbidi ty (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,10,Phenolphth alein Alkalinity (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,11,Total Alkalinity (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,12,Chlorides (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,13,COD (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,14,Ammon ical-N (mg/L),ammonical_n_mg_l,words-regex,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,15,Total Hardn ess (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,16,Ca as CaCo3 (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,17,Mg as CaCo3 (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,18,Sulphate (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,19,Sodium (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,20,Total Dissolved Solids (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,21,Phosph ate (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,22,Boron (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,23,Potassi um (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,24,Fluoride (mg/L),,words-unmapped,296b2e95-496a-45a7-bcbf-1c4f5de0abcc.pdf
+1,0,STN Code,stn_code,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,1,Sampling Month,sampling_month,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,2,Name Of Monitoring Location,station_name,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,3,Use Based Class,use_class,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,4,Temperature,temperature_c,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,6,pH,ph,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,7,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,10,NitriteN (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,11,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,12,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,13,Fecal Streptococci (MPN/ 100ml),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,16,Saprobit y Index,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,17,Diversity Index,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,18,Turbidity (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,19,Phenolpht halein Alkalinity (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,20,Total Alkalinity (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,21,Chlorides (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,22,COD (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,24,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,25,Total Hardness (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,26,Ca as CaCo3 (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,27,Ca (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,28,Mg as CaCo3 (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,29,Mg (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,30,Sulphate (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,31,Sodium (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,32,Total Dissolved Solids (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,33,Total Suspended Solids (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,34,Phosphate (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,35,Boron (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,36,Potassium (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,37,Fluoride (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,38,Sodium Percentage,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,39,SAR,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,40,Ortho Phosphate (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,0,STN Code,stn_code,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,1,Sampling Month,sampling_month,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,2,Name Of Monitoring Location,station_name,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,3,Use Based Class,use_class,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,4,Temperature,temperature_c,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,5,Dissolved O2 (mg/L),do_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,6,pH,ph,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,7,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,8,BOD (mg/L),bod_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,9,NitrateN (mg/L),nitrate_n_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,10,NitriteN (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,11,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,12,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,13,Fecal Streptococci (MPN/ 100ml),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,14,Carbonate (CO3-) (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,15,Bicarbonate (HCO3-) (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,16,Saprobit y Index,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,17,Diversity Index,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,18,Turbidity (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,19,Phenolpht halein Alkalinity (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,20,Total Alkalinity (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,21,Chlorides (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,22,COD (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,23,Total Kjeldahl Nitrogen (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,24,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,25,Total Hardness (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,26,Ca as CaCo3 (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,27,Ca (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,28,Mg as CaCo3 (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,29,Mg (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,30,Sulphate (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,31,Sodium (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,32,Total Dissolved Solids (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,33,Total Suspended Solids (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,34,Phosphate (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,35,Boron (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,36,Potassium (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,37,Fluoride (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,38,Sodium Percentage,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,39,SAR,,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+2,40,Ortho Phosphate (mg/L),,unmapped,3a5c1998-6d94-48e1-a0ec-1c920c7517f1.pdf
+1,0,NSlo.,sl_no,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,1,CSoTdNe,stn_code,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,2,Name Of Monitoring Location,station_name,regex,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,3,Use Based Class,use_class,regex,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,4,Traetmupree,temperature_c,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,5,OD2is (smolgv/eLd),do_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,6,pH,ph,regex,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,7,(&Cmoicnrdou;mcthivoit/cym ),conductivity_umho_cm,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,8,(BmOg/DL),bod_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,9,N(mitrga/tLe)N,nitrate_n_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,10,F(eMcaPl NC/o10li0fomrlm),fecal_coliform_mpn_100ml,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,11,T(oMtaPlN C/1o0li0fmorlm),total_coliform_mpn_100ml,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,12,Fe(cMal PSNtr/e1p0t0omcol)cci,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,13,(CCOa3r-b)o (nmagte/L ),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,14,(HBCiOca3r-b)o (nmagte/L ),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,15,T u(mrbgid/Lit)y,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,16,Ph en o l pnl/i h t h a lei A (lmk a g Ln i) ty,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,17,A l(kT mao glti/ anL li t)y,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,18,C h(mlogr/iLde)s,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,19,(mCOg/DL),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,20,NTiotrtoagl eKnj (emldga/hLl),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,21,Am m(mogn/iLca)l-N,ammonical_n_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,22,H (aT mrodg tn/ a Lel s)s,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,23,Ca a(ms gC/aLC)o3,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,24,Ca,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,25,C( M mag gC /oa L s3),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,26,Mg,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,27,S u(mlpgh/aLt)e,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,28,S(modgi/uLm),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,29,TSootalild Ds i(smsogl/vLe)d,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,30,ToStoalli dSsu (smpegn/Ld)ed,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,31,Ph(mosgp/hLa)te,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,32,(Bmogr/oLn),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,33,Po(mtagss/Liu)m,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,34,F(lmuogr/Lid)e,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,35,PeSrocdeinutmag e,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,36,SAR,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,37,Free Aasm Nmonia,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,38,Ph( O morsgpt / hhL oa) te,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,0,NSlo.,sl_no,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,1,CSoTdNe,stn_code,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,2,Name Of Monitoring Location,station_name,regex,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,3,Use Based Class,use_class,regex,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,4,Traetmupree,temperature_c,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,5,OD2is (smolgv/eLd),do_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,6,pH,ph,regex,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,7,(&Cmoicnrdou;mcthivoit/cym ),conductivity_umho_cm,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,8,(BmOg/DL),bod_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,9,N(mitrga/tLe)N,nitrate_n_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,10,F(eMcaPl NC/o10li0fomrlm),fecal_coliform_mpn_100ml,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,11,T(oMtaPlN C/1o0li0fmorlm),total_coliform_mpn_100ml,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,12,Fe(cMal PSNtr/e1p0t0omcol)cci,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,13,(CCOa3r-b)o (nmagte/L ),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,14,(HBCiOca3r-b)o (nmagte/L ),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,15,T u(mrbgid/Lit)y,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,16,Ph en o l pnl/i h t h a lei A (lmk a g Ln i) ty,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,17,A l(kT mao glti/ anL li t)y,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,18,C h(mlogr/iLde)s,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,19,(mCOg/DL),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,20,NTiotrtoagl eKnj (emldga/hLl),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,21,Am m(mogn/iLca)l-N,ammonical_n_mg_l,anagram,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,22,H (aT mrodg tn/ a Lel s)s,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,23,Ca a(ms gC/aLC)o3,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,24,Ca,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,25,C( M mag gC /oa L s3),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,26,Mg,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,27,S u(mlpgh/aLt)e,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,28,S(modgi/uLm),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,29,TSootalild Ds i(smsogl/vLe)d,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,30,ToStoalli dSsu (smpegn/Ld)ed,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,31,Ph(mosgp/hLa)te,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,32,(Bmogr/oLn),,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,33,Po(mtagss/Liu)m,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,34,F(lmuogr/Lid)e,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,35,PeSrocdeinutmag e,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,36,SAR,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,37,Free Aasm Nmonia,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+2,38,Ph( O morsgpt / hhL oa) te,,unmapped,4ce34d28-3057-4737-9295-9a18a2e33ed7.pdf
+1,0,Sl. No.,sl_no,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,1,STN Code,stn_code,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,2,Name Of Monitoring Location,station_name,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,3,Use Based Class,use_class,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,5,pH,ph,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,6,Conductivity (&micro;mho /cm),conductivity_umho_cm,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,8,NitrateN (mg/L),nitrate_n_mg_l,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,9,NitriteN (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,10,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,11,Total Coliform (MPN/100 ml),total_coliform_mpn_100ml,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,12,Fecal Streptococci (MPN/100ml),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,15,Turbidity (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,16,Phenolpht halein Alkalinity (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,18,Chlorides (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,19,COD (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,21,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,22,Total Hardness (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,24,Ca as Ca (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,26,Mg as Ca (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,27,Sulphate (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,28,Sodium (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,31,Phosphate (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,32,Boron (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,33,Potassium (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,34,Fluoride (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,35,Sodium Percentage,,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,36,SAR,,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,4e3c1f9f-146b-4243-bf8a-9abed97731d9.pdf
+1,0,STN Code,stn_code,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,1,Name Of Monitoring Location,station_name,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,2,Use Based Class,use_class,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,3,Temperature in o C,temperature_c,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,5,pH,ph,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,6,Conductivity (micro;mho/c m),conductivity_umho_cm,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,8,NitrateN (mg/L),nitrate_n_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,9,NitriteN (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,10,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,11,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,12,Fecal Streptococci (MPN/100ml),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,15,Turbidity (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,16,Phenolpht halein Alkalinity (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,18,Chlorides (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,19,COD (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,21,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,22,Total Hardness (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,24,Ca,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,26,Mg,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,27,Sulphate (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,28,Sodium (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,31,Phosphate (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,32,Boron (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,33,Potassium (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,34,Fluoride (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,35,Sodium Percentage,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,36,SAR,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,0,STN Code,stn_code,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,1,Name Of Monitoring Location,station_name,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,2,Use Based Class,use_class,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,3,Temperature in o C,temperature_c,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,4,Dissolved O2 (mg/L),do_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,5,pH,ph,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,6,Conductivity (micro;mho/c m),conductivity_umho_cm,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,7,BOD (mg/L),bod_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,8,NitrateN (mg/L),nitrate_n_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,9,NitriteN (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,10,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,11,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,12,Fecal Streptococci (MPN/100ml),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,13,Carbonate (CO3-) (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,14,Bicarbonate (HCO3-) (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,15,Turbidity (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,16,Phenolpht halein Alkalinity (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,17,Total Alkalinity (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,18,Chlorides (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,19,COD (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,21,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,22,Total Hardness (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,23,Ca as CaCo3 (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,24,Ca,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,25,Mg as CaCo3 (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,26,Mg,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,27,Sulphate (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,28,Sodium (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,29,Total Dissolved Solids (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,30,Total Suspended Solids (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,31,Phosphate (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,32,Boron (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,33,Potassium (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,34,Fluoride (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,35,Sodium Percentage,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,36,SAR,,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+2,37,Ortho Phosphate (mg/L),,unmapped,4e6cbd6e-40f9-47ac-91cb-08911a2ac0cc.pdf
+1,0,STN Code,stn_code,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,1,Sampling Month,sampling_month,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,2,Name Of Monitoring Location,station_name,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,3,Use Based Class,use_class,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,4,Temperature °C,temperature_c,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,6,pH,ph,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,7,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,10,NitriteN (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,11,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,12,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,13,Fecal Streptoco cci (MPN/ 100ml),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,16,Turbidity NTU,,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,17,Phenolpht halein Alkalinity (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,18,Total Alkalinit y (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,19,Chlorides (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,20,COD (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,23,Total Hardness (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,25,Ca (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,27,Mg (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,28,Sodium (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,31,Phosphate (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,32,Boron (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,33,Potassium (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,34,Fluoride (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,35,Sodium Percentage,,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,36,SAR,,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,52d22032-4d61-4815-9ed5-876992757eed.pdf
+1,0,CSoTdNe,stn_code,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,1,SaMmopnltinhg,sampling_month,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,2,Name Of Monitoring Location,station_name,regex,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,3,Use Based Class,use_class,regex,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,4,Tetmurpeera,temperature_c,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,5,OD2is (smolgv/eLd),do_mg_l,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,6,pH,ph,regex,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,7,(&Cmoicnrdou;cmtihvoit/cym ),conductivity_umho_cm,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,8,(mBOg/DL ),bod_mg_l,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,9,N(imtrga/tLeN),nitrate_n_mg_l,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,10,F(MecaPlN C/1o0li0fomrlm),fecal_coliform_mpn_100ml,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,11,T(MotaPlN C/1o0li0fomrlm),total_coliform_mpn_100ml,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,12,Fe(cMal PSNtr/e1p0t0omcol)cci,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,13,(CCOa3r-b)o (nmagte/L ),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,14,(HBCicOa3rb-)o (nmatge/L),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,15,T (umrbgi/dLit)y,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,16,APlhkeanlionlipthy t(hmalge/iLn),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,17,Tota(l mAglk/La)linity,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,18,C h(mlogri/dLe)s,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,19,(mCOg/DL ),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,20,NTitortoagl eKnj e(mldga/hLl ),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,21,Am m(mogn/iLca)l-N,ammonical_n_mg_l,anagram,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,22,H a( T mrdo gnt / a Lels )s,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,23,Ca a(ms Cg/aLC)o3,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,24,Ca,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,25,C( M magCg / aoL s3),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,26,Mg,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,27,S(umlpgh/Lat)e,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,28,S(modgi/uLm),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,29,TSootalild Ds i(smsogl/vLe)d,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,30,ToStoalli dSsu (smpegn/Lde)d,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,31,Ph(mosgp/hLa)te,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,32,(Bmogro/Ln),,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,33,Po (tmasgs/iLu)m,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,34,F (lmuogr/iLd)e,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,35,PeSrocdeinutmag e,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,36,SAR,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,37,Ortho ( mPhgo/Lsp)hate,,unmapped,536d75ae-c5bf-43b2-8c49-023461c08972.pdf
+1,0,Sl. No.,sl_no,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,1,STN Code,stn_code,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,2,Sampling Month,sampling_month,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,3,-me Of Monitoring Location,station_name,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,4,Use Based Class,use_class,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,5,Temperature ( oC),temperature_c,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,6,Dissolved O2 (mg/L),do_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,7,pH,ph,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,8,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,9,BOD (mg/L),bod_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,10,NitrateN (mg/L),nitrate_n_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,11,NitriteN (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,12,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,13,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,14,Fecal Streptoco cci (MPN/10 0ml),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,15,Carbo-te (CO3-) (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,16,Bicarbo-te (HCO3-) (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,17,Turbidity (NTU),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,18,Phenolph thalein Alkalinity (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,19,Total Alkalinity (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,20,Chlorides (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,21,COD (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,23,Ammonical -N (mg/L),ammonical_n_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,24,Total Hardness (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,25,Ca as CaCO3 (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,26,Ca (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,27,Mg as CaCO3 (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,28,Mg (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,29,Sulphate (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,30,Sodium (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,31,Total Dissolved Solids (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,32,Total Suspended Solids (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,33,Phosphate (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,34,Boron (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,35,Potassium (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,36,Fluoride (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,37,Sodium Percentage %,,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,38,SAR,,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,39,Ortho Phosphate (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,0,Sl. No.,sl_no,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,1,STN Code,stn_code,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,2,Sampling Month,sampling_month,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,3,-me Of Monitoring Location,station_name,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,4,Use Based Class,use_class,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,5,Temperature ( oC),temperature_c,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,6,Dissolved O2 (mg/L),do_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,7,pH,ph,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,8,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,9,BOD (mg/L),bod_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,10,NitrateN (mg/L),nitrate_n_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,11,NitriteN (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,12,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,13,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,14,Fecal Streptoco cci (MPN/10 0ml),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,15,Carbo-te (CO3-) (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,16,Bicarbo-te (HCO3-) (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,17,Turbidity (NTU),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,18,Phenolph thalein Alkalinity (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,19,Total Alkalinity (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,20,Chlorides (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,21,COD (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,23,Ammonical -N (mg/L),ammonical_n_mg_l,regex,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,24,Total Hardness (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,25,Ca as CaCO3 (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,26,Ca (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,27,Mg as CaCO3 (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,28,Mg (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,29,Sulphate (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,30,Sodium (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,31,Total Dissolved Solids (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,32,Total Suspended Solids (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,33,Phosphate (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,34,Boron (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,35,Potassium (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,36,Fluoride (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,37,Sodium Percentage %,,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,38,SAR,,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+2,39,Ortho Phosphate (mg/L),,unmapped,539b6873-37a7-4479-abed-44999a923f4b.pdf
+1,0,STN Code,stn_code,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,1,Name Of Monitoring Location,station_name,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,2,Use Based Class,use_class,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,3,Temperature ˚C,temperature_c,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,5,pH,ph,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,6,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,8,NitrateN (mg/L),nitrate_n_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,9,NitriteN (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,10,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,11,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,12,Fecal Streptococci (MPN/100ml),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,15,Turbidity (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,16,Phenolpht halein Alkalinity (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,18,Chlorides (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,19,COD (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,21,Ammonical-N (mg/L),ammonical_n_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,22,Total Hardness (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,24,Ca,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,26,Mg,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,27,Sulphate (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,28,Sodium (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,31,Phosphate (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,32,Boron (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,33,Potassium (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,34,Fluoride (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,35,Sodium Percentage,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,36,SAR,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,0,STN Code,stn_code,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,1,Name Of Monitoring Location,station_name,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,2,Use Based Class,use_class,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,3,Temperature ˚C,temperature_c,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,4,Dissolved O2 (mg/L),do_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,5,pH,ph,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,6,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,7,BOD (mg/L),bod_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,8,NitrateN (mg/L),nitrate_n_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,9,NitriteN (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,10,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,11,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,12,Fecal Streptococci (MPN/100ml),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,13,Carbonate (CO3-) (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,14,Bicarbonate (HCO3-) (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,15,Turbidity (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,16,Phenolpht halein Alkalinity (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,17,Total Alkalinity (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,18,Chlorides (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,19,COD (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,21,Ammonical-N (mg/L),ammonical_n_mg_l,regex,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,22,Total Hardness (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,23,Ca as CaCo3 (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,24,Ca,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,25,Mg as CaCo3 (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,26,Mg,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,27,Sulphate (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,28,Sodium (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,29,Total Dissolved Solids (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,30,Total Suspended Solids (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,31,Phosphate (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,32,Boron (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,33,Potassium (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,34,Fluoride (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,35,Sodium Percentage,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,36,SAR,,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+2,37,Ortho Phosphate (mg/L),,unmapped,67a93023-0eb3-44c5-abaa-7445f714dafd.pdf
+1,0,Sl.No,sl_no,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,1,"TN Code""",stn_code,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,2,Name Of Monitoring Location,station_name,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,3,Use Based Class,use_class,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,5,pH,ph,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,6,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,8,Nitrate as N (mg/L),nitrate_n_mg_l,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,9,Fecal Coliform (MPN/100ml ),fecal_coliform_mpn_100ml,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,10,Total Coliform (MPN/100ml ),total_coliform_mpn_100ml,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,11,Fecal Streptococci (MPN/100ml),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,12,Carbonate (CO3-) (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,13,Bicarbonate (HCO3-) (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,14,Turbidit y (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,15,Phenolphthalei n Alkalinity (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,16,Total Alkalinit y (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,17,Chloride s (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,18,COD (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,19,Ammonic al- N (mg/L),ammonical_n_mg_l,regex,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,20,Total Hardness (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,21,Ca as CaCo3 (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,22,Mg as CaCo3 (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,23,Sulphate (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,24,Sodium (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,25,Total Dissolved Solids (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,26,Phosphate (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,27,Boron (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,28,Potassium (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,29,Fluori de (mg/L),,unmapped,69068e64-3e95-4c95-ad6c-f869cb9ddde1.pdf
+1,0,STN Code,stn_code,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,1,Sampling Month,sampling_month,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,2,Name Of Monitoring Location,station_name,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,3,Use Based Class,use_class,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,4,Temperat ure °C,temperature_c,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,6,pH,ph,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,7,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,10,NitriteN (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,11,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,12,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,13,Fecal Streptoco cci (MPN/ 100ml),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,16,Turbidity NTU,,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,17,Phenolpht halein Alkalinity (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,19,Chlorides (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,20,COD (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,23,Total Hardness (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,25,Ca (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,27,Mg (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,28,Sulphate (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,29,Sodium (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,32,Phosphate (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,33,Boron (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,34,Potassium (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,35,Fluoride (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,36,Sodium Percentage,,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,37,SAR,,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,39,Cadmium (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,40,Copper (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,41,Lead (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,42,Chromium Total (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,43,Nickel (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,44,Zinc (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,45,Iron (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,46,Manganese (mg/L),,unmapped,7503e4a4-9735-4a23-a0db-a2de673aa70a.pdf
+1,0,STN Code,stn_code,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,1,Sampling Month,sampling_month,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,2,Name Of Monitoring Location,station_name,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,3,Use Based Class,use_class,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,4,Temperature,temperature_c,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,6,pH,ph,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,7,Conductivity (&micro;mho /cm),conductivity_umho_cm,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,10,NitriteN (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,11,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,12,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,13,Fecal Streptococci (MPN/100ml),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,16,Turbidity (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,17,Phenolphthale in Alkalinity (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,19,Chlorides (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,20,COD (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,22,Ammonical-N (mg/L),ammonical_n_mg_l,regex,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,23,Total Hardness (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,25,Ca,,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,27,Mg,,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,28,Sulphate (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,29,Sodium (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,32,Phosphate (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,33,Boron (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,34,Potassium (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,35,Fluoride (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,36,Sodium Percentage,,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,37,SAR,,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,7b38c1b5-fd66-449c-b0da-91754f968b69.pdf
+1,0,STN Code,stn_code,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,1,Sampling Month,sampling_month,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,2,Name Of Monitoring Location,station_name,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,3,Use Based Class,use_class,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,4,Temperat ure°C,temperature_c,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,6,pH,ph,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,7,Conductivi ty (micro;mh o/cm),conductivity_umho_cm,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,10,NitriteN (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,11,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,12,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,13,Fecal Streptoco cci (MPN/10 0ml),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,16,Turbidity NTU,,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,17,Phenolpht halein Alkalinity (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,19,Chlorides (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,20,COD (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,23,Total Hardness (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,25,Calcium as Ca (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,27,Magnesiu m as Mg (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,28,Sulphate (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,29,Sodium (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,32,Phosphate (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,33,Boron (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,34,Potassium (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,35,Fluoride (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,36,Sodium Percentage,,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,37,SAR,,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,90991547-665b-4d79-8cce-68143b1de104.pdf
+1,0,CSTodNe,stn_code,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,1,Name OLof cMatoinointoring,station_name,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,2,Use Based Class,use_class,regex,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,3,DOi2s s(omlvge/Ld),do_mg_l,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,4,pH,ph,regex,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,5,(&Cmoincdrou;cmtihvoit/yc m),conductivity_umho_cm,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,6,(BmOg/DL ),bod_mg_l,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,7,N(imtragt/LeN),nitrate_n_mg_l,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,8,F(eMcaPl NC/o1l0if0omrml),fecal_coliform_mpn_100ml,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,9,T(oMtaPl NC/o1l0if0omrml),total_coliform_mpn_100ml,anagram,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,10,Fe(cMal PSNtr/e1p0t0omcol)cci,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,11,Carbonate (CO3-) (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,12,Bicarb)o n(matge/ L(H)CO3-,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,13,Turbidity (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,14,Phenolphth(malge/iLn )Alkalinity,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,15,Total Alkalinity (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,16,Chlorides (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,17,COD (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,18,NTiotrtoagl eKnj e(lmdagh/Ll ),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,19,Ammonical-N (mg/L),ammonical_n_mg_l,regex,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,20,Total( mHga/rLd)ness,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,21,Ca a(ms gC/aLC)o3,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,22,Mg as CaCo3 (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,23,Sulphate (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,24,Sodium (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,25,ToStoalli dDs i(smsogl/vLe)d,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,26,ToStoalli dSsu s(mpegn/Lde)d,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,27,Phosphate (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,28,Boron (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,29,Po(tmasgs/Liu)m,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,30,Fluoride (mg/L),,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,31,PeSrocdeinutmag e,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,32,SAR,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,33,Ortho( mPhgo/Lsp)hate,,unmapped,98b0790e-8f68-46e6-9c20-f2da979f2fbc.pdf
+1,0,Sl. No,sl_no,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,1,STN Code,stn_code,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,2,Name Of Monitoring Location,station_name,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,3,Use Based Class,use_class,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,4,Dissolved O2 (mg/L),do_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,5,pH,ph,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,6,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,7,BOD (mg/L),bod_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,8,NitrateN (mg/L),nitrate_n_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,9,NitriteN (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,10,Fecal Coliform (MPN/100 ml),fecal_coliform_mpn_100ml,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,11,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,12,Fecal Streptococci (MPN/100ml),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,15,Turbidity (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,16,Phenolpht halein Alkalinity (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,18,Chlorides (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,19,COD (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,21,Ammonical-N (mg/L),ammonical_n_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,22,Total Hardness (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,24,Ca as Ca (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,26,Mg as Ca (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,27,Sulphate (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,28,Sodium (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,31,Phosphate (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,32,Boron (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,33,Potassium (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,34,Fluoride (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,35,Sodium Percentage,,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,36,SAR,,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,0,Sl. No,sl_no,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,1,STN Code,stn_code,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,2,Name Of Monitoring Location,station_name,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,3,Use Based Class,use_class,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,4,Dissolved O2 (mg/L),do_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,5,pH,ph,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,6,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,7,BOD (mg/L),bod_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,8,NitrateN (mg/L),nitrate_n_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,9,NitriteN (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,10,Fecal Coliform (MPN/100 ml),fecal_coliform_mpn_100ml,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,11,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,12,Fecal Streptococci (MPN/100ml),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,13,Carbonate (CO3-) (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,14,Bicarbonate (HCO3-) (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,15,Turbidity (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,16,Phenolpht halein Alkalinity (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,17,Total Alkalinity (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,18,Chlorides (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,19,COD (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,21,Ammonical-N (mg/L),ammonical_n_mg_l,regex,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,22,Total Hardness (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,23,Ca as CaCo3 (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,24,Ca as Ca (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,25,Mg as CaCo3 (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,26,Mg as Ca (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,27,Sulphate (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,28,Sodium (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,29,Total Dissolved Solids (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,30,Total Suspended Solids (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,31,Phosphate (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,32,Boron (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,33,Potassium (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,34,Fluoride (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,35,Sodium Percentage,,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,36,SAR,,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+2,37,Ortho Phosphate (mg/L),,unmapped,a0c02ed3-28a8-444d-9370-dff8e1be246b.pdf
+1,0,STN Code,stn_code,regex,aug_2025.pdf
+1,1,Sampling Month,sampling_month,regex,aug_2025.pdf
+1,2,Name Of Monitoring Location,station_name,regex,aug_2025.pdf
+1,3,Use Based Class,use_class,regex,aug_2025.pdf
+1,4,Temperature°C,temperature_c,regex,aug_2025.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,aug_2025.pdf
+1,6,pH,ph,regex,aug_2025.pdf
+1,7,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,aug_2025.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,aug_2025.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,aug_2025.pdf
+1,10,NitriteN (mg/L),,unmapped,aug_2025.pdf
+1,11,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,aug_2025.pdf
+1,12,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,aug_2025.pdf
+1,13,F e c a l Stre p t o c o cci (MPN/100ml),,unmapped,aug_2025.pdf
+1,14,Carbonate (CO3- ) (mg/L),,unmapped,aug_2025.pdf
+1,15,Bicarbon ate (HCO3-) (mg/L),,unmapped,aug_2025.pdf
+1,16,Turbidity NTU,,unmapped,aug_2025.pdf
+1,17,Phenolphthalein Alkalinity (mg/L),,unmapped,aug_2025.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,aug_2025.pdf
+1,19,Chlorides (mg/L),,unmapped,aug_2025.pdf
+1,20,COD (mg/L),,unmapped,aug_2025.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,aug_2025.pdf
+1,22,Ammonical-N (mg/L),ammonical_n_mg_l,regex,aug_2025.pdf
+1,23,Total Hardness (mg/L),,unmapped,aug_2025.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,aug_2025.pdf
+1,25,Ca (mg/L),,unmapped,aug_2025.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,aug_2025.pdf
+1,27,Mg (mg/L),,unmapped,aug_2025.pdf
+1,28,Sulphate (mg/L),,unmapped,aug_2025.pdf
+1,29,Sodium (mg/L),,unmapped,aug_2025.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,aug_2025.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,aug_2025.pdf
+1,32,Phosphate (mg/L),,unmapped,aug_2025.pdf
+1,33,Boron (mg/L),,unmapped,aug_2025.pdf
+1,34,Potassium (mg/L),,unmapped,aug_2025.pdf
+1,35,Fluoride (mg/L),,unmapped,aug_2025.pdf
+1,36,Sodium Percentage,,unmapped,aug_2025.pdf
+1,37,SAR,,unmapped,aug_2025.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,aug_2025.pdf
+1,0,CSTodNe,stn_code,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,1,SaMmopnlitnhg,sampling_month,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,2,Name OLof cMatoionnitoring,station_name,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,3,UseC Blaasssed,use_class,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,4,OD2is s(omlvge/Ld ),do_mg_l,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,5,pH,ph,regex,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,6,(&Cmoincrdou;cmtihvoit/yc m),conductivity_umho_cm,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,7,(BmOg/DL ),bod_mg_l,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,8,N(imtrga/tLeN),nitrate_n_mg_l,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,9,Fe(McaPl NC/o1l0if0omrml),fecal_coliform_mpn_100ml,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,10,(MCPoT Nloif/ t 1oa 0rlm 0m l),total_coliform_mpn_100ml,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,11,Fec(aMl PSNtr/e1p0t0omcol)cci,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,12,(CCOa3r-b)o (nmatge/L ),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,13,(HBCicOa3r-b)o (nmatge/ L),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,14,Water Qual Tu(mrbgi/dLit)y,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,15,ity Data of Bengaluru lakes for the APlhkeanloinlpithyt h(malge/iLn ),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,16,Month of December AlkaliTnoittya l( mg/L),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,17,- 2023 Ch(mlogr/iLde)s,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,18,(CmOg/DL ),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,19,NTitortoagl eKnj e(lmdagh/Ll ),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,20,Am m(mogn/iLca)l-N,ammonical_n_mg_l,anagram,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,21,HardnTeostsa (l mg/L),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,22,Ca a(ms Cg/aLC)o3,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,23,Mg (ams gC/LaC)o3,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,24,S u(mlpgh/aLt)e,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,25,S(omdgiu/Lm),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,26,ToStoalli dDs i(smsoglv/Le)d,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,27,ToStoalli dSsu s(mpegn/dLe)d,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,28,Ph(omspgh/La)te,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,29,(Bmogro/Ln),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,30,Po(tmasgs/iLu)m,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,31,F(lumogr/iLde),,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,32,PeSrocdeinutmag e,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,33,SAR,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,34,Ortho( mPhgo/Lsp)hate,,unmapped,c029f5ea-71a8-4495-ac86-85345696db2a.pdf
+1,0,STN Code,stn_code,regex,Dec 2025.pdf
+1,1,Sampling Month,sampling_month,regex,Dec 2025.pdf
+1,2,Name Of Monitoring Location,station_name,regex,Dec 2025.pdf
+1,3,Use Based Class,use_class,regex,Dec 2025.pdf
+1,4,Temperature C0,temperature_c,regex,Dec 2025.pdf
+1,5,Dissolv ed O2 (mg/L),do_mg_l,regex,Dec 2025.pdf
+1,6,pH,ph,regex,Dec 2025.pdf
+1,7,Conductivi ty (&micro;m ho/cm),conductivity_umho_cm,regex,Dec 2025.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,Dec 2025.pdf
+1,9,Nitrate N (mg/L),nitrate_n_mg_l,regex,Dec 2025.pdf
+1,10,Nitrite N (mg/L),,unmapped,Dec 2025.pdf
+1,11,Fecal Colifor m (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,Dec 2025.pdf
+1,12,Total Colifor m (MPN/ 100ml),total_coliform_mpn_100ml,regex,Dec 2025.pdf
+1,13,Carbon ate (CO3-) (mg/L),,unmapped,Dec 2025.pdf
+1,14,Bicarb onate (HCO3- ) (mg/L),,unmapped,Dec 2025.pdf
+1,15,Turbid ity NTU,,unmapped,Dec 2025.pdf
+1,16,Phenol phthale in Alkalin ity,,unmapped,Dec 2025.pdf
+1,17,Total Alkalin ity (mg/L),,unmapped,Dec 2025.pdf
+1,18,Chlorid es (mg/L),,unmapped,Dec 2025.pdf
+1,19,COD (mg/L),,unmapped,Dec 2025.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,Dec 2025.pdf
+1,21,Ammoni cal-N (mg/L),ammonical_n_mg_l,regex,Dec 2025.pdf
+1,22,Total Hardne ss (mg/L),,unmapped,Dec 2025.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,Dec 2025.pdf
+1,24,Ca,,unmapped,Dec 2025.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,Dec 2025.pdf
+1,26,Mg,,unmapped,Dec 2025.pdf
+1,27,Sulphate (mg/L),,unmapped,Dec 2025.pdf
+1,28,Sodium (mg/L),,unmapped,Dec 2025.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,Dec 2025.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,Dec 2025.pdf
+1,31,Phosphate (mg/L),,unmapped,Dec 2025.pdf
+1,32,Boron (mg/L),,unmapped,Dec 2025.pdf
+1,33,Potassi um (mg/L),,unmapped,Dec 2025.pdf
+1,34,Fluoride (mg/L),,unmapped,Dec 2025.pdf
+1,35,Sodium Percent age,,unmapped,Dec 2025.pdf
+1,36,SAR,,unmapped,Dec 2025.pdf
+1,37,Ortho Phosph ate (mg/L),,unmapped,Dec 2025.pdf
+1,0,Samplin g Month,sampling_month,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,1,Name Of Monitoring Location,station_name,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,2,Use Based Class,use_class,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,3,Dissolved O2 (mg/L),do_mg_l,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,4,pH,ph,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,5,Conductivity (&micro;mho/cm),conductivity_umho_cm,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,6,BOD (mg/L),bod_mg_l,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,7,NitrateN (mg/L),nitrate_n_mg_l,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,8,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,9,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,10,Carbonate (CO3-) (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,11,Bicarbonate (HCO3-) (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,12,Turbidity (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,13,Phenolphthalein Alkalinity (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,14,Total Alkalinity (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,15,Chlorides (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,16,COD (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,17,Ammonical-N (mg/L),ammonical_n_mg_l,regex,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,18,Total Hardness (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,19,Ca as CaCo3 (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,20,Mg as CaCo3 (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,21,Sulphate (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,22,Sodium (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,23,Total Dissolved Solids (mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,24,Ph os p h a teB (m g / L ),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,25,oron(mg/L),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,26,Po ta ss iu mFl (m g /L ),,unmapped,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,27,,,empty,eeb2287e-ab49-4928-a2a1-4d0b4ed2ab2c.pdf
+1,0,Sl.No,sl_no,regex,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,1,"""STN Code""",stn_code,regex,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,2,Name Of Monitoring Location,station_name,regex,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,3,Use Based Class,use_class,regex,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,4,Temperature,temperature_c,regex,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,5,Dis(smolgv/eLd) O2,do_mg_l,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,6,pH,ph,regex,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,7,(&mCoicnrdou;cmtihvoit/cym ),conductivity_umho_cm,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,8,(mBOg/DL ),bod_mg_l,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,9,N(imtrga/tLe)N,nitrate_n_mg_l,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,10,F (eMcaPl NC/o1l0i0fomrlm),fecal_coliform_mpn_100ml,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,11,(MCPoT Nloi/ft 1oa 0rl 0 mm l),total_coliform_mpn_100ml,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,12,(SMtrPeF Npet/1 coa 0cl 0o mccli),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,13,(CCOa3rb-)o(nmagte/L),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,14,Water Q Bi(cH( a mCr bO/ o L3n )-a)t e g,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,15,uality Data o T u(mrbgi/dLi)ty,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,16,Pf t Bh h ee an n l oe g li a pn l hu A l k a l i n i t,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,17,ru lakes for Al(km Tao glti/ a Lnli) ty,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,18,the Month of C(hmlogr/iLd)es,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,19,October (mCOg/DL ),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,20,2023 Amm(mogn/iLc)al-N,ammonical_n_mg_l,anagram,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,21,H (aT mrodg tn/ a Lel s)s,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,22,C( C maaCg a /oL s3 ),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,23,C( M magCg / aoL s3),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,24,S (umlpgh/aLt)e,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,25,S(modgi/uLm),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,26,D ( iSm Tsoso g ol t i/ la dL vl se ) d,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,27,Ph (omsgp/hLa)te,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,28,(Bmogr/oLn),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,29,Po (tmasgs/iLu)m,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,30,F (lmuogr/iLd)e,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,31,PeSrocdeinutmag e,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,32,SAR,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,33,Ph( O mosr gpt / hhL oa) te,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,34,C a(mdmg/iLu)m,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,35,C(mopgp/Le)r,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,36,(mLega/Ld ),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,37,TCotharlo (mmigu/mL),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,38,N(micgk/Lel),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,39,(mZign/Lc ),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,40,(mIrgo/nL ),,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,41,Ma(mngga/Lne)se,,unmapped,f725397f-6466-43bd-853f-f645a0f89dc6.pdf
+1,0,Sl.No,sl_no,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,1,STN Code,stn_code,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,2,Sampling Month,sampling_month,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,3,Location of Monitoring,station_name,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,4,Use Based Class,use_class,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,5,Temperature 0C,temperature_c,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,6,Dissolved O2 (mg/L),do_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,7,pH,ph,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,8,Conductivity (&micro;mh o/cm),conductivity_umho_cm,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,9,BOD (mg/L),bod_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,10,NitrateN (mg/L),nitrate_n_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,11,NitriteN (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,12,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,13,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,14,Fecal Streptococci (MPN/100ml),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,15,Carbo-te (CO3-) (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,16,Bicarbo-te (HCO3-) (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,17,Turbidity (NTU),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,18,Phenolph thalein Alkalinity (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,19,Total Alkalinity (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,20,Chlorides (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,21,COD (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,23,Ammonical- N (mg/L),ammonical_n_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,24,Total Hardness (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,25,Ca as CaCo3 (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,26,Ca (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,27,Mg as CaCo3 (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,28,Mg (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,29,Sulphate (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,30,Sodium (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,31,Total Dissolved Solids (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,32,Total Suspended Solids (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,33,Phosphate (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,34,Boron (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,35,Potassium (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,36,Fluoride (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,37,Sodium Percentage,,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,38,SAR,,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,39,Ortho Phosphate (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,0,Sl.No,sl_no,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,1,STN Code,stn_code,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,2,Sampling Month,sampling_month,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,3,Location of Monitoring,station_name,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,4,Use Based Class,use_class,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,5,Temperature 0C,temperature_c,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,6,Dissolved O2 (mg/L),do_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,7,pH,ph,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,8,Conductivity (&micro;mh o/cm),conductivity_umho_cm,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,9,BOD (mg/L),bod_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,10,NitrateN (mg/L),nitrate_n_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,11,NitriteN (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,12,Fecal Coliform (MPN/100ml),fecal_coliform_mpn_100ml,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,13,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,14,Fecal Streptococci (MPN/100ml),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,15,Carbo-te (CO3-) (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,16,Bicarbo-te (HCO3-) (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,17,Turbidity (NTU),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,18,Phenolph thalein Alkalinity (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,19,Total Alkalinity (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,20,Chlorides (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,21,COD (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,22,Total Kjeldahl Nitrogen (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,23,Ammonical- N (mg/L),ammonical_n_mg_l,regex,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,24,Total Hardness (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,25,Ca as CaCo3 (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,26,Ca (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,27,Mg as CaCo3 (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,28,Mg (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,29,Sulphate (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,30,Sodium (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,31,Total Dissolved Solids (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,32,Total Suspended Solids (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,33,Phosphate (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,34,Boron (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,35,Potassium (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,36,Fluoride (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,37,Sodium Percentage,,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,38,SAR,,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+2,39,Ortho Phosphate (mg/L),,unmapped,fa781621-ad55-45ee-bd71-02c7370fb25f.pdf
+1,0,STN Code,stn_code,regex,jul-2025.pdf
+1,1,Sampling Month,sampling_month,regex,jul-2025.pdf
+1,2,Name Of Monitoring Location,station_name,regex,jul-2025.pdf
+1,3,Use Based Class,use_class,regex,jul-2025.pdf
+1,4,Temperature° C,temperature_c,regex,jul-2025.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,jul-2025.pdf
+1,6,pH,ph,regex,jul-2025.pdf
+1,7,Conductivity (&micro;mho/ cm),conductivity_umho_cm,regex,jul-2025.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,jul-2025.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,jul-2025.pdf
+1,10,NitriteN (mg/L),,unmapped,jul-2025.pdf
+1,11,Fecal Coliform (MPN/100 ml),fecal_coliform_mpn_100ml,regex,jul-2025.pdf
+1,12,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,jul-2025.pdf
+1,13,Carbonat e (CO3-) (mg/L),,unmapped,jul-2025.pdf
+1,14,Bicarbon ate (HCO3-) (mg/L),,unmapped,jul-2025.pdf
+1,15,Turbidity NTU,,unmapped,jul-2025.pdf
+1,16,Phenolph thalein Alkalinity (mg/L),,unmapped,jul-2025.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,jul-2025.pdf
+1,18,Chlorides (mg/L),,unmapped,jul-2025.pdf
+1,19,COD (mg/L),,unmapped,jul-2025.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,jul-2025.pdf
+1,21,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,jul-2025.pdf
+1,22,Total Hardness (mg/L),,unmapped,jul-2025.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,jul-2025.pdf
+1,24,Calcium as Ca (mg/L),,unmapped,jul-2025.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,jul-2025.pdf
+1,26,Magnesiu m as Mg (mg/L),,unmapped,jul-2025.pdf
+1,27,Sulphate (mg/L),,unmapped,jul-2025.pdf
+1,28,Sodium (mg/L),,unmapped,jul-2025.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,jul-2025.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,jul-2025.pdf
+1,31,Phosphate (mg/L),,unmapped,jul-2025.pdf
+1,32,Boron (mg/L),,unmapped,jul-2025.pdf
+1,33,Potassium (mg/L),,unmapped,jul-2025.pdf
+1,34,Fluoride (mg/L),,unmapped,jul-2025.pdf
+1,35,Sodium Percentage,,unmapped,jul-2025.pdf
+1,36,SAR,,unmapped,jul-2025.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,jul-2025.pdf
+1,0,STN Code,stn_code,regex,june-2025.pdf
+1,1,Sampling Month,sampling_month,regex,june-2025.pdf
+1,2,Name Of Monitoring Location,station_name,regex,june-2025.pdf
+1,3,Use Based Class,use_class,regex,june-2025.pdf
+1,4,Temperature °C,temperature_c,regex,june-2025.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,june-2025.pdf
+1,6,pH,ph,regex,june-2025.pdf
+1,7,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,june-2025.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,june-2025.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,june-2025.pdf
+1,10,NitriteN (mg/L),,unmapped,june-2025.pdf
+1,11,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,june-2025.pdf
+1,12,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,june-2025.pdf
+1,13,Fecal Streptococci (MPN/100ml ),,unmapped,june-2025.pdf
+1,14,Carbonate (CO3-) (mg/L),,unmapped,june-2025.pdf
+1,15,Bicarbonate (HCO3-) (mg/L),,unmapped,june-2025.pdf
+1,16,Turbidity (NTU),,unmapped,june-2025.pdf
+1,17,Phenolphthal ein Alkalinity (mg/L),,unmapped,june-2025.pdf
+1,18,Total Alkalinity (mg/L),,unmapped,june-2025.pdf
+1,19,Chlorides (mg/L),,unmapped,june-2025.pdf
+1,20,COD (mg/L),,unmapped,june-2025.pdf
+1,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,june-2025.pdf
+1,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,june-2025.pdf
+1,23,Total Hardness (mg/L),,unmapped,june-2025.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,june-2025.pdf
+1,25,Ca (mg/L),,unmapped,june-2025.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,june-2025.pdf
+1,27,Mg (mg/L),,unmapped,june-2025.pdf
+1,28,Sulphate (mg/L),,unmapped,june-2025.pdf
+1,29,Sodium (mg/L),,unmapped,june-2025.pdf
+1,30,Total Dissolved Solids (mg/L),,unmapped,june-2025.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,june-2025.pdf
+1,32,Phosphate (mg/L),,unmapped,june-2025.pdf
+1,33,Boron (mg/L),,unmapped,june-2025.pdf
+1,34,Potassium (mg/L),,unmapped,june-2025.pdf
+1,35,Fluoride (mg/L),,unmapped,june-2025.pdf
+1,36,Sodium Percentage,,unmapped,june-2025.pdf
+1,37,SAR,,unmapped,june-2025.pdf
+1,38,Ortho Phosphate (mg/L),,unmapped,june-2025.pdf
+2,0,STN Code,stn_code,regex,june-2025.pdf
+2,1,Sampling Month,sampling_month,regex,june-2025.pdf
+2,2,Name Of Monitoring Location,station_name,regex,june-2025.pdf
+2,3,Use Based Class,use_class,regex,june-2025.pdf
+2,4,Temperature °C,temperature_c,regex,june-2025.pdf
+2,5,Dissolved O2 (mg/L),do_mg_l,regex,june-2025.pdf
+2,6,pH,ph,regex,june-2025.pdf
+2,7,Conductivity (&micro;mho/c m),conductivity_umho_cm,regex,june-2025.pdf
+2,8,BOD (mg/L),bod_mg_l,regex,june-2025.pdf
+2,9,NitrateN (mg/L),nitrate_n_mg_l,regex,june-2025.pdf
+2,10,NitriteN (mg/L),,unmapped,june-2025.pdf
+2,11,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,june-2025.pdf
+2,12,Total Coliform (MPN/100ml),total_coliform_mpn_100ml,regex,june-2025.pdf
+2,13,Fecal Streptococci (MPN/100ml ),,unmapped,june-2025.pdf
+2,14,Carbonate (CO3-) (mg/L),,unmapped,june-2025.pdf
+2,15,Bicarbonate (HCO3-) (mg/L),,unmapped,june-2025.pdf
+2,16,Turbidity (NTU),,unmapped,june-2025.pdf
+2,17,Phenolphthal ein Alkalinity (mg/L),,unmapped,june-2025.pdf
+2,18,Total Alkalinity (mg/L),,unmapped,june-2025.pdf
+2,19,Chlorides (mg/L),,unmapped,june-2025.pdf
+2,20,COD (mg/L),,unmapped,june-2025.pdf
+2,21,Total Kjeldahl Nitrogen (mg/L),,unmapped,june-2025.pdf
+2,22,Ammonic al-N (mg/L),ammonical_n_mg_l,regex,june-2025.pdf
+2,23,Total Hardness (mg/L),,unmapped,june-2025.pdf
+2,24,Ca as CaCo3 (mg/L),,unmapped,june-2025.pdf
+2,25,Ca (mg/L),,unmapped,june-2025.pdf
+2,26,Mg as CaCo3 (mg/L),,unmapped,june-2025.pdf
+2,27,Mg (mg/L),,unmapped,june-2025.pdf
+2,28,Sulphate (mg/L),,unmapped,june-2025.pdf
+2,29,Sodium (mg/L),,unmapped,june-2025.pdf
+2,30,Total Dissolved Solids (mg/L),,unmapped,june-2025.pdf
+2,31,Total Suspended Solids (mg/L),,unmapped,june-2025.pdf
+2,32,Phosphate (mg/L),,unmapped,june-2025.pdf
+2,33,Boron (mg/L),,unmapped,june-2025.pdf
+2,34,Potassium (mg/L),,unmapped,june-2025.pdf
+2,35,Fluoride (mg/L),,unmapped,june-2025.pdf
+2,36,Sodium Percentage,,unmapped,june-2025.pdf
+2,37,SAR,,unmapped,june-2025.pdf
+2,38,Ortho Phosphate (mg/L),,unmapped,june-2025.pdf
+1,0,STN Code,stn_code,regex,sept_2025.pdf
+1,1,Sampling Month,sampling_month,regex,sept_2025.pdf
+1,2,Name Of Monitoring Location,station_name,regex,sept_2025.pdf
+1,3,Use Based Class,use_class,regex,sept_2025.pdf
+1,4,Temper ature°C,temperature_c,regex,sept_2025.pdf
+1,5,Dissolve d O2 (mg/L),do_mg_l,regex,sept_2025.pdf
+1,6,pH,ph,regex,sept_2025.pdf
+1,7,Conductivi ty (&micro; mho/cm),conductivity_umho_cm,regex,sept_2025.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,sept_2025.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,sept_2025.pdf
+1,10,NitriteN (mg/L),,unmapped,sept_2025.pdf
+1,11,Fecal Coliform (MPN/10 0ml),fecal_coliform_mpn_100ml,regex,sept_2025.pdf
+1,12,Total Coliform (MPN/10 0ml),total_coliform_mpn_100ml,regex,sept_2025.pdf
+1,13,Fecal S tr e p t o c o c ci (MPN/ 100ml),,unmapped,sept_2025.pdf
+1,14,Carbon ate (CO3-) (mg/L),,unmapped,sept_2025.pdf
+1,15,Bicarb onate (HCO3- ) (mg/L),,unmapped,sept_2025.pdf
+1,16,Turbid ity NTU,,unmapped,sept_2025.pdf
+1,17,Phenol phthale in Alkalin ity (mg/L),,unmapped,sept_2025.pdf
+1,18,Total Alkalin ity (mg/L),,unmapped,sept_2025.pdf
+1,19,Chlori des (mg/L),,unmapped,sept_2025.pdf
+1,20,COD (mg/L),,unmapped,sept_2025.pdf
+1,21,Total Kjelda hl Nitroge n (mg/L),,unmapped,sept_2025.pdf
+1,22,Ammo nical-N (mg/L),ammonical_n_mg_l,regex,sept_2025.pdf
+1,23,Total Hardn ess (mg/L),,unmapped,sept_2025.pdf
+1,24,Ca as CaCo3 (mg/L),,unmapped,sept_2025.pdf
+1,25,Ca (mg/L),,unmapped,sept_2025.pdf
+1,26,Mg as CaCo3 (mg/L),,unmapped,sept_2025.pdf
+1,27,Mg (mg/L),,unmapped,sept_2025.pdf
+1,28,Sulpha te (mg/L),,unmapped,sept_2025.pdf
+1,29,Sodium (mg/L),,unmapped,sept_2025.pdf
+1,30,Total Dissolv ed Solids (mg/L),,unmapped,sept_2025.pdf
+1,31,Total Suspended Solids (mg/L),,unmapped,sept_2025.pdf
+1,32,Phosphate (mg/L),,unmapped,sept_2025.pdf
+1,33,Boron (mg/L),,unmapped,sept_2025.pdf
+1,34,Potassiu m (mg/L),,unmapped,sept_2025.pdf
+1,35,Fluorid e (mg/L),,unmapped,sept_2025.pdf
+1,36,Sodium Percen tage,,unmapped,sept_2025.pdf
+1,37,SAR,,unmapped,sept_2025.pdf
+1,38,Ortho Phosphat e (mg/L),,unmapped,sept_2025.pdf
+1,0,STN Code,stn_code,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,1,Sampling Month,sampling_month,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,2,Name Of Monitoring Location,station_name,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,3,Use Based Class,use_class,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,4,Temperat ure°C,temperature_c,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,6,pH,ph,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,7,Conductivity (&micro;mh o/cm),conductivity_umho_cm,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,10,NitriteN (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,11,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,12,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,15,Turbidity NTU,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,16,Phenolph thalein Alkalinity (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,18,Chlorides (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,19,COD (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,21,Ammonical- N (mg/L),ammonical_n_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,22,Total Hardness (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,24,Ca,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,26,Mg,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,27,Sulphate (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,28,Sodium (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,29,Total Dissolved Solids (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,31,Phosphate (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,32,Boron (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,33,Potassium (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,34,Fluoride (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,35,Sodium Percentage,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,36,SAR,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,38,Cadmium (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,39,Copper (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,40,Lead (mg/L ),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,41,Chromium Total (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,42,Nickel (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,43,Zinc (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,44,Iron (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,45,Manganese (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,0,STN Code,stn_code,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,1,Sampling Month,sampling_month,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,2,Name Of Monitoring Location,station_name,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,3,Use Based Class,use_class,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,4,Temperat ure°C,temperature_c,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,5,Dissolved O2 (mg/L),do_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,6,pH,ph,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,7,Conductivity (&micro;mh o/cm),conductivity_umho_cm,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,8,BOD (mg/L),bod_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,9,NitrateN (mg/L),nitrate_n_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,10,NitriteN (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,11,Fecal Coliform (MPN/ 100ml),fecal_coliform_mpn_100ml,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,12,Total Coliform (MPN/ 100ml),total_coliform_mpn_100ml,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,13,Carbonate (CO3-) (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,14,Bicarbonate (HCO3-) (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,15,Turbidity NTU,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,16,Phenolph thalein Alkalinity (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,17,Total Alkalinity (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,18,Chlorides (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,19,COD (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,20,Total Kjeldahl Nitrogen (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,21,Ammonical- N (mg/L),ammonical_n_mg_l,regex,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,22,Total Hardness (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,23,Ca as CaCo3 (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,24,Ca,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,25,Mg as CaCo3 (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,26,Mg,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,27,Sulphate (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,28,Sodium (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,29,Total Dissolved Solids (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,30,Total Suspended Solids (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,31,Phosphate (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,32,Boron (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,33,Potassium (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,34,Fluoride (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,35,Sodium Percentage,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,36,SAR,,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,37,Ortho Phosphate (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,38,Cadmium (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,39,Copper (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,40,Lead (mg/L ),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,41,Chromium Total (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,42,Nickel (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,43,Zinc (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,44,Iron (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+2,45,Manganese (mg/L),,unmapped,water-quality-data-of-bengaluru-lakes-for-the-month-of-october-2025.pdf
+1,0,STN Code,stn_code,regex,water-quality-nov-25.pdf
+1,1,Sampling Month,sampling_month,regex,water-quality-nov-25.pdf
+1,2,Name Of Monitoring Location,station_name,regex,water-quality-nov-25.pdf
+1,3,Use Based Class,use_class,regex,water-quality-nov-25.pdf
+1,4,Temperature C0,temperature_c,regex,water-quality-nov-25.pdf
+1,5,Dissolved O2 (mg/L),do_mg_l,regex,water-quality-nov-25.pdf
+1,6,pH,ph,regex,water-quality-nov-25.pdf
+1,7,Conductivity (&micro;mho /cm),conductivity_umho_cm,regex,water-quality-nov-25.pdf
+1,8,BOD (mg/L),bod_mg_l,regex,water-quality-nov-25.pdf
+1,9,NitrateN (mg/L),nitrate_n_mg_l,regex,water-quality-nov-25.pdf
+1,10,NitriteN (mg/L),,unmapped,water-quality-nov-25.pdf
+1,11,Fecal Coliform (MPN/100,fecal_coliform_mpn_100ml,regex,water-quality-nov-25.pdf
+1,12,Total Coliform (MPN/100,total_coliform_mpn_100ml,regex,water-quality-nov-25.pdf
+1,13,Carbonate (CO3-) (mg/L),,unmapped,water-quality-nov-25.pdf
+1,14,Bicarbonate (HCO3-) (mg/L),,unmapped,water-quality-nov-25.pdf
+1,15,Turbidity NTU,,unmapped,water-quality-nov-25.pdf
+1,16,Phenolphthalein Alkalinity (mg/L),,unmapped,water-quality-nov-25.pdf
+1,17,Total Alkalinity (mg/L),,unmapped,water-quality-nov-25.pdf
+1,18,Chlorides (mg/L),,unmapped,water-quality-nov-25.pdf
+1,19,COD (mg/L),,unmapped,water-quality-nov-25.pdf
+1,20,Total Kjeldahl Nitrogen,,unmapped,water-quality-nov-25.pdf
+1,21,Ammonical- N (mg/L),ammonical_n_mg_l,regex,water-quality-nov-25.pdf
+1,22,Total Hardness (mg/L),,unmapped,water-quality-nov-25.pdf
+1,23,Ca as CaCo3 (mg/L),,unmapped,water-quality-nov-25.pdf
+1,24,Ca (mg/L),,unmapped,water-quality-nov-25.pdf
+1,25,Mg as CaCo3 (mg/L),,unmapped,water-quality-nov-25.pdf
+1,26,Mg (mg/L),,unmapped,water-quality-nov-25.pdf
+1,27,Sulphate (mg/L),,unmapped,water-quality-nov-25.pdf
+1,28,Sodium (mg/L),,unmapped,water-quality-nov-25.pdf
+1,29,Total Dissolved Solids,,unmapped,water-quality-nov-25.pdf
+1,30,Total Suspended Solids (mg/L),,unmapped,water-quality-nov-25.pdf
+1,31,Phosphate (mg/L),,unmapped,water-quality-nov-25.pdf
+1,32,Boron (mg/L),,unmapped,water-quality-nov-25.pdf
+1,33,Potassium (mg/L),,unmapped,water-quality-nov-25.pdf
+1,34,Fluoride (mg/L),,unmapped,water-quality-nov-25.pdf
+1,35,Sodium Percentage,,unmapped,water-quality-nov-25.pdf
+1,36,SAR,,unmapped,water-quality-nov-25.pdf
+1,37,Ortho Phosphate (mg/L),,unmapped,water-quality-nov-25.pdf
+2,0,STN Code,stn_code,regex,water-quality-nov-25.pdf
+2,1,Sampling Month,sampling_month,regex,water-quality-nov-25.pdf
+2,2,Name Of Monitoring Location,station_name,regex,water-quality-nov-25.pdf
+2,3,Use Based Class,use_class,regex,water-quality-nov-25.pdf
+2,4,Temperature C0,temperature_c,regex,water-quality-nov-25.pdf
+2,5,Dissolved O2 (mg/L),do_mg_l,regex,water-quality-nov-25.pdf
+2,6,pH,ph,regex,water-quality-nov-25.pdf
+2,7,Conductivity (&micro;mho /cm),conductivity_umho_cm,regex,water-quality-nov-25.pdf
+2,8,BOD (mg/L),bod_mg_l,regex,water-quality-nov-25.pdf
+2,9,NitrateN (mg/L),nitrate_n_mg_l,regex,water-quality-nov-25.pdf
+2,10,NitriteN (mg/L),,unmapped,water-quality-nov-25.pdf
+2,11,Fecal Coliform (MPN/100,fecal_coliform_mpn_100ml,regex,water-quality-nov-25.pdf
+2,12,Total Coliform (MPN/100,total_coliform_mpn_100ml,regex,water-quality-nov-25.pdf
+2,13,Carbonate (CO3-) (mg/L),,unmapped,water-quality-nov-25.pdf
+2,14,Bicarbonate (HCO3-) (mg/L),,unmapped,water-quality-nov-25.pdf
+2,15,Turbidity NTU,,unmapped,water-quality-nov-25.pdf
+2,16,Phenolphthalein Alkalinity (mg/L),,unmapped,water-quality-nov-25.pdf
+2,17,Total Alkalinity (mg/L),,unmapped,water-quality-nov-25.pdf
+2,18,Chlorides (mg/L),,unmapped,water-quality-nov-25.pdf
+2,19,COD (mg/L),,unmapped,water-quality-nov-25.pdf
+2,20,Total Kjeldahl Nitrogen,,unmapped,water-quality-nov-25.pdf
+2,21,Ammonical- N (mg/L),ammonical_n_mg_l,regex,water-quality-nov-25.pdf
+2,22,Total Hardness (mg/L),,unmapped,water-quality-nov-25.pdf
+2,23,Ca as CaCo3 (mg/L),,unmapped,water-quality-nov-25.pdf
+2,24,Ca (mg/L),,unmapped,water-quality-nov-25.pdf
+2,25,Mg as CaCo3 (mg/L),,unmapped,water-quality-nov-25.pdf
+2,26,Mg (mg/L),,unmapped,water-quality-nov-25.pdf
+2,27,Sulphate (mg/L),,unmapped,water-quality-nov-25.pdf
+2,28,Sodium (mg/L),,unmapped,water-quality-nov-25.pdf
+2,29,Total Dissolved Solids,,unmapped,water-quality-nov-25.pdf
+2,30,Total Suspended Solids (mg/L),,unmapped,water-quality-nov-25.pdf
+2,31,Phosphate (mg/L),,unmapped,water-quality-nov-25.pdf
+2,32,Boron (mg/L),,unmapped,water-quality-nov-25.pdf
+2,33,Potassium (mg/L),,unmapped,water-quality-nov-25.pdf
+2,34,Fluoride (mg/L),,unmapped,water-quality-nov-25.pdf
+2,35,Sodium Percentage,,unmapped,water-quality-nov-25.pdf
+2,36,SAR,,unmapped,water-quality-nov-25.pdf
+2,37,Ortho Phosphate (mg/L),,unmapped,water-quality-nov-25.pdf

@@ -1,0 +1,74 @@
+{
+  "script": "scripts/06_switch_detection.py",
+  "run_utc": "2026-12-03T14:48:27+00:00",
+  "config": {
+    "fit_months": 24,
+    "consecutive": 3,
+    "k_main": 3.0,
+    "k_sensitivity": [
+      2.5,
+      3.5
+    ],
+    "noise_floor": 0.06244408749450206,
+    "pelt_min_size": 6,
+    "pen_main": 2.0,
+    "pen_sensitivity": [
+      1.0,
+      4.0
+    ],
+    "state_min_years": 2,
+    "agree_window_months": 6,
+    "min_methods": 2,
+    "hit_window_months": 3,
+    "period_high_years": 2,
+    "period_high_agree": 0.75,
+    "period_moderate_agree": 0.5
+  },
+  "lakes": 117,
+  "excluded": [
+    "L019",
+    "L116"
+  ],
+  "series": "S1 water fraction 2017-01..2026-10 (descending pass); Landsat 8/9 Jan-Apr yearly shares",
+  "documented_events": [
+    {
+      "lake_id": "L001",
+      "date": "2019-04",
+      "label": "Bellandur drained 2019-04"
+    },
+    {
+      "lake_id": "L002",
+      "date": "2019-08",
+      "label": "Varthur drained 2019-08"
+    },
+    {
+      "lake_id": "L002",
+      "date": "2025-06",
+      "label": "Varthur refilled 2025-06"
+    },
+    {
+      "lake_id": "L014",
+      "date": "2026-02",
+      "label": "Nagawara drained 2026-02"
+    },
+    {
+      "lake_id": "L007",
+      "date": "2026-02",
+      "label": "Hebbal drained 2026-02"
+    },
+    {
+      "lake_id": "L010",
+      "date": "2026-02",
+      "label": "Ulsoor drained 2026-02"
+    },
+    {
+      "lake_id": "L010",
+      "date": "2026-05",
+      "label": "Ulsoor refilled 2026-05"
+    }
+  ],
+  "impostors": "S1B lost Dec 2021 (fewer scenes per month from 2022); S1C from 2025; not corrected",
+  "kspcb_used": false,
+  "n_lakes_with_agreed_switch": 82,
+  "n_agreed_switches": 125
+}

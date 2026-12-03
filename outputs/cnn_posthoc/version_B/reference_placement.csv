@@ -1,0 +1,17 @@
+ref,water_year,rule_class,cnn_kmeans,cnn_gmm
+Jakkur,2017,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Jakkur,2018,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Jakkur,2019,persistent open water,partial water (S1 mean 0.39),partial water (S1 mean 0.40)
+Jakkur,2020,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Jakkur,2021,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Jakkur,2022,persistent open water,partial water (S1 mean 0.39),partial water (S1 mean 0.40)
+Jakkur,2023,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Jakkur,2024,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Jakkur,2025,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.51)
+Nayandahalli,2022,low water / dry vegetated bed,partial water (S1 mean 0.39),partial water (S1 mean 0.40)
+Nayandahalli,2023,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.48)
+Nayandahalli,2024,persistent open water,partial water (S1 mean 0.46),partial water (S1 mean 0.48)
+Nayandahalli,2025,persistent open water,partial water (S1 mean 0.46),persistent water (S1 mean 0.70)
+Bellandur,2017,weed-covered water,partial water (S1 mean 0.46),"low water, vegetated"
+Varthur,2017,weed-covered water,partial water (S1 mean 0.46),"low water, vegetated"
+Varthur,2018,weed-covered water,partial water (S1 mean 0.46),"low water, vegetated"

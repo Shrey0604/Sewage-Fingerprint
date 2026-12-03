@@ -1,0 +1,37 @@
+figure,value,plotted,source_file,source_value,match
+F1,lakes plotted (not excluded),117,outputs/classification/lake_classes.csv,117,True
+F1,lakes excluded (not a lake),2,data/lake_flags.csv,2,True
+F1,"Bellandur polygon area, ha (EPSG:32643)",315.36,data/lakes.gpkg (area_ha),315.36,True
+F2,Bellandur Jan-Apr 2017 wet green share,0.6916,outputs/landsat_dry_season_yearly.csv,0.6916,True
+F2,Bellandur Jan-Apr 2023 wet green share,0.0406,outputs/landsat_dry_season_yearly.csv,0.0406,True
+F2,Jakkur Jan-Apr 2024 wet green share,0.0003,outputs/landsat_dry_season_yearly.csv,0.0003,True
+F2,"open water class, April median of lake means",0.5919,outputs/monthly_series.csv (independent groupby),0.5919,True
+F2,open water class n lakes,68,outputs/classification/lake_classes.csv,68,True
+F3,persistent open water / high confidence count,61.0,outputs/classification/lake_classes.csv,61.0,True
+F3,weed-covered water / high confidence count,0.0,outputs/classification/lake_classes.csv,0.0,True
+F3,low water / dry vegetated bed / low confidence count,6.0,outputs/classification/lake_classes.csv,6.0,True
+F3,lakes drawn with a class,117.0,outputs/classification/lake_classes.csv,117.0,True
+F4,median rain slope,0.001318,outputs/score/dry_season_wetness_scores.csv,0.001318,True
+F4,lakes beyond +/-0.05,18.0,outputs/score/dry_season_wetness_scores.csv,18.0,True
+F4,max lake-year monsoon rain (mm),1224.7,outputs/score/dry_season_wetness_lake_years.csv,1224.7,True
+F4,lakes scored,115.0,outputs/score/dry_season_wetness_scores.csv,115.0,True
+F4,P10 monsoon rain used for the score (mm),638.0,outputs/score/score_provenance.json (rain_p10_mm),638.0,True
+F5,agreed switch events plotted,125,outputs/switches/switch_events.csv,125,True
+F5,lakes in timeline,117,outputs/switches/lake_periods.csv,117,True
+F5,Bellandur first switch date,2020-05,outputs/switches/switch_events.csv,2020-05,True
+F5,Nagawara Feb 2026 S1 water,0.0,outputs/monthly_series.csv,0.0,True
+F6,agreed method hits on independent test,5,outputs/switches/independent_test.csv,5,True
+F6,"H1 ammonical_n_mg_l median, persistent",0.6175,outputs/validation/h1_results.csv,0.6175,True
+F6,"H1 fecal_coliform_mpn_100ml median, persistent",480.0,outputs/validation/h1_results.csv,480.0,True
+F6,"H1 units, persistent",68,outputs/validation/h1_results.csv,68,True
+F7,OSM plants (all),134,data/catchments/data_provenance.json (n_stp_features),134,True
+F7,large plants (>= 0.5 ha),62,outputs/catchments/rq5_posthoc_large_plants.csv,62,True
+F7,weed-covered median km to large plant,0.0166,outputs/catchments/rq5_posthoc_large_plants.csv,0.0166,True
+F7,lake chains drawn,86,outputs/catchments/lake_chains.csv (lakes with a downstream lake),86,True
+F8,A: lake-level ARI with rule,0.779,outputs/cnn_posthoc/version_A/run_meta.json,0.779,True
+F8,A: stability ARI,0.84,outputs/cnn_posthoc/comparison.csv,0.84,True
+F8,declared: ARI with water year (k-means),0.177,outputs/cnn/lake_year_embedding.csv,0.177,True
+F8,lake-years in latent view,1035,outputs/cnn/run_meta.json (n_samples),1035,True
+F9,lakes in the data box,117,outputs/classification/final_class_counts.csv,117,True
+F9,agreed switches,125,outputs/switches/switch_events.csv (re-read),125,True
+F9,KSPCB monthly reports,39,data/kspcb/reports.csv (one row per report),39,True

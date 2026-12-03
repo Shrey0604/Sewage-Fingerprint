@@ -1,0 +1,11 @@
+method_setting,Bellandur drained 2019-04,Varthur drained 2019-08,Varthur refilled 2025-06,Nagawara drained 2026-02,Hebbal drained 2026-02,Ulsoor drained 2026-02,Ulsoor refilled 2026-05,hits,breaks_in_lakes_without_events,false_alarm_rate_per_lake_year,lakes_without_events_with_any_break,jakkur_breaks
+A k=3.0,miss (+12 mo),miss (+10 mo),HIT (+0 mo),HIT (+0 mo),HIT (+2 mo),HIT (+0 mo),HIT (-3 mo),5/7,89,0.0808,67,none
+A k=2.5,miss (+12 mo),miss (+10 mo),HIT (+0 mo),HIT (+0 mo),HIT (+2 mo),HIT (+0 mo),HIT (-3 mo),5/7,113,0.1026,75,none
+A k=3.5,miss (+13 mo),miss (+10 mo),HIT (+0 mo),HIT (+0 mo),HIT (+2 mo),HIT (+0 mo),HIT (-3 mo),5/7,74,0.0672,61,none
+B pen=2.0x,HIT (-1 mo),HIT (+3 mo),HIT (+0 mo),HIT (+0 mo),HIT (+1 mo),HIT (-3 mo),HIT (+0 mo),7/7,544,0.4939,103,"2020-11, 2021-05"
+B pen=1.0x,HIT (-1 mo),HIT (+3 mo),HIT (+0 mo),HIT (+0 mo),HIT (+2 mo),HIT (-3 mo),HIT (+0 mo),7/7,710,0.6447,106,"2020-11, 2021-05"
+B pen=4.0x,HIT (-1 mo),HIT (+3 mo),HIT (+0 mo),HIT (+0 mo),HIT (+1 mo),HIT (-3 mo),HIT (+0 mo),7/7,406,0.3686,99,none
+C states,miss (+17 mo),miss (+13 mo),miss (-57 mo),miss (no break),miss (no break),miss (no break),miss (no break),0/7,72,0.0654,54,none
+"Agreed (>=2 of 3, main)",miss (+13 mo),miss (+10 mo),HIT (+0 mo),HIT (+0 mo),HIT (+2 mo),HIT (+0 mo),HIT (-3 mo),5/7,116,0.1053,77,none
+"POST-HOC agreed, 12-mo window",miss (+13 mo),miss (+10 mo),HIT (+0 mo),HIT (+0 mo),HIT (+2 mo),HIT (+0 mo),HIT (-3 mo),5/7,118,0.1071,78,none
+"POST-HOC B dates, A or C within 12 mo",miss (+13 mo),HIT (+3 mo),HIT (+0 mo),HIT (+0 mo),HIT (+1 mo),HIT (-3 mo),HIT (+0 mo),6/7,220,0.1998,78,none

@@ -1,0 +1,35 @@
+{
+  "script": "scripts/07_wetness_score.py",
+  "name": "dry-season wetness score (formerly sewage score)",
+  "run_utc": "2026-12-03T15:12:10+00:00",
+  "config": {
+    "seed": 42,
+    "min_years": 5,
+    "rain_quantile": 0.1,
+    "n_boot": 1000,
+    "interval": [
+      5.0,
+      95.0
+    ],
+    "monsoon_months": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "rain_p10_mm": 637.5083037018776,
+  "n_lake_years_used": 1035,
+  "n_lakes_scored": 115,
+  "wetness": "Landsat 8/9 Jan-Apr (water + wet_green), water year Y = dry season of Y+1",
+  "wetness_sensitivity": "Sentinel-1 Jan-Apr water fraction",
+  "rain": "CHIRPS Jun-Nov of Y at the lake centroid",
+  "excluded_lakes": [
+    "L019",
+    "L116"
+  ],
+  "kspcb_used": false,
+  "spearman_landsat_vs_s1_scores": 0.772212427236786
+}

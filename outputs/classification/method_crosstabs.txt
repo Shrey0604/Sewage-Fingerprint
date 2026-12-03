@@ -1,0 +1,41 @@
+final_class vs kmeans_original (lake level)
+kmeans_original                low water / dry vegetated bed (landsat bare jan-apr 0.06)  low water / dry vegetated bed (landsat bare jan-apr 0.54)  persistent open water
+final_class                                                                                                                                                               
+low water / dry vegetated bed                                                         36                                                          2                      4
+persistent open water                                                                  1                                                          0                     67
+weed-covered water                                                                     7                                                          0                      0
+
+final_class vs gmm_original (lake level)
+gmm_original                   low water / dry vegetated bed (landsat bare jan-apr 0.02)  low water / dry vegetated bed (landsat bare jan-apr 0.12)  low water / dry vegetated bed (landsat bare jan-apr 0.52)  persistent open water (dry/monsoon ratio 1.08)  persistent open water (dry/monsoon ratio 1.24)  weed-covered water
+final_class                                                                                                                                                                                                                                                                                                                       
+low water / dry vegetated bed                                                         12                                                         21                                                          2                                               1                                               5                   1
+persistent open water                                                                  0                                                          1                                                          0                                              60                                               4                   3
+weed-covered water                                                                     2                                                          1                                                          0                                               0                                               0                   4
+
+kmeans_original vs gmm_original (lake level)
+gmm_original                                               low water / dry vegetated bed (landsat bare jan-apr 0.02)  low water / dry vegetated bed (landsat bare jan-apr 0.12)  low water / dry vegetated bed (landsat bare jan-apr 0.52)  persistent open water (dry/monsoon ratio 1.08)  persistent open water (dry/monsoon ratio 1.24)  weed-covered water
+kmeans_original                                                                                                                                                                                                                                                                                                                                               
+low water / dry vegetated bed (landsat bare jan-apr 0.06)                                                         14                                                         23                                                          1                                               0                                               1                   5
+low water / dry vegetated bed (landsat bare jan-apr 0.54)                                                          0                                                          0                                                          1                                               0                                               1                   0
+persistent open water                                                                                              0                                                          0                                                          0                                              61                                               7                   3
+
+final_class vs kmeans_balanced (lake level)
+kmeans_balanced                low water / dry vegetated bed  persistent open water
+final_class                                                                        
+low water / dry vegetated bed                             32                     10
+persistent open water                                      4                     64
+weed-covered water                                         6                      1
+
+final_class vs gmm_balanced (lake level)
+gmm_balanced                   low water / dry vegetated bed (dry/monsoon ratio 0.70)  low water / dry vegetated bed (dry/monsoon ratio 0.94)  low water / dry vegetated bed (dry/monsoon ratio 4.75)  persistent open water (s1 min monthly water 0.16)  persistent open water (s1 min monthly water 0.65)  weed-covered water
+final_class                                                                                                                                                                                                                                                                                                                    
+low water / dry vegetated bed                                                       6                                                      15                                                       1                                                  9                                                  1                  10
+persistent open water                                                               0                                                       0                                                       0                                                  6                                                 58                   4
+weed-covered water                                                                  0                                                       2                                                       0                                                  0                                                  0                   5
+
+kmeans_balanced vs gmm_balanced (lake level)
+gmm_balanced                   low water / dry vegetated bed (dry/monsoon ratio 0.70)  low water / dry vegetated bed (dry/monsoon ratio 0.94)  low water / dry vegetated bed (dry/monsoon ratio 4.75)  persistent open water (s1 min monthly water 0.16)  persistent open water (s1 min monthly water 0.65)  weed-covered water
+kmeans_balanced                                                                                                                                                                                                                                                                                                                
+low water / dry vegetated bed                                                       3                                                      16                                                       1                                                  6                                                  4                  12
+persistent open water                                                               3                                                       1                                                       0                                                  9                                                 55                   7
+

@@ -1,0 +1,13 @@
+ref_lake,water_year,rule,kmeans_original,gmm_original,kmeans_balanced,gmm_balanced
+Jakkur,2017,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2018,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2019,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),low water / dry vegetated bed,persistent open water (s1 min monthly water 0.65)
+Jakkur,2020,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2021,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2022,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2023,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2024,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Jakkur,2025,persistent open water,persistent open water,persistent open water (dry/monsoon ratio 1.08),persistent open water,persistent open water (s1 min monthly water 0.65)
+Bellandur,2017,weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06),weed-covered water,low water / dry vegetated bed,weed-covered water
+Varthur,2017,weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06),weed-covered water,low water / dry vegetated bed,weed-covered water
+Varthur,2018,weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06),weed-covered water,low water / dry vegetated bed,weed-covered water

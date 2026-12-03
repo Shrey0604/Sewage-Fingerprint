@@ -1,0 +1,65 @@
+{
+  "script": "scripts/03_dry_season.py",
+  "run_utc": "2026-12-03T12:05:42+00:00",
+  "earthengine_api_version": "1.7.55",
+  "lakes_file": "data\\lakes_4326.geojson",
+  "lakes_file_sha256": "4f9275482064004e3eddc8c82c64b0743242058282482bcfb63f07ce441f9d46",
+  "lake_geometry": "10 m inward footprint from step 01",
+  "dry_months": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "classes": {
+    "water": "median MNDWI > 0.0",
+    "green": "median NDVI > 0.3",
+    "water_or_green": "water OR green",
+    "bare": "NOT (water OR green)"
+  },
+  "quality_rule": "ok = valid_frac >= 0.6; values missing otherwise (no filling)",
+  "caveat": "NDVI > 0.3 cannot separate floating weeds from grass on a dry lakebed",
+  "landsat": {
+    "role": "fingerprint sensor (one sensor for the whole period)",
+    "collections": [
+      "LANDSAT/LC08/C02/T1_L2",
+      "LANDSAT/LC09/C02/T1_L2"
+    ],
+    "years": [
+      2017,
+      2026
+    ],
+    "scale_factors": "SR = DN * 2.75e-05 + (-0.2)",
+    "cloud_mask": "QA_PIXEL bits [0, 1, 2, 3, 4, 5] all 0 and QA_RADSAT == 0",
+    "indices": {
+      "ndvi": "SR_B5, SR_B4",
+      "mndwi": "SR_B3, SR_B6",
+      "ndmi": "SR_B5, SR_B6"
+    },
+    "wet_dry_green": "green non-water pixels: wet_green NDMI > 0.3400000000000012, dry_green NDMI <= 0.3400000000000012 (threshold from outputs\\landsat_ndmi_threshold.json); water + wet_green + dry_green + bare = 1",
+    "composite": "monthly per-pixel median of per-scene indices (L8 and L9 merged)",
+    "scale_m": 30,
+    "output": "outputs/landsat_dry_season.csv"
+  },
+  "sentinel2": {
+    "role": "cross-check only",
+    "collection": "COPERNICUS/S2_SR_HARMONIZED",
+    "cloud_mask": "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED cs_cdf >= 0.6",
+    "offset_correction": "none (harmonized collection)",
+    "indices": {
+      "ndvi": "B8, B4",
+      "mndwi": "B3, B11 (20 m, nearest-resampled)"
+    },
+    "years": [
+      2019,
+      2026
+    ],
+    "scale_m": 10,
+    "output": "outputs/s2_dry_season.csv"
+  },
+  "reduction": {
+    "reducer": "mean (pixel-area weighted)",
+    "crs": "EPSG:32643",
+    "tileScale": 2
+  }
+}

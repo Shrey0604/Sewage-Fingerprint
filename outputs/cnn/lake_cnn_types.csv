@@ -1,0 +1,118 @@
+lake_id,cnn_kmeans,cnn_gmm,final_class,kmeans_original_lake
+L001,partial water (S1 mean 0.47),partial water (S1 mean 0.48),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L002,partial water (S1 mean 0.42),partial water (S1 mean 0.46),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L003,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L004,partial water (S1 mean 0.47),partial water (S1 mean 0.55),persistent open water,persistent open water
+L005,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L006,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L007,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L008,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L009,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L010,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L011,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L012,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L013,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",persistent open water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L014,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L015,partial water (S1 mean 0.47),partial water (S1 mean 0.55),persistent open water,persistent open water
+L016,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L017,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L018,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L020,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L021,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,persistent open water
+L022,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L023,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L024,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L025,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L026,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L027,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L028,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L029,partial water (S1 mean 0.47),partial water (S1 mean 0.50),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L030,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L031,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L032,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L033,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L034,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L035,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L036,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L037,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L038,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L039,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L040,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L041,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L042,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L043,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L044,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L045,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L046,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L047,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L048,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L049,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L050,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L051,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L052,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L053,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L054,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L055,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L056,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L057,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L058,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L059,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,persistent open water
+L060,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L061,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L062,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L063,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L064,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L065,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L066,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L067,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L068,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L069,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L070,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L071,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L072,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L073,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L074,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L075,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L076,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L077,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L078,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L079,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L080,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,persistent open water
+L081,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L082,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L083,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L084,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L085,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L086,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L087,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L088,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L089,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L090,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L091,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L092,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L093,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L094,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L095,partial water (S1 mean 0.47),partial water (S1 mean 0.58),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L096,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L097,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L098,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L099,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L100,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L101,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L102,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L103,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L104,partial water (S1 mean 0.47),partial water (S1 mean 0.58),weed-covered water,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L105,partial water (S1 mean 0.47),partial water (S1 mean 0.58),low water / dry vegetated bed,persistent open water
+L106,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L107,partial water (S1 mean 0.47),partial water (S1 mean 0.50),persistent open water,persistent open water
+L108,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L109,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L110,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L111,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L112,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.54)
+L113,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L114,partial water (S1 mean 0.47),partial water (S1 mean 0.50),low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L115,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L117,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water
+L118,partial water (S1 mean 0.47),"low water, vegetated (S1 mean 0.02)",low water / dry vegetated bed,low water / dry vegetated bed (landsat bare jan-apr 0.06)
+L119,partial water (S1 mean 0.47),partial water (S1 mean 0.58),persistent open water,persistent open water

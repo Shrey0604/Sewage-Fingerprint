@@ -1,0 +1,7 @@
+step,rows
+all KSPCB station-months,4704
+station matched high/medium,2859
+lake not flagged 'not a lake',2859
+dropped: water year without a satellite class (H3),384
+dropped: intervention water year,100
+paired samples used,2375

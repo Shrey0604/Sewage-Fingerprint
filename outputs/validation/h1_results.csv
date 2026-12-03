@@ -1,0 +1,3 @@
+analysis,parameter,n_persistent,n_low_water,U,p_one_sided,cliffs_delta,cliffs_delta_ci_lo,cliffs_delta_ci_hi,median_persistent,median_low_water,n_censored_units
+H1 (frozen),ammonical_n_mg_l,68,27,695.0,0.967601231635577,-0.2429193899782135,-0.5087554466230937,0.02128267973856187,0.6174999999999999,0.86,0
+H1 (frozen),fecal_coliform_mpn_100ml,68,27,659.5,0.983729021288863,-0.2815904139433551,-0.5446895424836601,-0.00979030501089332,480.0,1300.0,0

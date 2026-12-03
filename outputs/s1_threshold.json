@@ -1,0 +1,46 @@
+{
+  "threshold_db": -15.0,
+  "method": "minimise P(water >= t) + P(land < t) over bin edges",
+  "water_class_lakes": [
+    "Jakkur"
+  ],
+  "water_omission_frac": 0.002146677927927887,
+  "land_commission_frac": 0.005829441595946684,
+  "check_valley_db": {
+    "Bellandur": -15.375
+  },
+  "check_share_below_threshold": {
+    "Bellandur": 0.36609783362340986
+  },
+  "rejected_pooled_threshold": {
+    "lakes": [
+      "Bellandur",
+      "Jakkur"
+    ],
+    "threshold_db": -10.75,
+    "water_omission_frac": 0.3885535197685631,
+    "land_commission_frac": 0.0974396178088391,
+    "reason": "Bellandur interior is bimodal; its high-backscatter mode overlaps land"
+  },
+  "calibration_year": 2023,
+  "histogram_lakes": [
+    "Bellandur",
+    "Jakkur"
+  ],
+  "water_region": "lake polygon inset by 50 m (EPSG:32643)",
+  "land_region": "ring 100-300 m outside shoreline, minus all lakes >= 3 ha",
+  "pixels": {
+    "Bellandur interior": 282684,
+    "Jakkur interior": 28416,
+    "Land ring": 428686
+  },
+  "histogram_bins_db": [
+    -35.0,
+    5.0,
+    0.25
+  ],
+  "image": "monthly mean of daily-mosaicked, speckle-filtered S1 VV (dB), 12 months pooled",
+  "scale_m": 10,
+  "crs": "EPSG:32643",
+  "run_utc": "2026-12-03T11:11:04+00:00"
+}

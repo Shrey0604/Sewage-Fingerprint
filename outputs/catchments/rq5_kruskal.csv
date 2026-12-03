@@ -1,0 +1,7 @@
+label,subset,predictor,H,p,n_persistent open water,n_weed-covered water,n_low water / dry vegetated bed,median_persistent open water,median_weed-covered water,median_low water / dry vegetated bed
+exploratory (proposal RQ5),all lakes,built_share_total,1.4170126981692874,0.49237909096708277,68,7,42,0.631176116228177,0.6515065345420554,0.5373866420876436
+exploratory (proposal RQ5),all lakes,built_share_inc,1.007341224190725,0.6043084019550982,68,7,42,0.6453615842302736,0.6492638333949785,0.5881858388936103
+exploratory (proposal RQ5),all lakes,nearest_stp_km,6.675782785952322,0.03551175917527386,68,7,42,0.9406352813634541,0.10790142616822926,1.114855452740274
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_total,1.3560670495186855,0.5076142223302308,67,7,40,0.6249502339862552,0.6515065345420554,0.5373866420876436
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,built_share_inc,0.8920484696491826,0.640168257508222,67,7,40,0.6403812167110626,0.6492638333949785,0.5881858388936103
+exploratory (proposal RQ5),SENSITIVITY: without tiny/edge-flagged catchments,nearest_stp_km,7.455955267793115,0.02404140723264856,67,7,40,0.9478897957755261,0.10790142616822926,1.165310554061652

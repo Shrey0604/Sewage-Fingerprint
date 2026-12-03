@@ -1,0 +1,118 @@
+lake_id,name,ref_lake,landsat_ok_months,landsat_usable_years,landsat_years,s2_ok_months,s2_usable_years,s2_years,thin
+L001,Bellandur Lake,Bellandur,40,10,10,32,8,8,False
+L002,Varthur Lake,Varthur,40,10,10,32,8,8,False
+L003,Yelahanka Lake,,39,10,10,32,8,8,False
+L004,Madiwala Lake,,39,10,10,32,8,8,False
+L005,Kalkere Lake,,38,10,10,32,8,8,False
+L006,Jakkur Lake,Jakkur,39,10,10,32,8,8,False
+L007,Hebbal Lake,,38,10,10,32,8,8,False
+L008,Begur Lake,,40,10,10,32,8,8,False
+L009,Hulimavu Lake,,39,10,10,32,8,8,False
+L010,Ulsoor Lake,,39,10,10,32,8,8,False
+L011,Doddanekundi Lake,,40,10,10,32,8,8,False
+L012,Rachenahalli Lake,,39,10,10,32,8,8,False
+L013,Doddabommasandra Kere,,40,10,10,32,8,8,False
+L014,Nagawara Lake,,38,10,10,32,8,8,False
+L015,Agara Lake,,39,10,10,32,8,8,False
+L016,Kogilu Lake,,38,10,10,32,8,8,False
+L017,Attur Lake,,39,10,10,32,8,8,False
+L018,Sarakki Kere,,39,10,10,32,8,8,False
+L020,Chikka Bellanduru Lake,,40,10,10,32,8,8,False
+L021,Gantiganahalli Lake,,39,10,10,32,8,8,False
+L022,Narasappanahalli Lake,,39,10,10,32,8,8,False
+L023,Kaikondrahalli Lake,,39,10,10,32,8,8,False
+L024,Saul Kere,,39,10,10,32,8,8,False
+L025,Kodigehalli Lake,,40,10,10,32,8,8,False
+L026,Horamavu Agara Lake,,38,10,10,32,8,8,False
+L027,Allalasandra Lake,,40,10,10,32,8,8,False
+L028,Hosakerahalli Lake,,40,10,10,32,8,8,False
+L029,Vengayyana Lake,,39,10,10,32,8,8,False
+L030,Hosakere,,39,10,10,32,8,8,False
+L031,Mallathahalli Lake,,40,10,10,32,8,8,False
+L032,Gunjuru Palya Lake,,40,10,10,32,8,8,False
+L033,Kasavanahalli Lake,,39,10,10,32,8,8,False
+L034,Sankey Tank,,38,10,10,32,8,8,False
+L035,Lalbagh Tank,,40,10,10,32,8,8,False
+L036,Hosakere,,39,10,10,32,8,8,False
+L037,Kaggadasapura Lake,,40,10,10,32,8,8,False
+L038,Gottigere Tank,,40,10,10,32,8,8,False
+L039,Doddabidirakallu Kere,,40,10,10,32,8,8,False
+L040,Lal Bahadur Shastri Nagar Lake,,40,10,10,32,8,8,False
+L041,Konasandra Lake,,39,10,10,32,8,8,False
+L042,Herohalli Kere,,40,10,10,32,8,8,False
+L043,Ullal Lake,,40,10,10,32,8,8,False
+L044,Chikka Beguru Lake,,40,10,10,32,8,8,False
+L045,Abbigere Lake,,40,10,10,32,8,8,False
+L046,Kengeri Lake,,39,10,10,32,8,8,False
+L047,Dore Kere,,40,10,10,32,8,8,False
+L048,Nallurahalli Lake,,40,10,10,32,8,8,False
+L049,Puttenahalli Lake,,39,10,10,32,8,8,False
+L050,Singapura Kere,,40,10,10,32,8,8,False
+L051,Haralur Lake,,38,10,10,32,8,8,False
+L052,Seegehalli Lake,,39,10,10,32,8,8,False
+L053,,,38,10,10,32,8,8,False
+L054,Hoodi Lake,,40,10,10,32,8,8,False
+L055,Mahadevapura Lake,,39,10,10,32,8,8,False
+L056,Arekere Lake,,40,10,10,32,8,8,False
+L057,Kundalahalli Lake,,37,10,10,32,8,8,False
+L058,Kammagondanahalli Lake,,39,10,10,32,8,8,False
+L059,,,38,10,10,32,8,8,False
+L060,Palanahalli Lake,,39,10,10,32,8,8,False
+L061,Kempambudhi Kere,,39,10,10,32,8,8,False
+L062,Doddakannelli Lake,,39,10,10,32,8,8,False
+L063,Thubarahalli Lake,,38,10,10,32,8,8,False
+L064,Chunchagatta Lake,,40,10,10,32,8,8,False
+L065,,,40,10,10,32,8,8,False
+L066,Kacharakanahalli Lake,,39,10,10,32,8,8,False
+L067,Benniganahalli Lake,,38,10,10,32,8,8,False
+L068,Dasarahalli Tank,,39,10,10,32,8,8,False
+L069,,,39,10,10,32,8,8,False
+L070,BEL Lake,,40,10,10,32,8,8,False
+L071,Kowdenahalli Lake,,40,10,10,32,8,8,False
+L072,,,39,10,10,32,8,8,False
+L073,Thirumenahalli Lake,,38,10,10,32,8,8,False
+L074,Kattigenahalli Lake,,39,10,10,32,8,8,False
+L075,Amruthalli Lake,,39,10,10,32,8,8,False
+L076,Doddakalasandra Lake,,39,10,10,32,8,8,False
+L077,Avalahalli Lake,,40,10,10,32,8,8,False
+L078,Sunkalpalya Lake,,39,10,10,32,8,8,False
+L079,,,39,10,10,32,8,8,False
+L080,Kadiranpalaya Kere,,40,10,10,32,8,8,False
+L081,Doddkammanahalli Lake,,40,10,10,32,8,8,False
+L082,Horamavu Lake,,40,10,10,32,8,8,False
+L083,Pattandur Agrahara Lake,,39,10,10,32,8,8,False
+L084,Sheelavathana Kere,,39,10,10,32,8,8,False
+L085,Krishna Nagara Lake,,40,10,10,32,8,8,False
+L086,Munekolala Lake,,39,10,10,32,8,8,False
+L087,Mallasandra Lake,,40,10,10,32,8,8,False
+L088,Devasandra lake,,39,10,10,32,8,8,False
+L089,Mathikere Lake,,39,10,10,32,8,8,False
+L090,Agrahara Lake,,40,10,10,32,8,8,False
+L091,Parappana Agrahara Lake,,40,10,10,32,8,8,False
+L092,Panathuru Kere,,39,10,10,32,8,8,False
+L093,Dubasi Palya Kere,,39,10,10,32,8,8,False
+L094,Thalaghattapura Lake,,40,10,10,32,8,8,False
+L095,Byrasandra Melina Kere,,37,10,10,32,8,8,False
+L096,Seetharampalya Lake,,37,10,10,32,8,8,False
+L097,,,40,10,10,32,8,8,False
+L098,Yediyur Lake,,39,10,10,32,8,8,False
+L099,Uttarahalli Lake,,40,10,10,32,8,8,False
+L100,,,39,10,10,32,8,8,False
+L101,Deverabisanahalli Lake,,35,10,10,32,8,8,False
+L102,Bhoganahalli Lake,,40,10,10,32,8,8,False
+L103,Subramanyapura Lake,,40,10,10,32,8,8,False
+L104,Narsipura Lake,,39,10,10,32,8,8,False
+L105,Andrahalli Lake,,39,10,10,32,8,8,False
+L106,Pattandur Agrahara Kunte,,40,10,10,32,8,8,False
+L107,Basavanapura Kere,,39,10,10,32,8,8,False
+L108,Subedharana Lake,,39,10,10,32,8,8,False
+L109,Ambalipura Upper Lake,,40,10,10,32,8,8,False
+L110,Kuppareddi Kere,,40,10,10,32,8,8,False
+L111,Palace Grounds Lake,,39,10,10,32,8,8,False
+L112,Hoodi Lake,,40,10,10,32,8,8,False
+L113,Puttenhalli Lake,,39,10,10,32,8,8,False
+L114,Nayandahalli Lake,,40,10,10,32,8,8,False
+L115,Bhattarahalli Lake,,40,10,10,32,8,8,False
+L117,Kudlu Lake/Kere,,40,10,10,32,8,8,False
+L118,Mylasandra Tank,,39,10,10,32,8,8,False
+L119,Singapura Kere,,39,10,10,32,8,8,False

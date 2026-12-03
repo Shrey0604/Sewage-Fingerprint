@@ -1,0 +1,17 @@
+ref,water_year,rule_class,cnn_kmeans,cnn_gmm
+Jakkur,2017,persistent open water,persistent water,persistent water (S1 mean 0.85)
+Jakkur,2018,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2019,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2020,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2021,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2022,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2023,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2024,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Jakkur,2025,persistent open water,persistent water,persistent water (S1 mean 0.79)
+Nayandahalli,2022,low water / dry vegetated bed,"low water, vegetated",partial water
+Nayandahalli,2023,persistent open water,persistent water,persistent water (S1 mean 0.85)
+Nayandahalli,2024,persistent open water,persistent water,persistent water (S1 mean 0.85)
+Nayandahalli,2025,persistent open water,persistent water,persistent water (S1 mean 0.85)
+Bellandur,2017,weed-covered water,persistent water,partial water
+Varthur,2017,weed-covered water,"low water, vegetated",partial water
+Varthur,2018,weed-covered water,"low water, vegetated",partial water

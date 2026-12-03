@@ -1,0 +1,7 @@
+label,run,clustering,n_clusters,cnn_holdout_mse,pca_holdout_mse,ari_lake_id,ari_water_year,ari_rule_year,ari_rule_lake,within_lake_consistency,consistency_null_p95,stability_ari
+declared,"original (step 11, declared)",cnn_kmeans,2,0.0165 +/- 0.0008,0.0256,-0.002,0.177,0.026,0.027,0.652,0.698,0.07 +/- 0.10
+declared,"original (step 11, declared)",cnn_gmm,8,0.0165 +/- 0.0008,0.0256,-0.006,0.626,0.062,0.39,0.251,0.358,0.45 +/- 0.06
+POST-HOC (after step 11),POST-HOC A: rain channel dropped,cnn_kmeans,2,0.0094 +/- 0.0001,0.0101,0.007,0.003,0.621,0.779,0.84,0.666,0.84 +/- 0.05
+POST-HOC (after step 11),POST-HOC A: rain channel dropped,cnn_gmm,6,0.0094 +/- 0.0001,0.0101,0.021,0.008,0.203,0.141,0.603,0.388,0.47 +/- 0.08
+POST-HOC (after step 11),POST-HOC B: each water year's city-wide (training-lake) mean curve subtracted from every channel,cnn_kmeans,2,0.0589 +/- 0.0040,0.1198,0.001,0.005,0.029,0.015,0.899,0.887,0.72 +/- 0.22
+POST-HOC (after step 11),POST-HOC B: each water year's city-wide (training-lake) mean curve subtracted from every channel,cnn_gmm,8,0.0589 +/- 0.0040,0.1198,0.012,0.114,0.086,0.111,0.558,0.422,0.40 +/- 0.11

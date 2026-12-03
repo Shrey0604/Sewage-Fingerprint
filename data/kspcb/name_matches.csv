@@ -1,0 +1,157 @@
+station_key,stn_code,station_name,latitude,longitude,loc_lake_id,loc_lake_name,loc_type,distance_m,name_lake_id,name_lake_name,name_score,name_confidence,name_agrees_with_location,matched_lake_id,confidence,reason,matched_lake_excluded
+NAME:anjanapuravalahallianjanapurabeng,,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Beng",,,,,,,L077,Avalahalli Lake,1.0,high,,L077,low,"name only (no coordinates, no STN link); name confidence high",False
+NAME:gubbalala,,Gubbalala Lake,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+NAME:puttenahalli,,PUTTENAHALLI LAKE,,,,,,,L049,Puttenahalli Lake,1.0,high,,L049,low,"name only (no coordinates, no STN link); name confidence high",False
+NAME:unnamed,,,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN1388,1388,Ulsoor Lake Training Centre Of Fish Breeding,12.983269,77.62,L010,Ulsoor Lake,inside,0.0,,,,none,True,L010,high,inside the lake polygon and the name agrees,False
+STN2778,2778,River Arkavathi At Tippagondanahalli Reservoir,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN2779,2779,River Arkavathi At Hesaraghatta Reservoir,13.144364,77.484511,,,,8483.345585699679,,,,none,,,none,no lake within 150 m (8483 m) and no name candidate,False
+STN3589,3589,Madiwala Tank,12.908501,77.615365,L004,Madiwala Lake,inside,0.0,L004,Madiwala Lake,1.0,high,True,L004,high,inside the lake polygon and the name agrees,False
+STN3590,3590,Lalbagh Tank,12.946154,77.581861,L035,Lalbagh Tank,inside,0.0,L035,Lalbagh Tank,1.0,high,True,L035,high,inside the lake polygon and the name agrees,False
+STN3591,3591,Kempambudhi Tank,12.951514,77.560386,L061,Kempambudhi Kere,inside,0.0,L061,Kempambudhi Kere,1.0,high,True,L061,high,inside the lake polygon and the name agrees,False
+STN3592,3592,Yediyur Tank,12.933697,77.577689,L098,Yediyur Lake,inside,0.0,L098,Yediyur Lake,1.0,high,True,L098,high,inside the lake polygon and the name agrees,False
+STN3593,3593,Ulsoor Lake Temple,12.984907,77.61867,L010,Ulsoor Lake,inside,0.0,,,,none,True,L010,high,inside the lake polygon and the name agrees,False
+STN3594,3594,Sankey Tank,13.008775,77.574124,L034,Sankey Tank,inside,0.0,L034,Sankey Tank,1.0,high,True,L034,high,inside the lake polygon and the name agrees,False
+STN3595,3595,Byrasandra Tank,12.930292,77.59508,,,,1898.05458441191,L118,Mylasandra Tank,0.8,low,,L118,low,name -> L118 but the point is 1898 m from any lake,False
+STN3596,3596,Nayandanahalli Tank,12.939988,77.521078,L114,Nayandahalli Lake,inside,0.0,L114,Nayandahalli Lake,0.9230769230769231,medium,True,L114,high,inside the lake polygon and the name agrees,False
+STN3597,3597,Hesaraghatta Lake,13.143235,77.486649,,,,8247.597193977186,,,,none,,,none,no lake within 150 m (8248 m) and no name candidate,False
+STN3598,3598,Herohalli Tank,12.989261,77.492374,L042,Herohalli Kere,near,2.8289429144820595,L042,Herohalli Kere,1.0,high,True,L042,medium,within 3 m and the name agrees,False
+STN3599,3599,Anchepalya Lake,13.052523,77.481882,,,,1475.995046515353,,,,none,,,none,no lake within 150 m (1476 m) and no name candidate,False
+STN3600,3600,Shivapura Tank,13.026112,77.504431,,,,197.08471911571002,L119,Singapura Kere,0.7777777777777778,low,,L119,low,name -> L119 but the point is 197 m from any lake,False
+STN3601,3601,Karihobanahalli Lake,13.02092,77.495848,L022,Narasappanahalli Lake,inside,0.0,,,,none,False,L022,medium,inside (0 m); name does not confirm,False
+STN3602,3602,Bellandur Lake,12.935903,77.670072,L001,Bellandur Lake,inside,0.0,L001,Bellandur Lake,1.0,high,True,L001,high,inside the lake polygon and the name agrees,False
+STN3603,3603,Vengaiyyanakere( Kr Puram Lake ),13.014692,77.699247,L029,Vengayyana Lake,inside,0.0,L029,Vengayyana Lake,0.9523809523809523,medium,True,L029,high,inside the lake polygon and the name agrees,False
+STN3604,3604,Doddanekkundi Lake,12.971789,77.686788,L011,Doddanekundi Lake,near,1.452311333613809,L011,Doddanekundi Lake,0.96,medium,True,L011,medium,within 1 m and the name agrees,False
+STN3605,3605,Yelemallappa Shetty Lake,13.024035,77.732746,,,,2013.9923093437492,,,,none,,,none,no lake within 150 m (2014 m) and no name candidate,False
+STN3606,3606,Dasarahalli Tank,13.040072,77.512103,L068,Dasarahalli Tank,inside,0.0,L068,Dasarahalli Tank,1.0,high,True,L068,high,inside the lake polygon and the name agrees,False
+STN3607,3607,Kalkere Tank,13.046684,77.660034,L005,Kalkere Lake,inside,0.0,L005,Kalkere Lake,1.0,high,True,L005,high,inside the lake polygon and the name agrees,False
+STN3608,3608,Varthur Lake,12.945136,77.746339,L002,Varthur Lake,near,52.01780933146334,L002,Varthur Lake,1.0,high,True,L002,medium,within 52 m and the name agrees,False
+STN3609,3609,Ibbalur Lake,12.922487,77.667833,,,,683.8008758801071,,,,none,,,none,no lake within 150 m (684 m) and no name candidate,False
+STN3610,3610,Tubarahalli Tank,12.958628,77.724734,L063,Thubarahalli Lake,inside,0.0,L063,Thubarahalli Lake,0.9565217391304348,medium,True,L063,high,inside the lake polygon and the name agrees,False
+STN3611,3611,Kaikondanahalli Lake,12.912366,77.673722,L023,Kaikondrahalli Lake,inside,0.0,L023,Kaikondrahalli Lake,0.896551724137931,low,True,L023,high,inside the lake polygon and the name agrees,False
+STN3612,3612,Agaram Lake,12.921688,77.643863,L015,Agara Lake,inside,0.0,L015,Agara Lake,0.9090909090909091,medium,True,L015,high,inside the lake polygon and the name agrees,False
+STN3613,3613,Gottigere Lake,12.851789,77.59079,L038,Gottigere Tank,inside,0.0,L038,Gottigere Tank,1.0,high,True,L038,high,inside the lake polygon and the name agrees,False
+STN3614,3614,Puttenahalli Lake,12.889557,77.587179,L113,Puttenhalli Lake,inside,0.0,L049,Puttenahalli Lake,1.0,high,True,L113,high,inside the lake polygon and the name agrees,False
+STN3615,3615,Arakere Lake,12.88373,77.598226,L056,Arekere Lake,inside,0.0,L056,Arekere Lake,0.8571428571428571,low,True,L056,high,inside the lake polygon and the name agrees,False
+STN3616,3616,Kalena Agrahara Lake,12.865578,77.590275,,,,1050.7288023648646,L090,Agrahara Lake,0.7619047619047619,low,,L090,low,name -> L090 but the point is 1051 m from any lake,False
+STN3617,3617,Hulimavu Lake,12.870088,77.603031,L009,Hulimavu Lake,inside,0.0,L009,Hulimavu Lake,1.0,high,True,L009,high,inside the lake polygon and the name agrees,False
+STN3618,3618,Singasandra Lake,12.881982,77.644816,,,,741.5763922834549,L041,Konasandra Lake,0.7619047619047619,low,,L041,low,name -> L041 but the point is 742 m from any lake,False
+STN3619,3619,Begur Tank,12.877734,77.629061,L008,Begur Lake,inside,0.0,L008,Begur Lake,1.0,high,True,L008,high,inside the lake polygon and the name agrees,False
+STN3620,3620,Parappana Agrahara Lake,12.879105,77.662235,L091,Parappana Agrahara Lake,inside,0.0,L091,Parappana Agrahara Lake,1.0,high,True,L091,high,inside the lake polygon and the name agrees,False
+STN3621,3621,Haralur Lake,12.89517,77.662593,L051,Haralur Lake,inside,0.0,L051,Haralur Lake,1.0,high,True,L051,high,inside the lake polygon and the name agrees,False
+STN3622,3622,Somasundrapalya Lake,12.899249,77.647505,,,,979.3068436521198,,,,none,,,none,no lake within 150 m (979 m) and no name candidate,False
+STN3623,3623,Anekal Doddakere Tank,12.713112,77.685162,,,,17232.79219008823,,,,none,,,none,no lake within 150 m (17233 m) and no name candidate,False
+STN3624,3624,Puttenahalli Lake,13.111748,77.576109,L049,Puttenahalli Lake,inside,0.0,L049,Puttenahalli Lake,1.0,high,True,L049,high,inside the lake polygon and the name agrees,False
+STN3625,3625,Hebbal Lake,13.048774,77.587205,L007,Hebbal Lake,inside,0.0,L007,Hebbal Lake,1.0,high,True,L007,high,inside the lake polygon and the name agrees,False
+STN3626,3626,Nagavara Lake,13.045455,77.609574,L014,Nagawara Lake,inside,0.0,L014,Nagawara Lake,0.875,low,True,L014,high,inside the lake polygon and the name agrees,False
+STN3627,3627,Jakkur Lake,13.089447,77.610713,L006,Jakkur Lake,inside,0.0,L006,Jakkur Lake,1.0,high,True,L006,high,inside the lake polygon and the name agrees,False
+STN3628,3628,Amruthahalli Lake,13.061563,77.597823,L075,Amruthalli Lake,inside,0.0,L075,Amruthalli Lake,0.9090909090909091,medium,True,L075,high,inside the lake polygon and the name agrees,False
+STN3629,3629,Allalasandra Lake,13.090595,77.585206,L027,Allalasandra Lake,inside,0.0,L027,Allalasandra Lake,1.0,high,True,L027,high,inside the lake polygon and the name agrees,False
+STN3630,3630,Yelahanka Tank,13.110944,77.596232,L003,Yelahanka Lake,inside,0.0,L003,Yelahanka Lake,1.0,high,True,L003,high,inside the lake polygon and the name agrees,False
+STN3632,3632,VEERAPURA TANK,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN3633,3633,Subramanyapura Tank,12.896412,77.542849,L103,Subramanyapura Lake,near,10.376262109387214,L103,Subramanyapura Lake,1.0,high,True,L103,medium,within 10 m and the name agrees,False
+STN3634,3634,Devarakere Tank,12.897833,77.55502,,,,542.5932621196004,L088,Devasandra lake,0.75,low,,L088,low,name -> L088 but the point is 543 m from any lake,False
+STN3635,3635,Malathahalli Lake,12.965149,77.495334,L031,Mallathahalli Lake,inside,0.0,L031,Mallathahalli Lake,0.96,medium,True,L031,high,inside the lake polygon and the name agrees,False
+STN3636,3636,Hoskere Lake,12.937598,77.435837,,,,4906.033797474383,,,,none,,,none,no lake within 150 m (4906 m) and no name candidate,False
+STN3638,3638,Yelachenahalli Lake,12.900395,77.565308,,,,1169.603306101815,L012,Rachenahalli Lake,0.8461538461538461,low,,L012,low,name -> L012 but the point is 1170 m from any lake,False
+STN3639,3639,Kengeri Tank,12.916694,77.486671,L046,Kengeri Lake,inside,0.0,L046,Kengeri Lake,1.0,high,True,L046,high,inside the lake polygon and the name agrees,False
+STN3640,3640,Uttarahalli Doraikere,12.90751,77.541164,L099,Uttarahalli Lake,inside,0.0,L099,Uttarahalli Lake,0.8148148148148148,low,True,L099,high,inside the lake polygon and the name agrees,False
+STN3641,3641,Dhorekere Tank,12.901895,77.550029,L047,Dore Kere,inside,0.0,L047,Dore Kere,0.8888888888888888,low,True,L047,high,inside the lake polygon and the name agrees,False
+STN3642,3642,Jigani Tank,12.793052,77.635403,,,,7172.465505060699,,,,none,,,none,no lake within 150 m (7172 m) and no name candidate,False
+STN3643,3643,Benniganahalli Lake,12.996955,77.667953,L067,Benniganahalli Lake,inside,0.0,L067,Benniganahalli Lake,1.0,high,True,L067,high,inside the lake polygon and the name agrees,False
+STN3644,3644,MULBAGALU LAKE,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN3645,3645,DEVARAYASAMUDRA LAKE,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN3648,3648,MYDALA TANK,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN3655,3655,Mathikere Tank,13.034957,77.550552,L089,Mathikere Lake,inside,0.0,L089,Mathikere Lake,1.0,high,True,L089,high,inside the lake polygon and the name agrees,False
+STN3678,3678,Nanjapura Tank,,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN4094,4094,Gangondanahalli Lake,13.016906,77.475409,,,,1222.753075243819,L021,Gantiganahalli Lake,0.8275862068965517,low,,L021,low,name -> L021 but the point is 1223 m from any lake,False
+STN4095,4095,Chikkabanavara Lake,13.082452,77.506749,,,,2059.101572656387,,,,none,,,none,no lake within 150 m (2059 m) and no name candidate,False
+STN4096,4096,Andhrahalli Lake,13.011089,77.48633,L105,Andrahalli Lake,inside,0.0,L105,Andrahalli Lake,0.9523809523809523,medium,True,L105,high,inside the lake polygon and the name agrees,False
+STN4097,4097,Kachohalli Lake,13.00012,77.465986,,,,2361.753632508676,,,,none,,,none,no lake within 150 m (2362 m) and no name candidate,False
+STN4107,4107,"River Dakshina Pinakini Near Mugalur Bridge Mugalur, Bengaluru",,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN4503,4503,MADHURE TANK,13.19065,77.441753,,,,15367.064783362952,,,,none,,,none,no lake within 150 m (15367 m) and no name candidate,False
+STN4504,4504,Sarakki Lake,12.899542,77.579895,L018,Sarakki Kere,inside,0.0,L018,Sarakki Kere,1.0,high,True,L018,high,inside the lake polygon and the name agrees,False
+STN4505,4505,Nelamangala Lake,13.081006,77.399543,,,,10894.3660574881,,,,none,,,none,no lake within 150 m (10894 m) and no name candidate,False
+STN4506,4506,Abbigere Lake,13.079588,77.528603,L045,Abbigere Lake,inside,0.0,L045,Abbigere Lake,1.0,high,True,L045,high,inside the lake polygon and the name agrees,False
+STN4507,4507,Chelekere Lake,13.026463,77.6453,,,,1526.5698319551138,,,,none,,,none,no lake within 150 m (1527 m) and no name candidate,False
+STN4508,4508,Singapura Lake,13.084724,77.538512,L119,Singapura Kere,inside,0.0,,,1.0,low,True,L119,high,inside the lake polygon and the name agrees,False
+STN4509,4509,Narasipura Lake,13.072139,77.558333,L104,Narsipura Lake,near,2.4417756564730833,L104,Narsipura Lake,0.9473684210526315,medium,True,L104,medium,within 2 m and the name agrees,False
+STN4510,4510,Rachenahalli Lake,13.06242,77.614212,L012,Rachenahalli Lake,inside,0.0,L012,Rachenahalli Lake,1.0,high,True,L012,high,inside the lake polygon and the name agrees,False
+STN4511,4511,Kogilu Kere,13.108177,77.618517,L016,Kogilu Lake,inside,0.0,L016,Kogilu Lake,1.0,high,True,L016,high,inside the lake polygon and the name agrees,False
+STN4512,4512,Viswaneedam Lake,12.874936,77.336064,,,,15891.600157776567,,,,none,,,none,no lake within 150 m (15892 m) and no name candidate,False
+STN4513,4513,Ramammana Kere,12.661463,77.193771,,,,40289.60221940276,,,,none,,,none,no lake within 150 m (40290 m) and no name candidate,False
+STN4514,4514,Sadaramangala Lake,12.999495,77.728367,L025,Kodigehalli Lake,inside,0.0,,,,none,False,L025,medium,inside (0 m); name does not confirm,False
+STN4515,4515,Bhattarahalli Lake,13.024513,77.708911,L115,Bhattarahalli Lake,inside,0.0,L115,Bhattarahalli Lake,1.0,high,True,L115,high,inside the lake polygon and the name agrees,False
+STN4516,4516,Kundalahalli Lake,12.969471,77.720501,L057,Kundalahalli Lake,inside,0.0,L057,Kundalahalli Lake,1.0,high,True,L057,high,inside the lake polygon and the name agrees,False
+STN4517,4517,Kowdhenahalli Tank,13.012553,77.684723,L071,Kowdenahalli Lake,inside,0.0,L071,Kowdenahalli Lake,0.96,medium,True,L071,high,inside the lake polygon and the name agrees,False
+STN4518,4518,Garudacharpalya Tank,12.990298,77.696344,,,,354.98297783303803,,,,none,,,none,no lake within 150 m (355 m) and no name candidate,False
+STN4519,4519,Rampura Lake,13.045,77.690556,,,,2104.0702447994336,,,,none,,,none,no lake within 150 m (2104 m) and no name candidate,False
+STN4520,4520,Chinnappanahalli Lake,12.96589,77.706923,,,,440.5756549923081,L022,Narasappanahalli Lake,0.75,low,,L022,low,name -> L022 but the point is 441 m from any lake,False
+STN4521,4521,Devarabeesanahalli Lake,12.923262,77.686892,L101,Deverabisanahalli Lake,inside,0.0,L101,Deverabisanahalli Lake,0.9411764705882353,medium,True,L101,high,inside the lake polygon and the name agrees,False
+STN4522,4522,Vibhuthipura Lake,12.967863,77.675603,L040,Lal Bahadur Shastri Nagar Lake,inside,0.0,,,,none,False,L040,medium,inside (0 m); name does not confirm,False
+STN4523,4523,Nallurahalli Lake,12.974353,77.735542,L048,Nallurahalli Lake,inside,0.0,L048,Nallurahalli Lake,1.0,high,True,L048,high,inside the lake polygon and the name agrees,False
+STN4524,4524,Pattandur Agrahara Lake,12.980196,77.738402,L106,Pattandur Agrahara Kunte,inside,0.0,,,1.0,low,True,L106,high,inside the lake polygon and the name agrees,False
+STN4525,4525,Seetharampalya Lake,12.982262,77.713189,L096,Seetharampalya Lake,inside,0.0,L096,Seetharampalya Lake,1.0,high,True,L096,high,inside the lake polygon and the name agrees,False
+STN4526,4526,Devasandra Lake,13.002584,77.704595,L088,Devasandra lake,inside,0.0,L088,Devasandra lake,1.0,high,True,L088,high,inside the lake polygon and the name agrees,False
+STN4527,4527,Sheelavanta-Whitefield Lake,12.964,77.741667,L084,Sheelavathana Kere,near,8.090918123046308,,,,none,True,L084,medium,within 8 m and the name agrees,False
+STN4528,4528,Doddakannehalli Lake,12.912238,77.693333,L062,Doddakannelli Lake,inside,0.0,L062,Doddakannelli Lake,0.9285714285714286,medium,True,L062,high,inside the lake polygon and the name agrees,False
+STN4529,4529,Kasavanahalli Lake,12.903816,77.667176,L033,Kasavanahalli Lake,inside,0.0,L033,Kasavanahalli Lake,1.0,high,True,L033,high,inside the lake polygon and the name agrees,False
+STN4530,4530,Kammasandra Lake,,,,,,,L041,Konasandra Lake,0.7619047619047619,low,,L041,low,"name only (no coordinates, no STN link); name confidence low",False
+STN4531,4531,Rayasandra Lake,12.870364,77.677283,,,,1874.6277339450535,L118,Mylasandra Tank,0.8,low,,L118,low,name -> L118 but the point is 1875 m from any lake,False
+STN4532,4532,Chandapura Lake,12.805571,77.704791,,,,9263.778906666557,,,,none,,,none,no lake within 150 m (9264 m) and no name candidate,False
+STN4533,4533,Ullalu Lake,12.960692,77.48058,L043,Ullal Lake,inside,0.0,L043,Ullal Lake,1.0,high,True,L043,high,inside the lake polygon and the name agrees,False
+STN4534,4534,Sompura Lake,12.874737,77.498511,L059,,inside,0.0,,,,none,False,L059,medium,inside (0 m); name does not confirm (lake unnamed in OSM),False
+STN4535,4535,Gubbalal Lake,12.880667,77.539722,,,,1526.7401581780807,,,,none,,,none,no lake within 150 m (1527 m) and no name candidate,False
+STN4536,4536,Hosakerehalli Lake,12.925621,77.534005,L028,Hosakerahalli Lake,inside,0.0,L028,Hosakerahalli Lake,0.9230769230769231,medium,True,L028,high,inside the lake polygon and the name agrees,False
+STN4537,4537,Chinnakurchi Kere,12.819102,77.465121,,,,6861.415100329985,,,,none,,,none,no lake within 150 m (6861 m) and no name candidate,False
+STN4538,4538,Machohalli Lake,13.012473,77.454819,,,,3310.3411277779737,,,,none,,,none,no lake within 150 m (3310 m) and no name candidate,False
+STN4539,4539,Doddabidarakallu Lake,13.043337,77.495637,L039,Doddabidirakallu Kere,inside,0.0,L039,Doddabidirakallu Kere,0.9333333333333333,medium,True,L039,high,inside the lake polygon and the name agrees,False
+STN4540,4540,Kammagondanahalli Lake,13.068814,77.525008,L058,Kammagondanahalli Lake,inside,0.0,L058,Kammagondanahalli Lake,1.0,high,True,L058,high,inside the lake polygon and the name agrees,False
+STN4541,4541,Alur Lake,13.097908,77.458539,,,,6974.024487651103,,,,none,,,none,no lake within 150 m (6974 m) and no name candidate,False
+STN4542,4542,Basavanapura Lake,12.844669,77.588939,,,,641.3289429347873,L107,Basavanapura Kere,1.0,high,,L107,low,name -> L107 but the point is 641 m from any lake,False
+STN4543,4543,Kodi Singasandra Lake,12.877959,77.641832,,,,785.3286865528502,L041,Konasandra Lake,0.8,low,,L041,low,name -> L041 but the point is 785 m from any lake,False
+STN4544,4544,Kothanuru Lake,12.873691,77.579472,L085,Krishna Nagara Lake,inside,0.0,,,,none,False,L085,medium,inside (0 m); name does not confirm,False
+STN4545,4545,Jungu Kere (Devarabeesanahalli Lake),,,,,,,L101,Deverabisanahalli Lake,0.9411764705882353,medium,,L101,low,"name only (no coordinates, no STN link); name confidence medium",False
+STN4546,4546,Jakksandra Lake (Kasavanahalli Lake ),,,,,,,L033,Kasavanahalli Lake,1.0,high,,L033,low,"name only (no coordinates, no STN link); name confidence high",False
+STN4547,4547,Mangamanapalya Lake(Swarana Kunte),12.902831,77.638852,,,,572.2101515228219,,,,none,,,none,no lake within 150 m (572 m) and no name candidate,False
+STN5558,5558,"Kannahalli Lake Kannahalli, Bengaluru",12.96873,77.46087,,,,2160.8335577089283,,,,none,,,none,no lake within 150 m (2161 m) and no name candidate,False
+STN5559,5559,"Shettihalli Lake, Mallasandra Gudde Lake Bengaluru",13.05848,77.51806,L087,Mallasandra Lake,inside,0.0,,,,none,True,L087,high,inside the lake polygon and the name agrees,False
+STN5560,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",12.9867,77.7227,L054,Hoodi Lake,inside,0.0,,,1.0,low,True,L054,high,inside the lake polygon and the name agrees,False
+STN5561,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",12.9609,77.7083,L086,Munekolala Lake,inside,0.0,L086,Munekolala Lake,0.9473684210526315,medium,True,L086,high,inside the lake polygon and the name agrees,False
+STN5562,5562,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",12.9874,77.6917,L055,Mahadevapura Lake,inside,0.0,L055,Mahadevapura Lake,0.9565217391304348,medium,True,L055,high,inside the lake polygon and the name agrees,False
+STN5563,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",13.0167,77.7129,L052,Seegehalli Lake,inside,0.0,,,,none,True,L052,high,inside the lake polygon and the name agrees,False
+STN5564,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",13.0279,77.7742,,,,5541.983444497181,,,,none,,,none,no lake within 150 m (5542 m) and no name candidate,False
+STN5565,5565,Kannur Lake Near By Hennur Road Bengalore,13.1012,77.6532,,,,986.922423375839,,,,none,,,none,no lake within 150 m (987 m) and no name candidate,False
+STN5566,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",13.0097,77.71278,L107,Basavanapura Kere,inside,0.0,,,,none,True,L107,high,inside the lake polygon and the name agrees,False
+STN5567,5567,"Doddakallasandra Lake,Bengaluru",12.881283,77.56179,L076,Doddakalasandra Lake,inside,0.0,L076,Doddakalasandra Lake,0.967741935483871,medium,True,L076,high,inside the lake polygon and the name agrees,False
+STN5568,5568,"Ulsoor Lake Near Kalyani,Bengaluru",12.585892,77.371154,,,,32953.013972752204,,,,none,,,none,no lake within 150 m (32953 m) and no name candidate,False
+STN5569,5569,"Byrasandra Upper Lake,Bengaluru",12.554835,77.354549,,,,36832.3952992829,,,,none,,,none,no lake within 150 m (36832 m) and no name candidate,False
+STN5570,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",12.917471,77.67881,L024,Saul Kere,near,45.97544894605164,L024,Saul Kere,0.75,low,True,L024,medium,within 46 m and the name agrees,False
+STN5571,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",12.886024,77.66597,L030,Hosakere,inside,0.0,,,,none,False,L030,medium,inside (0 m); name does not confirm,False
+STN5572,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",12.893066,77.655959,L117,Kudlu Lake/Kere,inside,0.0,,,,none,True,L117,high,inside the lake polygon and the name agrees,False
+STN5573,5573,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",12.850254,77.645186,,,,2244.0842355565233,,,,none,,,none,no lake within 150 m (2244 m) and no name candidate,False
+STN5574,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",12.866965,77.565735,L077,Avalahalli Lake,inside,0.0,L077,Avalahalli Lake,1.0,high,True,L077,high,inside the lake polygon and the name agrees,False
+STN5575,5575,"Hanchanal Lake ,Hanchanal Vill,Bengaluru",,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN5589,5589,"Mallapura Kere, Mallapura Vill, Nh-13, Hospet Road Chitradurga,Bengaluru",,,,,,,,,,none,,,none,no coordinates and no name candidate,False
+STN5820,5820,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P Nagar, Bengaluru",12.886957,77.57537,L064,Chunchagatta Lake,inside,0.0,L064,Chunchagatta Lake,0.96,medium,True,L064,high,inside the lake polygon and the name agrees,False
+STN5821,5821,"Kembhatahali Lake-66, Kothannur, 1St Phase , Bengaluru",12.857679,77.576915,,,,1307.3208345921998,,,,none,,,none,no lake within 150 m (1307 m) and no name candidate,False
+STN5822,5822,"Doddakammanahalli Lake, Doddakammanahalli Phase2, Tejaswini Nagar",12.85471,77.603625,L081,Doddkammanahalli Lake,inside,0.0,L081,Doddkammanahalli Lake,0.9696969696969697,medium,True,L081,high,inside the lake polygon and the name agrees,False
+STN5823,5823,"Basspura Lake, Aishwarya Crystal Layout, Begur, Bengaluru",12.869068,77.644611,,,,1346.1672392028763,,,,none,,,none,no lake within 150 m (1346 m) and no name candidate,False
+STN5825,5825,"Lower Amblipura Lake, Pwd Quarters,1St Sector, Hsr Layout Bengaluru",12.916873,77.665277,,,,370.50345765145204,,,,none,,,none,no lake within 150 m (371 m) and no name candidate,False
+STN5826,5826,"Bhoganhalli Lake, Bhoganhalli,, Bengaluru",12.92429,77.699344,L102,Bhoganahalli Lake,inside,0.0,L102,Bhoganahalli Lake,0.9565217391304348,medium,True,L102,high,inside the lake polygon and the name agrees,False
+STN5828,5828,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree Layout Parappana Agrahara,",12.878062,77.668637,,,,642.9979348192848,L091,Parappana Agrahara Lake,0.8421052631578947,low,,L091,low,name -> L091 but the point is 643 m from any lake,False
+STN5829,5829,"Vittasandra Lake, Vittasandra,",12.854362,77.633857,,,,933.5255975602603,L088,Devasandra lake,0.7619047619047619,low,,L088,low,name -> L088 but the point is 934 m from any lake,False
+STN5830,5830,"Akshyanagara Lake, Akshyanagara West, Bengaluru",12.871633,77.614944,,,,745.1984599223086,L085,Krishna Nagara Lake,0.8,low,,L085,low,name -> L085 but the point is 745 m from any lake,False
+STN5831,5831,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",12.866293,77.614589,,,,612.6588016929602,L060,Palanahalli Lake,0.782608695652174,low,,L060,low,name -> L060 but the point is 613 m from any lake,False
+STN5833,5833,Doddagubbi Lake,13.074598,77.672604,,,,2553.1786851124007,,,,none,,,none,no lake within 150 m (2553 m) and no name candidate,False
+STN5834,5834,Chikkagubi Lake,13.087485,77.665332,,,,2890.5154553465804,L044,Chikka Beguru Lake,0.7619047619047619,low,,L044,low,name -> L044 but the point is 2891 m from any lake,False
+STN5835,5835,Vijanapura Lake,13.009167,77.676764,,,,849.1227191672257,,,,none,,,none,no lake within 150 m (849 m) and no name candidate,False
+STN5836,5836,Cheemasandra,13.044,77.740272,,,,3833.3803656525133,L118,Mylasandra Tank,0.7619047619047619,low,,L118,low,name -> L118 but the point is 3833 m from any lake,False
+STN5837,5837,Leghumenahalli Lake,13.0731,77.75573,,,,7271.766028782775,L073,Thirumenahalli Lake,0.7857142857142857,low,,L073,low,name -> L073 but the point is 7272 m from any lake,False
+STN5838,5838,Varanasi Lake,13.027121,77.686976,,,,1342.2093345400224,,,,none,,,none,no lake within 150 m (1342 m) and no name candidate,False
+STN5839,5839,Gangashetty Lake,13.00502,77.693716,L097,,near,14.770311422145548,,,,none,False,L097,medium,near (15 m); name does not confirm (lake unnamed in OSM),False
+STN5840,5840,Panathur Lake,12.93252,77.706813,L092,Panathuru Kere,inside,0.0,L092,Panathuru Kere,1.0,high,True,L092,high,inside the lake polygon and the name agrees,False
+STN5841,5841,Garudacharpalya Lake-2,12.986692,77.697785,,,,458.2523049393705,,,,none,,,none,no lake within 150 m (458 m) and no name candidate,False
+STN5842,5842,Mahadevapura Lake-2,12.975948,77.689396,L011,Doddanekundi Lake,inside,0.0,L055,Mahadevapura Lake,0.96,medium,False,L011,low,"conflict: location -> L011, name -> L055 (medium)",False
+STN5843,5843,B- Narayannapura Lake-2,12.996322,77.682721,,,,1279.5741762194084,,,,none,,,none,no lake within 150 m (1280 m) and no name candidate,False
+STN5844,5844,Halnayakanahalli Lake,12.899842,77.691732,,,,1142.111694445746,L114,Nayandahalli Lake,0.7857142857142857,low,,L114,low,name -> L114 but the point is 1142 m from any lake,False
