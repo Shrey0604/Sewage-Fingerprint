@@ -25,6 +25,7 @@ const cleanUrls = (): Plugin => {
 
 export default defineConfig({
   appType: "mpa",
+  define: { __BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
   plugins: [cleanUrls(), react(), tailwindcss()],
   optimizeDeps: { exclude: ["maplibre-gl"] },
   build: { outDir: "dist", target: "es2022", chunkSizeWarningLimit: 1600, rollupOptions: { input: pages } },

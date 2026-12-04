@@ -5,6 +5,7 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import type { FC, LakeFeature, LakeProps } from "../lib/data";
 import { CLASSES, CLASS_LABEL, SCORE_BREAKS, cssVar, isProjector, reducedMotion } from "../lib/theme";
 import { esc } from "../lib/format";
+import { asset } from "../lib/asset";
 
 maplibregl.setWorkerUrl(workerUrl);
 
@@ -134,9 +135,9 @@ export class LakeMap {
   private async addBasemap() {
     const m = this.map;
     let info: BasemapInfo | null = null;
-    try { const r = await fetch("/basemap/basemap.json"); if (r.ok) info = await r.json(); } catch { /* fallback below */ }
+    try { const r = await fetch(asset("/basemap/basemap.json")); if (r.ok) info = await r.json(); } catch { /* fallback below */ }
     if (info?.terrain && info.terrain.tiles > 0) {
-      const dem = { type: "raster-dem" as const, tiles: ["/basemap/terrain/{z}/{x}/{y}.png"], tileSize: 256, encoding: "mapbox" as const, minzoom: info.terrain.zooms[0], maxzoom: info.terrain.zooms[1], bounds: info.terrain.bounds };
+      const dem = { type: "raster-dem" as const, tiles: [asset("/basemap/terrain/{z}/{x}/{y}.png")], tileSize: 256, encoding: "mapbox" as const, minzoom: info.terrain.zooms[0], maxzoom: info.terrain.zooms[1], bounds: info.terrain.bounds };
       m.addSource("dem", dem);
       m.addSource("dem-hs", dem);
       this.hasTerrain = true;
@@ -144,17 +145,17 @@ export class LakeMap {
     // regional context: lower resolution, dimmed and desaturated so Bengaluru stays the focus
     const rt = info?.satellite_regional?.tiles;
     if (rt && rt.count > 0 && this.o.context !== false) {
-      m.addSource("s2wide", { type: "raster", tiles: [rt.url], tileSize: rt.tileSize, minzoom: rt.minzoom, maxzoom: rt.maxzoom, bounds: rt.bounds });
+      m.addSource("s2wide", { type: "raster", tiles: [asset(rt.url)], tileSize: rt.tileSize, minzoom: rt.minzoom, maxzoom: rt.maxzoom, bounds: rt.bounds });
       m.addLayer({ id: "s2wide", type: "raster", source: "s2wide", paint: { "raster-brightness-max": 0.5, "raster-saturation": -0.45, "raster-contrast": -0.05, "raster-fade-duration": 0, "raster-resampling": "linear" } });
     }
     const st = info?.satellite_tiles?.tiles;
     if (st && st.count > 0) {
-      m.addSource("s2", { type: "raster", tiles: [st.url], tileSize: st.tileSize, minzoom: st.minzoom, maxzoom: st.maxzoom, bounds: st.bounds });
+      m.addSource("s2", { type: "raster", tiles: [asset(st.url)], tileSize: st.tileSize, minzoom: st.minzoom, maxzoom: st.maxzoom, bounds: st.bounds });
       m.addLayer({ id: "s2", type: "raster", source: "s2", paint: { "raster-brightness-max": 0.8, "raster-saturation": -0.1, "raster-contrast": 0.05, "raster-fade-duration": 120, "raster-resampling": "linear" } });
     }
     for (const q of st && st.count > 0 ? [] : info?.satellite?.quadrants ?? []) {
       const id = `s2-${q.file}`;
-      m.addSource(id, { type: "image", url: `/basemap/${q.file}`, coordinates: q.coordinates as any });
+      m.addSource(id, { type: "image", url: asset(`/basemap/${q.file}`), coordinates: q.coordinates as any });
       m.addLayer({ id, type: "raster", source: id, paint: { "raster-brightness-max": 0.78, "raster-saturation": -0.12, "raster-contrast": 0.06, "raster-fade-duration": 0, "raster-resampling": "linear" } });
     }
     if (this.hasTerrain && !this.o.lite && this.o.context !== false) {

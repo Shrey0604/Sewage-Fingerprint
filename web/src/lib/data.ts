@@ -1,4 +1,5 @@
 // Typed loaders for web/public/data (built by scripts/12_build_web_data.py).
+import { asset } from "./asset";
 
 export type ClassName = "persistent open water" | "weed-covered water" | "low water / dry vegetated bed";
 export type Confidence = "high" | "moderate" | "low";
@@ -49,7 +50,7 @@ export class DataError extends Error {
 const cache = new Map<string, Promise<unknown>>();
 export function load<T>(file: string): Promise<T> {
   if (!cache.has(file)) {
-    const p = fetch(`/data/${file}`).then(async (r) => {
+    const p = fetch(asset(`/data/${file}`)).then(async (r) => {
       if (!r.ok) throw new DataError(file, `HTTP ${r.status}`);
       try { return await r.json(); } catch { throw new DataError(file, "file is not valid JSON"); }
     });

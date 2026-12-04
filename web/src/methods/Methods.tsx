@@ -10,6 +10,7 @@ import { NavPill } from "../components/ui";
 import { useSmoothScroll } from "../lib/smoothScroll";
 import { SHARE_KEYS, SHARE_LABEL, SHARE_TOKEN, waterRainChart } from "../lib/charts";
 import { miniLine, slopeStrip } from "../story/storyCharts";
+import { asset } from "../lib/asset";
 
 interface Manifest { files: { file: string; bytes: number; sources: string[]; description: string }[] }
 interface Basemap { frame_wgs84: [number, number, number, number]; satellite?: { quadrants: { file: string; coordinates: [number, number][] }[] } }
@@ -67,7 +68,7 @@ function LayerStack({ basemap, lakes, chains, city }: { basemap: Basemap; lakes:
   const layers: { key: string; label: string; body: ReactNode }[] = [
     { key: "img", label: "Sentinel-2, dry season 2026", body: (
       <div className="grid h-full w-full grid-cols-2 grid-rows-2">
-        {order.filter((f) => quads.some((q) => q.file === f)).map((f) => <img key={f} src={`/basemap/${f}`} alt="" className="block h-full w-full object-cover" />)}
+        {order.filter((f) => quads.some((q) => q.file === f)).map((f) => <img key={f} src={asset(`/basemap/${f}`)} alt="" className="block h-full w-full object-cover" />)}
       </div>) },
     { key: "flow", label: "Flow from lake to lake", body: (
       <svg viewBox={`0 0 ${fr.w} ${fr.h}`} className="h-full w-full">
@@ -151,7 +152,7 @@ export function Methods() {
     load<FC>("city.geojson").then(setCity).catch(fail);
     load<Series>("series.json").then(setSeries).catch(fail);
     load<{ scenes: Scene[] }>("scenes.json").then((v) => setScenes(v.scenes)).catch(fail);
-    fetch("/basemap/basemap.json").then((r) => (r.ok ? r.json() : Promise.reject())).then(setBasemap).catch(fail);
+    fetch(asset("/basemap/basemap.json")).then((r) => (r.ok ? r.json() : Promise.reject())).then(setBasemap).catch(fail);
   }, []);
   useEffect(() => {
     const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && setHere(e.target.id)), { rootMargin: "-30% 0px -60% 0px" });
@@ -347,7 +348,7 @@ export function Methods() {
             <ul className="m-0 grid list-none gap-2 p-0 md:grid-cols-2">
               {(manifest?.files ?? []).filter((f) => f.file.startsWith("csv/")).map((f) => (
                 <li key={f.file}>
-                  <a href={`/data/${f.file}`} download className="group flex items-center gap-4 rounded-[12px] bg-[rgb(255_255_255/0.035)] p-4 no-underline ring-1 ring-[rgb(255_255_255/0.06)] transition-colors duration-150 ring-inset hover:bg-[rgb(255_255_255/0.06)]">
+                  <a href={asset(`/data/${f.file}`)} download className="group flex items-center gap-4 rounded-[12px] bg-[rgb(255_255_255/0.035)] p-4 no-underline ring-1 ring-[rgb(255_255_255/0.06)] transition-colors duration-150 ring-inset hover:bg-[rgb(255_255_255/0.06)]">
                     <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-[rgb(255_255_255/0.06)] text-ink-2 transition-colors group-hover:text-ink"><DownloadSimple size={18} /></span>
                     <span className="min-w-0">
                       <span className="block truncate text-ui font-medium text-ink">{f.description}</span>
@@ -357,13 +358,13 @@ export function Methods() {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 text-caption text-ink-3">Every file on the site and its source is listed in the <a href="/data/manifest.json" className="text-ink-2 hover:text-ink">data manifest</a>.</p>
+            <p className="mt-5 text-caption text-ink-3">Every file on the site and its source is listed in the <a href={asset("/data/manifest.json")} className="text-ink-2 hover:text-ink">data manifest</a>.</p>
           </Sec>
 
           <Sec id="team" title="Team">
             <div className="overflow-hidden rounded-[20px] ring-1 ring-[rgb(255_255_255/0.08)]">
               <div className="relative h-32 overflow-hidden">
-                <img src="/data/scenes_s2/s2_Bellandur_2023.webp" alt="" aria-hidden="true" className="h-full w-full object-cover opacity-70" />
+                <img src={asset("/data/scenes_s2/s2_Bellandur_2023.webp")} alt="" aria-hidden="true" className="h-full w-full object-cover opacity-70" />
                 <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgb(17_16_14/0)_0%,#161512_100%)]" />
               </div>
               <div className="bg-[#161512] px-6 pb-7 sm:px-8">

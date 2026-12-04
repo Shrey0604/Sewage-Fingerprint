@@ -12,6 +12,7 @@ import { CITY_VIEW, LakeMap, centroid, prefersLite, type Camera, type ColorBy, t
 import { scrollToY, useSmoothScroll } from "../lib/smoothScroll";
 import { SearchBox } from "../explore/Controls";
 import { h1Dots, miniLine, rainBars, slopeStrip } from "./storyCharts";
+import { asset } from "../lib/asset";
 
 interface Scene { lake_id: string; lake: string; month: string; scene_date: string; file: string; width: number; height: number; outline: number[][][]; jan_apr_shares: Record<string, number> | null }
 interface SceneS2 { lake_id: string; lake: string; year: number; file: string; width: number; height: number }
@@ -299,8 +300,8 @@ export function Story() {
                   <div className="relative overflow-hidden rounded-[10px]">
                     {(() => { const hi = s2.find((x) => x.lake_id === sc.lake_id && String(x.year) === sc.month.slice(0, 4));
                       return hi
-                        ? <img src={`/data/${hi.file}`} width={hi.width} height={hi.height} loading="lazy" decoding="async" alt={`Sentinel-2 view of Bellandur Lake, January to April ${hi.year}`} className="block h-auto w-full" />
-                        : <img src={`/data/${sc.file}`} width={sc.width} height={sc.height} loading="lazy" alt={`Landsat view of Bellandur Lake, ${sc.scene_date}`} className="block h-auto w-full [image-rendering:pixelated]" />; })()}
+                        ? <img src={asset(`/data/${hi.file}`)} width={hi.width} height={hi.height} loading="lazy" decoding="async" alt={`Sentinel-2 view of Bellandur Lake, January to April ${hi.year}`} className="block h-auto w-full" />
+                        : <img src={asset(`/data/${sc.file}`)} width={sc.width} height={sc.height} loading="lazy" alt={`Landsat view of Bellandur Lake, ${sc.scene_date}`} className="block h-auto w-full [image-rendering:pixelated]" />; })()}
                     <svg viewBox={`0 0 ${sc.width} ${sc.height}`} preserveAspectRatio="none" className="absolute inset-0 h-full w-full" aria-hidden="true">
                       {sc.outline.map((r, i) => <polygon key={i} points={r.map((p) => p.join(",")).join(" ")} fill="none" stroke="#fff" strokeWidth="1.5" strokeOpacity="0.85" vectorEffect="non-scaling-stroke" />)}
                     </svg>
